@@ -15,6 +15,16 @@ const LIBS = [
 ];
 const clave = u => { const x = new URL(u); return x.origin + x.pathname; }; // sin ?v=… ni #…: la misma página es una sola entrada
 const version = r => r && (r.headers.get('etag') || r.headers.get('last-modified') || r.headers.get('content-length'));
+// ¿Es la misma versión? (2026-11-29, Director: «me aparece el cartel de actualizar aunque no haya nada que actualizar».) El servidor (GitHub Pages / Fastly) contesta con un ETag
+// DISTINTO según el nodo y la compresión que atiende — `W/"6b083d4e-195eaaa"` (gzip) contra `"6b083d4f-195eaaa"` (sin comprimir) para el MISMO archivo, con la hora de modificación
+// corrida 1 s — y comparar el texto del ETag daba «versión nueva» sin que hubiera nada. Un ETag es «hora-tamaño» en hexadecimal: se compara el tamaño exacto y la hora con 5 s de margen.
+// Si el servidor no da ETag de ese formato, se cae a comparar el texto como antes.
+function partesEtag(r) { const m = /^(?:W\/)?"([0-9a-f]+)-([0-9a-f]+)"$/i.exec((r && r.headers.get('etag')) || ''); return m ? { t: parseInt(m[1], 16), n: parseInt(m[2], 16) } : null; }
+function mismaVersion(a, b) {
+  const x = partesEtag(a), y = partesEtag(b);
+  if (x && y) return x.n === y.n && Math.abs(x.t - y.t) <= 5;
+  return version(a) === version(b);
+}
 
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE)
@@ -71,7 +81,7 @@ async function servirRecurso(req) {
 // Guarda una página recién traída (si es compuesta, solo cuando TODOS sus recursos ya están guardados) y avisa si es una versión distinta de la que había.
 async function guardarPagina(cache, req, res, guardado) {
   const k = clave(req.url);
-  const cambio = !!guardado && version(guardado) !== version(res);
+  const cambio = !!guardado && !mismaVersion(guardado, res);
   if (guardado && !cambio) return;                  // misma versión que la guardada: no hay nada nuevo que traer
   if (esPagina(req.url, res) && !(await asegurarRecursos(cache, req.url, res))) return; // faltan recursos: no se guarda, sigue la versión anterior
   await cache.put(k, res);
