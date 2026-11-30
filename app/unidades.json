@@ -1,36 +1,8 @@
 {
   "formato": "unidades-v1",
   "nota": "Registro de las Unidades instalables de la app. El service worker (sw.js) solo guarda para uso sin internet las páginas listadas acá, y solo cuando se abren. Sumar una Unidad = publicar su página + sus recursos y agregar una línea acá; sw.js no se toca. Lo mantiene promover_app.mjs.",
-  "entrada": "en-a2-u01-back-to-basics.html",
+  "entrada": "en-a2-ev02-free-time.html",
   "unidades": [
-    {
-      "id": "en-a2-u01-back-to-basics",
-      "pagina": "en-a2-u01-back-to-basics.html",
-      "titulo": "A2 · U01 Back to Basics",
-      "materia": "Inglés",
-      "dual": true,
-      "claveApp": "pdp_Back_to_Basics:_People_and_Routines",
-      "total": 369,
-      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png"
-    },
-    {
-      "id": "en-lectura-casos-01",
-      "pagina": "en-lectura-casos-01.html",
-      "titulo": "Club de lectura · 11 historias reales",
-      "materia": "Inglés",
-      "dual": true,
-      "claveApp": "pdp_Casos_reales",
-      "total": 44
-    },
-    {
-      "id": "en-a2-ev01-free-time",
-      "pagina": "en-a2-ev01-free-time.html",
-      "titulo": "Free Time",
-      "materia": "Inglés",
-      "claveApp": "pdp_Free_Time",
-      "total": 210,
-      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png"
-    },
     {
       "id": "go-01-fundamentos-organizaciones",
       "pagina": "go-01-fundamentos-organizaciones.html",
