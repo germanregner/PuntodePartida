@@ -39,6 +39,15 @@
       "descripcion": "Gestión de Organizaciones y Procesos: Unidad 1, semanas 1 y 2.",
       "claveApp": "pdp_Fundamentos_de_las_organizaciones",
       "total": 51
+    },
+    {
+      "id": "en-a2-ev02-free-time",
+      "pagina": "en-a2-ev02-free-time.html",
+      "titulo": "Free Time 2",
+      "materia": "Inglés",
+      "claveApp": "pdp_Free_Time_2",
+      "total": 339,
+      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png"
     }
   ],
   "pruebas": [
