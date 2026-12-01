@@ -10,7 +10,8 @@
       "materia": "Gestión",
       "descripcion": "Gestión de Organizaciones y Procesos: Unidad 1, semanas 1 y 2.",
       "claveApp": "pdp_Fundamentos_de_las_organizaciones",
-      "total": 51
+      "total": 51,
+      "para": "director"
     },
     {
       "id": "en-a2-ev02-free-time",
@@ -19,7 +20,18 @@
       "materia": "Inglés",
       "claveApp": "pdp_Free_Time_2",
       "total": 339,
-      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png"
+      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png",
+      "para": "santy"
+    },
+    {
+      "id": "cn-03-cambio-climatico",
+      "pagina": "ensayo/cn-03-cambio-climatico.html",
+      "titulo": "El cambio climático",
+      "materia": "Ciencias Naturales",
+      "claveApp": "pdp_El_cambio_climático",
+      "total": 46,
+      "icono": "pdp-assets/ce2343b11dc9a96af94af64592261b38.png",
+      "para": "luca"
     }
   ],
   "pruebas": [
@@ -30,7 +42,8 @@
       "materia": "Matemática",
       "descripcion": "Matemática: perímetro y área. Unidad nueva con Ronnie (prueba).",
       "claveApp": "pdp_Perímetro_y_Área",
-      "total": 11
+      "total": 11,
+      "para": "director"
     },
     {
       "id": "pdp-examen-a2key",
@@ -40,7 +53,8 @@
       "descripcion": "Inglés: preparación del examen A2 Key. Práctica por partes y dos simulacros (prueba).",
       "claveApp": "pdp_Preparación_A2_Key",
       "total": 205,
-      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png"
+      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png",
+      "para": "director"
     }
   ]
 }

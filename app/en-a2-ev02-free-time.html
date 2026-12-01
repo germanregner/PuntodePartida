@@ -7016,6 +7016,79 @@ html[data-skin="examen"] #pdp-update button:not(.pdp-update-x){ background:linea
 html[data-skin="examen"] #pdp-update .pdp-update-x{ color:var(--exa-paper) !important; opacity:0.7; }
 
 /* EXAMEN-PIEZAS:FIN */
+/* EXAMEN-NUEVOS-TIPOS:INICIO — verdadero/falso, memoria, rotular un diagrama y completar tabla (diseño aprobado 2026-11-30 en el lienzo). Capa: Motor Base, solo presentación. */
+/* Verdadero o falso: dos filas con insignia V/F, igual que las opciones */
+html[data-skin="examen"] #screen-exercise .tf-row{ display:flex; flex-direction:column; gap:0; margin-top:6px; }
+html[data-skin="examen"] #screen-exercise .tf-btn{ flex-direction:row; justify-content:flex-start; gap:12px; min-height:56px; padding:6px 8px; background:transparent; border:0; border-top:1px solid var(--exa-line); border-bottom:1px solid var(--exa-line); border-radius:0; box-shadow:none; color:var(--exa-ink); font:400 15px/20px var(--exa-sans); text-align:left; margin-bottom:-1px; animation:none; }
+html[data-skin="examen"] #screen-exercise .tf-btn::before{ content:"V"; display:flex; align-items:center; justify-content:center; flex:0 0 26px; width:26px; height:26px; box-sizing:border-box; border:1px solid var(--exa-ink); border-radius:2px; font-size:13px; font-weight:700; color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .tf-btn:nth-child(2)::before{ content:"F"; }
+html[data-skin="examen"] #screen-exercise .tf-btn .tf-icon{ display:none; }
+html[data-skin="examen"] #screen-exercise .tf-btn:active:not(:disabled){ background:var(--exa-tint); }
+html[data-skin="examen"] #screen-exercise .tf-btn.selected{ background:var(--exa-tint); border-bottom:2px solid var(--exa-blue); font-weight:600; box-shadow:none; color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .tf-btn.selected::before{ background:var(--exa-blue); border-color:var(--exa-blue); color:var(--exa-onc); }
+html[data-skin="examen"] #screen-exercise .tf-btn.correct{ background:var(--exa-okBg); border-bottom:2px solid var(--exa-ok); color:var(--exa-ink); font-weight:600; }
+html[data-skin="examen"] #screen-exercise .tf-btn.correct::before{ background:var(--exa-ok); border-color:var(--exa-ok); color:#04201C; }
+html[data-skin="examen"] #screen-exercise .tf-btn.correct::after{ content:"\2713"; margin-left:auto; color:var(--exa-okT); font-weight:800; }
+html[data-skin="examen"] #screen-exercise :is(.tf-btn.wrong,.tf-btn.wrong-first){ background:var(--exa-warnBg); border-bottom:2px solid var(--exa-warnB); color:var(--exa-ink); font-weight:600; }
+html[data-skin="examen"] #screen-exercise :is(.tf-btn.wrong,.tf-btn.wrong-first)::before{ background:var(--exa-warn); border-color:var(--exa-warn); color:#2B1A00; }
+html[data-skin="examen"] #screen-exercise :is(.tf-btn.wrong,.tf-btn.wrong-first)::after{ content:"!"; margin-left:auto; color:var(--exa-warnB); font-weight:800; }
+/* Memoria: dos columnas, dorso rayado con marco doble, palabra en serif, par con la misma letra */
+html[data-skin="examen"] #screen-exercise .memory-hint{ font:400 13px/19px var(--exa-sans); font-style:normal; color:var(--exa-ink2); text-align:left; margin:0 0 2px; }
+html[data-skin="examen"] #screen-exercise .memory-pairs-left{ display:flex; align-items:center; justify-content:space-between; margin:10px 0 0; font:700 10px/14px var(--exa-sans); letter-spacing:.22em; text-transform:uppercase; color:var(--exa-muted); }
+html[data-skin="examen"] #screen-exercise .memory-pairs-left b{ font:400 22px/1 var(--exa-serif); letter-spacing:0; text-transform:none; color:var(--exa-blue); }
+html[data-skin="examen"] #screen-exercise .memory-grid{ grid-template-columns:1fr 1fr; gap:8px; margin-top:8px; }
+html[data-skin="examen"] #screen-exercise .memory-card{ aspect-ratio:auto; height:86px; border-radius:2px; }
+html[data-skin="examen"] #screen-exercise :is(.memory-front,.memory-back){ border-radius:2px; box-shadow:none; filter:none; }
+html[data-skin="examen"] #screen-exercise .memory-front{ background-color:var(--exa-paper); background-image:repeating-linear-gradient(135deg,var(--exa-line2) 0,var(--exa-line2) 1px,transparent 1px,transparent 7px); border:1px solid var(--exa-line); box-shadow:inset 0 0 0 4px var(--exa-paper), inset 0 0 0 5px var(--exa-line); color:transparent; font-size:0; }
+html[data-skin="examen"] #screen-exercise .memory-back{ position:absolute; flex-direction:column; align-items:flex-start; justify-content:center; gap:3px; padding:10px; text-align:left; background:var(--exa-paper); border:1px solid var(--exa-line); color:var(--exa-ink); font:600 13px/17px var(--exa-sans); }
+html[data-skin="examen"] #screen-exercise .memory-back[data-side="a"]{ font:400 22px/24px var(--exa-serif); }
+html[data-skin="examen"] #screen-exercise .memory-back::before{ content:"SIGNIFICA"; font:700 9px/12px var(--exa-sans); letter-spacing:.2em; color:var(--exa-muted); }
+html[data-skin="examen"] #screen-exercise .memory-back[data-side="a"]::before{ content:"PALABRA"; }
+html[data-skin="examen"] #screen-exercise .memory-card.flipped .memory-back{ border:2px solid var(--exa-blue); background:var(--exa-tint); }
+html[data-skin="examen"] #screen-exercise .memory-card.wrong-flash .memory-back{ border:2px solid var(--exa-warnB); background:var(--exa-warnBg); animation:none; color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .memory-card.matched .memory-back{ border:2px solid var(--exa-ok); background:var(--exa-okBg); color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .memory-card.matched .memory-back::before{ color:var(--exa-okT); }
+html[data-skin="examen"] #screen-exercise .memory-card.matched .memory-back[data-let]::after{ content:attr(data-let); position:absolute; right:6px; top:6px; display:flex; align-items:center; justify-content:center; width:20px; height:20px; border-radius:2px; background:var(--exa-ok); color:#04201C; font:700 11px/1 var(--exa-sans); }
+/* Rotular un diagrama: marco doble, zonas numeradas, etiquetas como fichas */
+html[data-skin="examen"] #screen-exercise .ld-wrap{ gap:12px; align-items:stretch; }
+html[data-skin="examen"] #screen-exercise .ld-image-wrap{ max-width:none; width:auto; margin:6px; background:var(--exa-tint); box-shadow:0 0 0 1px var(--exa-ink), 0 0 0 5px var(--exa-paper), 0 0 0 6px var(--exa-line); }
+html[data-skin="examen"] #screen-exercise .ld-image-wrap img{ border-radius:0; }
+html[data-skin="examen"] #screen-exercise .ld-zone{ width:auto; min-width:26px; height:26px; box-sizing:border-box; padding:0 8px; display:flex; align-items:center; justify-content:center; border-radius:13px; border:2px dashed var(--exa-blue); background:var(--exa-paper); color:var(--exa-blue); font:700 12px/1 var(--exa-sans); white-space:nowrap; text-shadow:none; }
+html[data-skin="examen"] #screen-exercise .ld-zone.zone-sel{ background:var(--exa-tint); border-style:solid; }
+html[data-skin="examen"] #screen-exercise .ld-zone.has-tag:not(.correct):not(.wrong){ background:var(--exa-tint); border:2px solid var(--exa-blue); border-radius:3px; color:var(--exa-ink); font-size:12px; padding:0 8px; }
+html[data-skin="examen"] #screen-exercise .ld-zone.correct{ background:var(--exa-okBg); border:2px solid var(--exa-ok); border-radius:3px; color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .ld-zone.wrong{ background:var(--exa-warnBg); border:2px solid var(--exa-warnB); border-radius:3px; color:var(--exa-ink); animation:none; }
+html[data-skin="examen"] #screen-exercise .ld-tags{ justify-content:flex-start; gap:8px; padding:0; }
+html[data-skin="examen"] #screen-exercise .ld-tags::before{ content:"ETIQUETAS"; flex:0 0 100%; font:700 10px/14px var(--exa-sans); letter-spacing:.22em; color:var(--exa-muted); }
+html[data-skin="examen"] #screen-exercise .ld-tag{ display:inline-flex; align-items:center; min-height:36px; box-sizing:border-box; padding:0 12px; border-radius:2px; background:var(--exa-paper); color:var(--exa-ink); border:1px solid var(--exa-line); font:600 13px/1 var(--exa-sans); box-shadow:none; }
+html[data-skin="examen"] #screen-exercise .ld-tag.selected-tag{ border:2px solid var(--exa-blue); background:var(--exa-tint); box-shadow:none; transform:none; }
+html[data-skin="examen"] #screen-exercise .ld-tag.placed{ opacity:.35; border-style:dashed; }
+/* Completar tabla: filas de línea fina, celdas para completar subrayadas */
+html[data-skin="examen"] #screen-exercise .ex-table{ border-radius:0; box-shadow:none; margin:6px 0 10px; border-top:1px solid var(--exa-line); overflow:visible; }
+html[data-skin="examen"] #screen-exercise .ex-table th{ background:transparent; color:var(--exa-muted); font:700 10px/14px var(--exa-sans); letter-spacing:.22em; text-transform:uppercase; padding:14px 4px 10px; border:0; border-bottom:1px solid var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .ex-table td{ border:0; border-bottom:1px solid var(--exa-line); background:transparent !important; padding:6px 4px; height:60px; font:400 15px/20px var(--exa-sans); color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise .ex-table td:first-child{ font:400 20px/22px var(--exa-serif); }
+html[data-skin="examen"] #screen-exercise .ex-table td:has(.table-input){ background:var(--exa-tint) !important; border-bottom:2px solid var(--exa-blue); }
+html[data-skin="examen"] #screen-exercise .ex-table td:has(.table-input.correct){ background:var(--exa-okBg) !important; border-bottom-color:var(--exa-ok); }
+html[data-skin="examen"] #screen-exercise .ex-table td:has(.table-input.wrong){ background:var(--exa-warnBg) !important; border-bottom-color:var(--exa-warnB); }
+html[data-skin="examen"] #screen-exercise .table-input{ border:0; background:transparent; padding:8px 6px; font:400 15px/20px var(--exa-sans); color:var(--exa-ink); border-radius:0; width:100%; box-sizing:border-box; outline:none; }
+html[data-skin="examen"] #screen-exercise .table-input.correct, html[data-skin="examen"] #screen-exercise .table-input.wrong{ color:var(--exa-ink); font-weight:600; padding-right:30px; }
+html[data-skin="examen"] #screen-exercise .ex-table td{ position:relative; }
+html[data-skin="examen"] #screen-exercise .ex-table td:has(.table-input.correct)::after{ content:"\2713"; position:absolute; right:8px; top:50%; transform:translateY(-50%); color:var(--exa-okT); font-weight:800; }
+html[data-skin="examen"] #screen-exercise .ex-table td:has(.table-input.wrong)::after{ content:"!"; position:absolute; right:10px; top:50%; transform:translateY(-50%); color:var(--exa-warnB); font-weight:800; }
+html[data-skin="examen"] #screen-exercise .tf-pregunta{ margin:14px 0 6px; font:600 16px/22px var(--exa-sans); color:var(--exa-ink); }
+html[data-skin="examen"] #screen-exercise #exercise-image-zone:has(.pe-afirmacion){ display:flex; align-items:flex-start; gap:12px; margin-top:14px; }
+html[data-skin="examen"] #screen-exercise #exercise-image-zone:has(.pe-afirmacion)::before{ content:attr(data-n); flex:0 0 26px; width:26px; padding-top:0; font:400 46px/0.9 var(--exa-serif); color:var(--exa-blue); }
+html[data-skin="examen"] #screen-exercise #exercise-image-zone:has(.pe-afirmacion) .pe-ampliar{ display:none; }
+html[data-skin="examen"] #screen-exercise .pdp-estimulo.pe-afirmacion{ flex:1; min-width:0; text-align:center; font:400 24px/28px var(--exa-serif); }
+html[data-skin="examen"] #screen-exercise .pdp-estimulo.pe-afirmacion p{ margin:0; }
+html[data-skin="examen"] #screen-exercise .ld-titulo{ margin:6px 0 0; font:600 14px/20px var(--exa-sans); color:var(--exa-ink); align-self:flex-start; }
+html[data-skin="examen"] #screen-exercise .ld-oscuro{ display:none; }
+html[data-skin="examen"][data-theme="dark"] #screen-exercise .ld-claro{ display:none; }
+html[data-skin="examen"][data-theme="dark"] #screen-exercise .ld-oscuro{ display:block; }
+html[data-skin="examen"] #screen-exercise .ex-table{ table-layout:fixed; }
+/* EXAMEN-NUEVOS-TIPOS:FIN */
+
 /* ATELIER-PIEZAS:INICIO (generado por Assets/atelier/inyectar_atelier.py; no editar a mano) */
 :root{--atl-top:url('pdp-assets/bee56b417ece6006555a954312665430.webp');--atl-mid:url('pdp-assets/8a1c296e8f1a3af5d4884d293c1cfb90.webp');--atl-bot:url('pdp-assets/eaed6cb442c0f2902b3ff2eb407e9ad6.webp');--atl-brujula:url('pdp-assets/b3dc4467f87209dd521336ebf987aba5.webp');--atl-hoja:url('pdp-assets/2285241adffaad02ca97723ef1906ccd.webp');--atl-globo:url('pdp-assets/623ff547da80e8de568c8572ec8e436e.webp');--atl-cola:url('pdp-assets/bd693f420530e088e3c3aaf0b4ca558f.webp');--atl-globo-nube:url('pdp-assets/7776c39ed0db70034c8b3490e37369c1.webp');--atl-dest-amar-i:url('pdp-assets/e3cfdef827dab80583903ddba6426334.webp');--atl-dest-amar-d:url('pdp-assets/025ba236649c13158759e433db6eef29.webp');--atl-dest-esq-d:url('pdp-assets/dc8f75a309e2edf7d10a4631653f660b.webp');--atl-brujula-tutor:url('pdp-assets/a04cf4d871321c3672cb8e8abe32de22.webp');--atl-ronnie-senala:url('pdp-assets/7d1070f94c9a1bcb48420ec5e00971a3.webp');--atl-ronnie-piensa:url('pdp-assets/a4a40a31259cd0f1aaa415c51457e7e7.webp');--atl-ronnie-celebra:url('pdp-assets/f8c99a649981933af9bdb9ac1384776f.webp');--atl-ronnie-desconcertado:url('pdp-assets/15515e037a2c1f043e57407fe1710e81.webp');--atl-ronnie-sorprendido:url('pdp-assets/34e122666e48fb814fc7bf30f0107332.webp');--atl-ronnie-idea:url('pdp-assets/c42ef3711b9e3f7d4f4598676c408a74.webp')}
 /* ═══ Skin «Atelier» — fieltro cosido (2026-11-05, Director: kit definitivo de Matemática, MAT-27) ═══
@@ -8702,6 +8775,6 @@ body:not(:has(#screen-exercise.active)) .sy-pill-uno{display:none}
   </div>
 </div>
 
-<script src="pdp-assets/e31568217f7e7cdee2dfa31a47a7f12e.js"></script><script src="pdp-assets/a25b184de256b9157e5998119401312d.js"></script>
+<script src="pdp-assets/804fafbfa31074cc392f238f879d0b91.js"></script><script src="pdp-assets/e0336347e871e245e602c4dc2fbfb62b.js"></script>
 </body>
 </html>
