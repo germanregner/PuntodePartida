@@ -27,15 +27,15 @@ const _ASSET_DEDUP_23 = "pdp-assets/e0d1d89b00da3bb7b9e416199a64a2b3.mp3";
 const _ASSET_DEDUP_24 = "pdp-assets/ab75750c8f91ea9905c1b64a0ad5d600.mp3";
 const _ASSET_DEDUP_25 = "pdp-assets/825f9f553097e6e33ba3cc51ae83dafd.mp3";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-11-30T23:09:38.090Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-01T01:31:47.424Z
    Proyecto: projects/en-a2-ev02-free-time
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-11-30 20:09",
-  "id": "750141"
+  "fecha": "2026-11-30 22:31",
+  "id": "be8339"
 };
 
 const APP_CONFIG = {
@@ -51,6 +51,269 @@ const APP_CONFIG = {
   "lecturaEstilo": {
     "hoja": "pdp-assets/2852048e052be26e84f3bdf8d3e83607.webp",
     "bordes": "pdp-assets/d817d01eae567e3a7e55e3f2a94558f3.webp"
+  },
+  "compartirIA": true,
+  "novedades": {
+    "n": [],
+    "m": [
+      [
+        "EN-EV02-011",
+        "b73a2f31b2"
+      ],
+      [
+        "EN-EV02-016",
+        "e0258cdfb6"
+      ],
+      [
+        "EN-EV02-032",
+        "585b91378c"
+      ],
+      [
+        "EN-EV02-039",
+        "72cfbe3d86"
+      ],
+      [
+        "EN-EV02-512",
+        "ebac3877ac"
+      ],
+      [
+        "EN-EV02-057",
+        "09d66b3f14"
+      ],
+      [
+        "EN-EV02-063",
+        "6994b2513e"
+      ],
+      [
+        "EN-EV02-064",
+        "0a2067e550"
+      ],
+      [
+        "EN-EV02-083",
+        "307b27c280"
+      ],
+      [
+        "EN-EV02-085",
+        "0767261807"
+      ],
+      [
+        "EN-EV02-087",
+        "2c7a82eac8"
+      ],
+      [
+        "EN-EV02-089",
+        "2c6a297ff3"
+      ],
+      [
+        "EN-EV02-103",
+        "b2d4038735"
+      ],
+      [
+        "EN-EV02-104",
+        "6f0ebe07f1"
+      ],
+      [
+        "EN-EV02-105",
+        "0736b78471"
+      ],
+      [
+        "EN-EV02-114",
+        "2ed515b1af"
+      ],
+      [
+        "EN-EV02-120",
+        "2825d0e8a5"
+      ],
+      [
+        "EN-EV02-121",
+        "d74faa33e4"
+      ],
+      [
+        "EN-EV02-122",
+        "14c65ff10e"
+      ],
+      [
+        "EN-EV02-125",
+        "cbe9c3c38d"
+      ],
+      [
+        "EN-EV02-126",
+        "48bb686251"
+      ],
+      [
+        "EN-EV02-127",
+        "b302c7ac65"
+      ],
+      [
+        "EN-EV02-128",
+        "2420d87733"
+      ],
+      [
+        "EN-EV02-132",
+        "efb0b969a2"
+      ],
+      [
+        "EN-EV02-542",
+        "0594537cef"
+      ],
+      [
+        "EN-EV02-543",
+        "3a426b25c8"
+      ],
+      [
+        "EN-EV02-140",
+        "adb46cb406"
+      ],
+      [
+        "EN-EV02-143",
+        "c75e1e04c0"
+      ],
+      [
+        "EN-EV02-144",
+        "7b45355049"
+      ],
+      [
+        "EN-EV02-147",
+        "abcaeb5d2a"
+      ],
+      [
+        "EN-EV02-148",
+        "f454e44438"
+      ],
+      [
+        "EN-EV02-150",
+        "f584999c1e"
+      ],
+      [
+        "EN-EV02-155",
+        "7e797be267"
+      ],
+      [
+        "EN-EV02-556",
+        "85944add83"
+      ],
+      [
+        "EN-EV02-558",
+        "b7e284ac9f"
+      ],
+      [
+        "EN-EV02-164",
+        "adc44d63ab"
+      ],
+      [
+        "EN-EV02-171",
+        "6fe804cc97"
+      ],
+      [
+        "EN-EV02-172",
+        "4865a9eed2"
+      ],
+      [
+        "EN-EV02-173",
+        "4f2a098378"
+      ],
+      [
+        "EN-EV02-176",
+        "0e9bc46b57"
+      ],
+      [
+        "EN-EV02-177",
+        "2cbb372aa3"
+      ],
+      [
+        "EN-EV02-179",
+        "8876bd3eb1"
+      ],
+      [
+        "EN-EV02-185",
+        "906d250abb"
+      ],
+      [
+        "EN-EV02-187",
+        "8ebfdc8b03"
+      ],
+      [
+        "EN-EV02-188",
+        "4a012cef79"
+      ],
+      [
+        "EN-EV02-191",
+        "a6e93644df"
+      ],
+      [
+        "EN-EV02-193",
+        "fdad24871b"
+      ],
+      [
+        "EN-EV02-201",
+        "88a9c77c19"
+      ],
+      [
+        "EN-EV02-206",
+        "153673a01e"
+      ],
+      [
+        "EN-EV02-209",
+        "a8afb8a5f5"
+      ],
+      [
+        "EN-EV02-210",
+        "77d7f30d80"
+      ],
+      [
+        "EN-EV02-211",
+        "65fc2e6bc5"
+      ],
+      [
+        "EN-EV02-219",
+        "bac0ca3b8d"
+      ],
+      [
+        "EN-EV02-588",
+        "a53d8a2457"
+      ],
+      [
+        "EN-EV02-221",
+        "0f2ce0cbfb"
+      ],
+      [
+        "EN-EV02-227",
+        "a379e3e6fb"
+      ],
+      [
+        "EN-EV02-229",
+        "ca00cabab7"
+      ],
+      [
+        "EN-EV02-231",
+        "9078ebf3f0"
+      ],
+      [
+        "EN-EV02-241",
+        "ee540fb1fe"
+      ],
+      [
+        "EN-EV02-243",
+        "181593a2b3"
+      ],
+      [
+        "EN-EV02-244",
+        "3a83437e40"
+      ],
+      [
+        "EN-EV02-246",
+        "88be0679b7"
+      ],
+      [
+        "EN-EV02-249",
+        "ba58e329ef"
+      ],
+      [
+        "EN-EV02-250",
+        "5aaff252e8"
+      ]
+    ],
+    "q": 0
   }
 };
 
@@ -640,7 +903,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 3 palabras.",
+    "hint": "Son 3 palabras: empiezan con «l», «t», «m».",
     "feedbackExtra": "listen to music = escuchar música. Se escribe así: l-i-s-t-e-n  /  t-o  /  m-u-s-i-c.",
     "scaffold": {
       "example": {
@@ -816,7 +1079,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Mirá la mitad de la palabra de las compras: falta una letra.",
     "feedbackExtra": "shopping = ir de compras. Lleva dos p: s-h-o-p-p-i-n-g.",
     "scaffold": {
       "example": {
@@ -1645,7 +1908,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 9 letras.",
+    "hint": "Empieza con «W» (mayúscula) y tiene 9 letras.",
     "feedbackExtra": "Wednesday = miércoles. Se escribe así: W-e-d-n-e-s-d-a-y.",
     "scaffold": {
       "example": {
@@ -1886,7 +2149,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Falta una letra en el medio del día de la semana.",
     "feedbackExtra": "Wednesday lleva una d que no se pronuncia: W-e-d-n-e-s-d-a-y.",
     "scaffold": {
       "example": {
@@ -2173,7 +2436,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 8 letras.",
+    "hint": "Empieza con «T» (mayúscula) y tiene 8 letras.",
     "feedbackExtra": "Thursday = jueves. Se escribe así: T-h-u-r-s-d-a-y.",
     "scaffold": {
       "example": {
@@ -2702,7 +2965,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 10 letras.",
+    "hint": "Empieza con «h» y tiene 10 letras.",
     "feedbackExtra": "headphones = auriculares. Se escribe así: h-e-a-d-p-h-o-n-e-s.",
     "scaffold": {
       "example": {
@@ -2862,7 +3125,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 10 letras.",
+    "hint": "Empieza con «s» y tiene 10 letras.",
     "feedbackExtra": "smartphone = teléfono inteligente. Se escribe así: s-m-a-r-t-p-h-o-n-e.",
     "scaffold": {
       "example": {
@@ -2902,7 +3165,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Un sonido de esta palabra se escribe con dos letras distintas.",
     "feedbackExtra": "headphones = auriculares. Se escribe h-e-a-d-p-h-o-n-e-s, con ph.",
     "scaffold": {
       "example": {
@@ -3907,7 +4170,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 8 letras.",
+    "hint": "Empieza con «f» y tiene 8 letras.",
     "feedbackExtra": "forehead = frente. Se escribe así: f-o-r-e-h-e-a-d.",
     "scaffold": {
       "example": {
@@ -3973,7 +4236,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 8 letras.",
+    "hint": "Empieza con «S» (mayúscula) y tiene 8 letras.",
     "feedbackExtra": "Saturday = sábado. Se escribe así: S-a-t-u-r-d-a-y.",
     "scaffold": {
       "example": {
@@ -4031,7 +4294,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 4 letras.",
+    "hint": "Empieza con «f» y tiene 4 letras.",
     "feedbackExtra": "feet = pies. Se escribe así: f-e-e-t.",
     "scaffold": {
       "example": {
@@ -4105,7 +4368,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Mirá cómo termina la palabra: el final se escribe con dos letras.",
     "feedbackExtra": "mouth = boca. Termina en -th: m-o-u-t-h.",
     "scaffold": {
       "example": {
@@ -4833,7 +5096,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 7 letras.",
+    "hint": "Empieza con «W» (mayúscula) y tiene 7 letras.",
     "feedbackExtra": "weekend = fin de semana. Se escribe así: w-e-e-k-e-n-d.",
     "scaffold": {
       "example": {
@@ -4863,7 +5126,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 6 letras.",
+    "hint": "Empieza con «l» y tiene 6 letras.",
     "feedbackExtra": "laptop = computadora portátil. Se escribe así: l-a-p-t-o-p.",
     "scaffold": {
       "example": {
@@ -4893,7 +5156,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 8 letras.",
+    "hint": "Empieza con «T» (mayúscula) y tiene 8 letras.",
     "feedbackExtra": "Thursday = jueves. Se escribe así: T-h-u-r-s-d-a-y.",
     "scaffold": {
       "example": {
@@ -5211,7 +5474,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Un sonido de la segunda mitad se escribe con dos letras distintas.",
     "feedbackExtra": "smartphone = teléfono inteligente. Se escribe con ph: s-m-a-r-t-p-h-o-n-e.",
     "scaffold": {
       "example": {
@@ -5516,7 +5779,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! My uncle teaches Maths at a school.",
     "feedbackWrong": "Con una sola persona el verbo cambia: pensá cómo termina «teach».",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Termina en -ch: fijate qué se agrega.",
     "feedbackExtra": "My uncle = he → teach + es = teaches. Los verbos que terminan en -ch agregan -es.",
     "scaffold": {
       "example": {
@@ -5546,7 +5809,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 4 palabras; escuchalas de a una.",
+    "hint": "Son 4 palabras; el verbo de ella lleva una letra extra al final.",
     "feedbackExtra": "\"She plays the piano.\" = Ella toca el piano.",
     "scaffold": {
       "example": {
@@ -5576,7 +5839,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona el verbo no queda igual: pensá cómo termina «go».",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Termina en una vocal: fijate qué se agrega.",
     "feedbackExtra": "Ben = he → go + es = goes. Los verbos que terminan en -o agregan -es.",
     "scaffold": {
       "example": {
@@ -5694,7 +5957,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 4 palabras; escuchalas de a una.",
+    "hint": "Son 4 palabras; el verbo de él lleva una terminación especial.",
     "feedbackExtra": "\"My brother watches TV.\" = Mi hermano ve la tele.",
     "scaffold": {
       "example": {
@@ -5724,7 +5987,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona el verbo no queda igual: pensá qué se le agrega.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es un verbo de oír: agregale una letra.",
     "feedbackExtra": "My sister = she → listen + s = listens.",
     "scaffold": {
       "example": {
@@ -5761,7 +6024,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "El verbo no concuerda con «my brother»: revisá cómo termina.",
-    "hint": "Fijate en el verbo: el sujeto es una sola persona.",
+    "hint": "Mirá cómo termina «watch»: pide una terminación especial.",
     "feedbackExtra": "My brother = he → watch + es = watches. Los verbos en -ch agregan -es.",
     "scaffold": {
       "example": {
@@ -5798,7 +6061,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Con he el verbo agrega algo: falta una letra antes de la s.",
     "feedbackExtra": "He = él → go + es = goes: g-o-e-s.",
     "scaffold": {
       "example": {
@@ -5937,7 +6200,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona el verbo no queda igual: pensá qué se le agrega.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es el caso más simple: se agrega una sola letra.",
     "feedbackExtra": "My cousin = he / she → speak + s = speaks.",
     "scaffold": {
       "example": {
@@ -6446,7 +6709,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Hay una palabra cuyo final no concuerda con quién hace la acción: buscala.",
-    "hint": "Fijate en el verbo: el sujeto es una sola persona.",
+    "hint": "Mirá cómo termina «study» con she: la y cambia.",
     "feedbackExtra": "She + study → studies: la y pasa a -ies.",
     "scaffold": {
       "example": {
@@ -6483,7 +6746,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Hay una palabra cuyo final no concuerda con quién hace la acción: buscala.",
-    "hint": "Fijate en el verbo: el sujeto es una sola persona.",
+    "hint": "Mirá «go» con una sola persona: pide más letras.",
     "feedbackExtra": "My dad = he → go + es = goes.",
     "scaffold": {
       "example": {
@@ -6797,7 +7060,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 4 palabras; escuchalas de a una.",
+    "hint": "Son 4 palabras; la segunda dice cada cuánto.",
     "feedbackExtra": "\"We sometimes chat online.\" = A veces chateamos en línea.",
     "scaffold": {
       "example": {
@@ -6901,7 +7164,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 4 palabras; escuchalas de a una.",
+    "hint": "Son 4 palabras; la tercera dice cada cuánto.",
     "feedbackExtra": "\"She is always happy.\" = Ella siempre está feliz.",
     "scaffold": {
       "example": {
@@ -6938,7 +7201,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Falta algo en el verbo: con he / she / it hay un cambio.",
-    "hint": "Fijate en el verbo: el sujeto es una sola persona.",
+    "hint": "Mirá el verbo después de «never»: ¿qué le falta?",
     "feedbackExtra": "He never plays chess. Con he el verbo lleva -s, aunque el adverbio esté antes.",
     "scaffold": {
       "example": {
@@ -7041,7 +7304,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Sobra una letra repetida en la mitad de la palabra.",
     "feedbackExtra": "always = siempre. Se escribe con una sola l en el medio: a-l-w-a-y-s.",
     "scaffold": {
       "example": {
@@ -7077,7 +7340,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! My brother plays football on Sundays.",
     "feedbackWrong": "Con una sola persona el verbo cambia: revisá cómo termina.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es un verbo de deporte: agregale una letra.",
     "feedbackExtra": "My brother = he → play + s = plays.",
     "scaffold": {
       "example": {
@@ -7121,7 +7384,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona el verbo no queda igual: pensá cómo termina «go».",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Termina en o: fijate qué se agrega.",
     "feedbackExtra": "She = she → go + es = goes.",
     "scaffold": {
       "example": {
@@ -7313,7 +7576,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! I often play chess.",
     "feedbackWrong": "Revisá dónde va el adverbio: depende del verbo de la oración.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "La palabra de frecuencia va pegada al verbo, antes de él.",
     "feedbackExtra": "I often play chess. Con otros verbos, el adverbio va antes.",
     "scaffold": {
       "example": {
@@ -7722,7 +7985,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! She always plays chess.",
     "feedbackWrong": "Revisá dónde va el adverbio: depende del verbo de la oración.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "Con una persona el verbo lleva -s; la frecuencia va antes.",
     "feedbackExtra": "She always plays chess.",
     "scaffold": {
       "example": {
@@ -7828,7 +8091,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! They never do homework on Sundays.",
     "feedbackWrong": "Revisá dónde va el adverbio: depende del verbo de la oración.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "La frecuencia va entre quién y el verbo; el día va al final.",
     "feedbackExtra": "They never do homework on Sundays.",
     "scaffold": {
       "example": {
@@ -8338,7 +8601,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona la forma de «tener» cambia: no es la de I, you, we, they.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Se parece a «have», pero cambia para she.",
     "feedbackExtra": "She = ella → has got. She has got earrings.",
     "scaffold": {
       "example": {
@@ -8603,7 +8866,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! Tom never plays computer games.",
     "feedbackWrong": "Revisá el orden: quién, cuántas veces y qué hace.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "Una persona: verbo con -s; frecuencia antes.",
     "feedbackExtra": "Tom never plays computer games. El adverbio va antes del verbo.",
     "scaffold": {
       "example": {
@@ -8631,7 +8894,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 9 letras.",
+    "hint": "Empieza con «m» y tiene 9 letras.",
     "feedbackExtra": "moustache = bigote. Se escribe así: m-o-u-s-t-a-c-h-e.",
     "scaffold": {
       "example": {
@@ -8680,7 +8943,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! We often play computer games.",
     "feedbackWrong": "Revisá el orden de la oración: quién, el adverbio y el verbo con su objeto.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "Con varias personas el verbo no cambia; la frecuencia va antes.",
     "feedbackExtra": "We often play computer games.",
     "scaffold": {
       "example": {
@@ -8768,7 +9031,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 8 letras.",
+    "hint": "Empieza con «e» y tiene 8 letras.",
     "feedbackExtra": "earrings = aros. Se escribe así: e-a-r-r-i-n-g-s.",
     "scaffold": {
       "example": {
@@ -8806,7 +9069,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Falta una letra repetida cerca del final.",
     "feedbackExtra": "glasses = anteojos. Lleva dos s: g-l-a-s-s-e-s.",
     "scaffold": {
       "example": {
@@ -8895,7 +9158,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona el verbo de la ropa cambia: pensá qué se le agrega.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es el verbo de la ropa: agregale una letra.",
     "feedbackExtra": "She wears glasses. wear + s = wears.",
     "scaffold": {
       "example": {
@@ -9522,7 +9785,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! My sister doesn't like pop music.",
     "feedbackWrong": "Con una sola persona el negativo es distinto; pensá en la forma de he / she / it.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es la palabra negativa de he / she / it.",
     "feedbackExtra": "My sister = she → doesn't + like (sin -s). Negativo de he / she / it: doesn't.",
     "scaffold": {
       "example": {
@@ -9590,7 +9853,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Para preguntar con he / she / it se usa una palabra distinta de la de I, you, we, they.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Abre la pregunta: es el auxiliar de he / she / it.",
     "feedbackExtra": "Con she se pregunta con Does + sujeto + verbo sin -s.",
     "scaffold": {
       "example": {
@@ -9620,7 +9883,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 4 palabras; escuchalas de a una.",
+    "hint": "Son 4 palabras; la segunda lleva un apóstrofe.",
     "feedbackExtra": "\"I don't play chess.\" = Yo no juego al ajedrez.",
     "scaffold": {
       "example": {
@@ -9716,7 +9979,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 5 palabras; escuchalas de a una.",
+    "hint": "Son 5 palabras; es una pregunta y abre con el auxiliar.",
     "feedbackExtra": "\"Does she play the guitar?\" = ¿Ella toca la guitarra?",
     "scaffold": {
       "example": {
@@ -9776,7 +10039,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Falta una letra repetida en el medio.",
     "feedbackExtra": "earrings = aros. Lleva dos r: e-a-r-r-i-n-g-s.",
     "scaffold": {
       "example": {
@@ -10005,7 +10268,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! Does Ana speak French?",
     "feedbackWrong": "Para preguntar con una sola persona se usa una palabra auxiliar: no es la de ser ni la de estar.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Abre la pregunta: es el auxiliar de he / she / it.",
     "feedbackExtra": "Does + sujeto + verbo sin -s: Does Ana speak French?",
     "scaffold": {
       "example": {
@@ -10643,7 +10906,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 9 letras.",
+    "hint": "Empieza con «W» (mayúscula) y tiene 9 letras.",
     "feedbackExtra": "Wednesday = miércoles. Se escribe así: W-e-d-n-e-s-d-a-y.",
     "scaffold": {
       "example": {
@@ -10724,7 +10987,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Falta una letra después de la m.",
     "feedbackExtra": "sometimes = a veces. Se escribe s-o-m-e-t-i-m-e-s.",
     "scaffold": {
       "example": {
@@ -10759,7 +11022,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Falta un signo chiquito entre dos letras.",
     "feedbackExtra": "don't = do not. Lleva un apóstrofe: d-o-n-'-t.",
     "scaffold": {
       "example": {
@@ -10795,7 +11058,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Falta algo en el verbo: con he / she / it hay un cambio.",
-    "hint": "Fijate en el verbo: el sujeto es una sola persona.",
+    "hint": "Mirá el verbo que sigue a «sometimes»: le falta algo.",
     "feedbackExtra": "He sometimes dances at parties. Con he el verbo lleva -s.",
     "scaffold": {
       "example": {
@@ -11056,7 +11319,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! She often plays chess.",
     "feedbackWrong": "Revisá el orden: quién, cuántas veces y qué hace.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "La frecuencia va antes del verbo, que lleva -s.",
     "feedbackExtra": "She often plays chess. El adverbio va antes del verbo.",
     "scaffold": {
       "example": {
@@ -11160,7 +11423,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Tiene 6 letras.",
+    "hint": "Empieza con «S» (mayúscula) y tiene 6 letras.",
     "feedbackExtra": "Sunday = domingo. Se escribe así: S-u-n-d-a-y.",
     "scaffold": {
       "example": {
@@ -11224,7 +11487,7 @@ const EXERCISES_M0 = [
     "correct": 0,
     "feedback": "¡Correcto! plays",
     "feedbackWrong": "Con una sola persona el verbo cambia: revisá cómo termina.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es un verbo de deporte: agregale una letra.",
     "feedbackExtra": "Leo = he → play + s = plays.",
     "scaffold": {
       "example": {
@@ -11402,7 +11665,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! My brother studies English at school.",
     "feedbackWrong": "Con una sola persona el verbo cambia: pensá cómo termina «study».",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Termina en consonante + y: fijate qué pasa.",
     "feedbackExtra": "My brother = he → study: la y pasa a -ies = studies.",
     "scaffold": {
       "example": {
@@ -11485,7 +11748,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! Tom often plays computer games.",
     "feedbackWrong": "Revisá el orden de la oración: quién, cuántas veces, qué hace y qué.",
-    "hint": "Con otros verbos el adverbio va antes del verbo.",
+    "hint": "Primero quién, después la frecuencia y recién el verbo.",
     "feedbackExtra": "Tom often plays computer games.",
     "scaffold": {
       "example": {
@@ -11569,7 +11832,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Con una sola persona el verbo no queda igual: pensá cómo termina «do».",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es el verbo hacer: termina en o.",
     "feedbackExtra": "Dan = he → do + es = does.",
     "scaffold": {
       "example": {
@@ -11882,7 +12145,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto! My sister doesn't like pop music.",
     "feedbackWrong": "Con una sola persona el negativo es distinto; pensá en la forma de he / she / it.",
-    "hint": "Mirá el sujeto: es una sola persona.",
+    "hint": "Es la palabra negativa de he / she / it.",
     "feedbackExtra": "My sister = she → doesn't + like (sin -s).",
     "scaffold": {
       "example": {
@@ -11942,7 +12205,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 6 palabras; escuchalas de a una.",
+    "hint": "Son 6 palabras; el verbo de ella lleva una letra extra.",
     "feedbackExtra": "\"She plays the piano after school.\" = Ella toca el piano después de la escuela.",
     "scaffold": {
       "example": {
@@ -11974,7 +12237,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 4 palabras; escuchalas de a una.",
+    "hint": "Son 4 palabras; la segunda dice cuántas veces.",
     "feedbackExtra": "\"I never eat insects.\" = Yo nunca como insectos.",
     "scaffold": {
       "example": {
@@ -12043,7 +12306,7 @@ const EXERCISES_M0 = [
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Alguna letra o palabra no coincide con el audio: escuchalo de nuevo, de a poco.",
-    "hint": "Son 5 palabras; escuchalas de a una.",
+    "hint": "Son 5 palabras; la segunda es el negativo de él.",
     "feedbackExtra": "\"He doesn't like pop music.\" = No le gusta la música pop.",
     "scaffold": {
       "example": {
@@ -12127,7 +12390,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "Falta una letra en el medio, antes del final.",
     "feedbackExtra": "often = seguido. Se escribe o-f-t-e-n, con una t.",
     "scaffold": {
       "example": {
@@ -12164,7 +12427,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [],
     "feedback": "¡Eso! Encontraste el error.",
     "feedbackWrong": "Leé cada palabra despacio, letra por letra: una no está escrita como en inglés.",
-    "hint": "Una palabra tiene letras de más o de menos.",
+    "hint": "El final de la palabra se escribe con más letras de las que oís.",
     "feedbackExtra": "moustache = bigote. Termina en -che: m-o-u-s-t-a-c-h-e.",
     "scaffold": {
       "example": {
