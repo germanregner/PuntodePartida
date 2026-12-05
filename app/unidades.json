@@ -1,7 +1,7 @@
 {
   "formato": "unidades-v1",
   "nota": "Registro de las Unidades instalables de la app. El service worker (sw.js) solo guarda para uso sin internet las páginas listadas acá, y solo cuando se abren. Sumar una Unidad = publicar su página + sus recursos y agregar una línea acá; sw.js no se toca. Lo mantiene promover_app.mjs.",
-  "entrada": "en-a2-ev02-free-time.html",
+  "entrada": "en-a2-ev03-free-time.html",
   "unidades": [
     {
       "id": "go-01-fundamentos-organizaciones",
@@ -14,16 +14,6 @@
       "para": "director"
     },
     {
-      "id": "en-a2-ev02-free-time",
-      "pagina": "en-a2-ev02-free-time.html",
-      "titulo": "Free Time 2",
-      "materia": "Inglés",
-      "claveApp": "pdp_Free_Time_2",
-      "total": 339,
-      "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png",
-      "para": "santy"
-    },
-    {
       "id": "cn-03-cambio-climatico",
       "pagina": "ensayo/cn-03-cambio-climatico.html",
       "titulo": "El cambio climático",
@@ -32,6 +22,16 @@
       "total": 46,
       "icono": "pdp-assets/ce2343b11dc9a96af94af64592261b38.png",
       "para": "luca"
+    },
+    {
+      "id": "en-a2-ev03-free-time",
+      "pagina": "en-a2-ev03-free-time.html",
+      "titulo": "Free Time 3",
+      "materia": "Inglés",
+      "claveApp": "pdp_Free_Time_3",
+      "total": 70,
+      "icono": "pdp-assets/ce2343b11dc9a96af94af64592261b38.png",
+      "para": "santy"
     }
   ],
   "pruebas": [
