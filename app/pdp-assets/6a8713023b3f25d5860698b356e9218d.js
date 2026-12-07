@@ -1,58 +1,59 @@
 
 
 const _ASSET_DEDUP_0 = "../pdp-assets/09c6ff6fbf91136cff481d96749a6bf7.png";
-const _ASSET_DEDUP_1 = "../pdp-assets/1aae124f780469f02360c62f5cfcf3fa.jpg";
-const _ASSET_DEDUP_2 = "../pdp-assets/b1d40c05a4b27af023255264898eff2e.png";
-const _ASSET_DEDUP_3 = "../pdp-assets/569b76072566f68d2f8b0e6f3bf57d7f.png";
-const _ASSET_DEDUP_4 = "../pdp-assets/956d2188a0d284b7e0a1f837b8b5f866.png";
-const _ASSET_DEDUP_5 = "../pdp-assets/2cceabf77925bccb59b5183b27204edb.png";
-const _ASSET_DEDUP_6 = "../pdp-assets/5b527aa31ed66ec451eb51b052cb2633.png";
-const _ASSET_DEDUP_7 = "../pdp-assets/9d669127fb0c134747c4d12229c550aa.png";
-const _ASSET_DEDUP_8 = "../pdp-assets/981768ee82e762cab7794934ed7d2d9b.png";
-const _ASSET_DEDUP_9 = "../pdp-assets/e6fa933fab214c1578230273e537b09f.jpg";
-const _ASSET_DEDUP_10 = "../pdp-assets/61512b1369bed17a147187b411b2fad2.png";
-const _ASSET_DEDUP_11 = "../pdp-assets/ad78eeb494cb473ea07a889f0e60c59d.png";
-const _ASSET_DEDUP_12 = "../pdp-assets/edc575c2fbe5b04b2f33ac8618969e81.png";
-const _ASSET_DEDUP_13 = "../pdp-assets/0921e6e4836507f7b71d04bd5e2e341d.png";
-const _ASSET_DEDUP_14 = "../pdp-assets/2f9d11c9e94191c8cab1dc8e72b7355a.png";
-const _ASSET_DEDUP_15 = "../pdp-assets/5982c5ea470c1aec215e104f6e1ea95a.png";
-const _ASSET_DEDUP_16 = "../pdp-assets/032ca0ccc93e99541340abfdaf2f84ff.jpg";
-const _ASSET_DEDUP_17 = "../pdp-assets/f38a700469ddcdfe33f384e0dba30506.png";
-const _ASSET_DEDUP_18 = "../pdp-assets/24ba8576ae4f78af96e5751236a2a7e6.png";
-const _ASSET_DEDUP_19 = "../pdp-assets/66dfd2b40e8b86a3f7754f201527fe7d.png";
-const _ASSET_DEDUP_20 = "../pdp-assets/5db0cc90f03642fd56ee73e8b44ebef9.jpg";
-const _ASSET_DEDUP_21 = "../pdp-assets/528e43088e23b646417eeafc6b78bc52.png";
-const _ASSET_DEDUP_22 = "../pdp-assets/3ca5e9ed1bff7a5162b4619b5da7dd56.jpg";
-const _ASSET_DEDUP_23 = "../pdp-assets/f2766273e4ff28bd5063b61c1a65720f.png";
-const _ASSET_DEDUP_24 = "../pdp-assets/4fa742f7c607dd0a4406db38e523d76d.png";
-const _ASSET_DEDUP_25 = "../pdp-assets/9009944f5a8015d4b2da35079108c112.jpg";
-const _ASSET_DEDUP_26 = "../pdp-assets/772bfc0d1dd2e3056c585470d642eddc.jpg";
-const _ASSET_DEDUP_27 = "../pdp-assets/087985807413052528ce11d021fc129d.jpg";
-const _ASSET_DEDUP_28 = "../pdp-assets/daa35f68203b9b2d17d3b316a54ebada.jpg";
-const _ASSET_DEDUP_29 = "../pdp-assets/6b2c0cb3bc48e39c5d003e64913a270d.jpg";
-const _ASSET_DEDUP_30 = "../pdp-assets/9426b66f8d8968bd947d8ca224384d2e.jpg";
-const _ASSET_DEDUP_31 = "../pdp-assets/18ad8eed8da2b4542a919b102f560ffc.jpg";
-const _ASSET_DEDUP_32 = "../pdp-assets/a38c31cfedb73aac282f6d172798cfb9.jpg";
-const _ASSET_DEDUP_33 = "../pdp-assets/6a4177fed3d4c99ba8373303d1327295.png";
-const _ASSET_DEDUP_34 = "../pdp-assets/8848b4b6c14a97cb8f79aacad1ab629d.png";
-const _ASSET_DEDUP_35 = "../pdp-assets/8a8cac192427fa304801e29a396a02be.jpg";
-const _ASSET_DEDUP_36 = "../pdp-assets/20d9cf077f4d8d50c4ec0df92e4992e5.jpg";
-const _ASSET_DEDUP_37 = "../pdp-assets/22ac1d646fe0aa51ff28ba7ea5a1fb7e.jpg";
-const _ASSET_DEDUP_38 = "../pdp-assets/29e928e917f70c7f8db076196c8a6bbb.jpg";
-const _ASSET_DEDUP_39 = "../pdp-assets/749ed8b0e237ca4e68cac17cba5139d8.jpg";
-const _ASSET_DEDUP_40 = "../pdp-assets/465cf5cb04e039991f799124bf08da6d.jpg";
-const _ASSET_DEDUP_41 = "../pdp-assets/91bbe7357f143114b982a3162cccb4a6.jpg";
-const _ASSET_DEDUP_42 = "../pdp-assets/22cbb41a64375fa756832af4f47a7bc8.jpg";
+const _ASSET_DEDUP_1 = "../pdp-assets/c8fb37ccdcf2b2e58599dfe69194f8d4.jpg";
+const _ASSET_DEDUP_2 = "../pdp-assets/f38a700469ddcdfe33f384e0dba30506.png";
+const _ASSET_DEDUP_3 = "../pdp-assets/b1d40c05a4b27af023255264898eff2e.png";
+const _ASSET_DEDUP_4 = "../pdp-assets/569b76072566f68d2f8b0e6f3bf57d7f.png";
+const _ASSET_DEDUP_5 = "../pdp-assets/956d2188a0d284b7e0a1f837b8b5f866.png";
+const _ASSET_DEDUP_6 = "../pdp-assets/2cceabf77925bccb59b5183b27204edb.png";
+const _ASSET_DEDUP_7 = "../pdp-assets/5b527aa31ed66ec451eb51b052cb2633.png";
+const _ASSET_DEDUP_8 = "../pdp-assets/9d669127fb0c134747c4d12229c550aa.png";
+const _ASSET_DEDUP_9 = "../pdp-assets/981768ee82e762cab7794934ed7d2d9b.png";
+const _ASSET_DEDUP_10 = "../pdp-assets/e6fa933fab214c1578230273e537b09f.jpg";
+const _ASSET_DEDUP_11 = "../pdp-assets/61512b1369bed17a147187b411b2fad2.png";
+const _ASSET_DEDUP_12 = "../pdp-assets/ad78eeb494cb473ea07a889f0e60c59d.png";
+const _ASSET_DEDUP_13 = "../pdp-assets/edc575c2fbe5b04b2f33ac8618969e81.png";
+const _ASSET_DEDUP_14 = "../pdp-assets/0921e6e4836507f7b71d04bd5e2e341d.png";
+const _ASSET_DEDUP_15 = "../pdp-assets/2f9d11c9e94191c8cab1dc8e72b7355a.png";
+const _ASSET_DEDUP_16 = "../pdp-assets/1aae124f780469f02360c62f5cfcf3fa.jpg";
+const _ASSET_DEDUP_17 = "../pdp-assets/5982c5ea470c1aec215e104f6e1ea95a.png";
+const _ASSET_DEDUP_18 = "../pdp-assets/032ca0ccc93e99541340abfdaf2f84ff.jpg";
+const _ASSET_DEDUP_19 = "../pdp-assets/24ba8576ae4f78af96e5751236a2a7e6.png";
+const _ASSET_DEDUP_20 = "../pdp-assets/66dfd2b40e8b86a3f7754f201527fe7d.png";
+const _ASSET_DEDUP_21 = "../pdp-assets/5db0cc90f03642fd56ee73e8b44ebef9.jpg";
+const _ASSET_DEDUP_22 = "../pdp-assets/528e43088e23b646417eeafc6b78bc52.png";
+const _ASSET_DEDUP_23 = "../pdp-assets/3ca5e9ed1bff7a5162b4619b5da7dd56.jpg";
+const _ASSET_DEDUP_24 = "../pdp-assets/f2766273e4ff28bd5063b61c1a65720f.png";
+const _ASSET_DEDUP_25 = "../pdp-assets/4fa742f7c607dd0a4406db38e523d76d.png";
+const _ASSET_DEDUP_26 = "../pdp-assets/9009944f5a8015d4b2da35079108c112.jpg";
+const _ASSET_DEDUP_27 = "../pdp-assets/772bfc0d1dd2e3056c585470d642eddc.jpg";
+const _ASSET_DEDUP_28 = "../pdp-assets/087985807413052528ce11d021fc129d.jpg";
+const _ASSET_DEDUP_29 = "../pdp-assets/daa35f68203b9b2d17d3b316a54ebada.jpg";
+const _ASSET_DEDUP_30 = "../pdp-assets/6b2c0cb3bc48e39c5d003e64913a270d.jpg";
+const _ASSET_DEDUP_31 = "../pdp-assets/9426b66f8d8968bd947d8ca224384d2e.jpg";
+const _ASSET_DEDUP_32 = "../pdp-assets/18ad8eed8da2b4542a919b102f560ffc.jpg";
+const _ASSET_DEDUP_33 = "../pdp-assets/a38c31cfedb73aac282f6d172798cfb9.jpg";
+const _ASSET_DEDUP_34 = "../pdp-assets/6a4177fed3d4c99ba8373303d1327295.png";
+const _ASSET_DEDUP_35 = "../pdp-assets/8848b4b6c14a97cb8f79aacad1ab629d.png";
+const _ASSET_DEDUP_36 = "../pdp-assets/8a8cac192427fa304801e29a396a02be.jpg";
+const _ASSET_DEDUP_37 = "../pdp-assets/20d9cf077f4d8d50c4ec0df92e4992e5.jpg";
+const _ASSET_DEDUP_38 = "../pdp-assets/22ac1d646fe0aa51ff28ba7ea5a1fb7e.jpg";
+const _ASSET_DEDUP_39 = "../pdp-assets/29e928e917f70c7f8db076196c8a6bbb.jpg";
+const _ASSET_DEDUP_40 = "../pdp-assets/749ed8b0e237ca4e68cac17cba5139d8.jpg";
+const _ASSET_DEDUP_41 = "../pdp-assets/465cf5cb04e039991f799124bf08da6d.jpg";
+const _ASSET_DEDUP_42 = "../pdp-assets/91bbe7357f143114b982a3162cccb4a6.jpg";
+const _ASSET_DEDUP_43 = "../pdp-assets/22cbb41a64375fa756832af4f47a7bc8.jpg";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-11-10T10:19:21.723Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-07T13:53:24.544Z
    Proyecto: C:\Users\germa\OneDrive\Escritorio\Punto de partida\_trabajo\2026-10-19-mundos\unidad_mundos
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-11-10 07:19",
-  "id": "faa97e"
+  "fecha": "2026-12-07 10:53",
+  "id": "260199"
 };
 
 const APP_CONFIG = {
@@ -257,10 +258,285 @@ const EXERCISES_M0 = [
     "stage": "Producción guiada",
     "skill": "PROD_01",
     "difficulty": 2,
+    "question": "Decile al médico quién es Sam.",
+    "feedback": "¡La ficha quedó completa!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-ficha-sam-l1",
+      "tipo": "ficha",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L1",
+      "titulo": "Decile al médico quién es Sam.",
+      "consigna": {
+        "banner": "El médico llena la ficha de Sam. Armá lo que Sam le dice.",
+        "tip": "Tocá las frases en orden y después mirá cómo queda la ficha."
+      },
+      "escena": {
+        "hablante": "Sam",
+        "receptor": "el médico",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Ficha del hospital",
+        "tableroSub": "Datos de Sam",
+        "rotuloArmado": "Lo que dice Sam · en orden",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-libreta-azul-alta",
+        "fichaCeldas": {
+          "name": [
+            126,
+            128,
+            470,
+            54
+          ],
+          "age": [
+            126,
+            186,
+            470,
+            54
+          ],
+          "from": [
+            126,
+            244,
+            470,
+            54
+          ],
+          "lives": [
+            126,
+            302,
+            470,
+            54
+          ],
+          "school": [
+            126,
+            360,
+            470,
+            54
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 520,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          150,
+          38,
+          330,
+          62
+        ],
+        "fichaMax": 350,
+        "fichaEtiquetaPct": 50,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la ficha de datos",
+        "receptor": "el médico",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡La ficha quedó completa!",
+        "okTexto": "Los cinco datos coinciden.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "name",
+          "etiqueta": "Name",
+          "sub": "Nombre",
+          "pista": "Sam",
+          "imagen": "mundo-campo-nombre",
+          "img": _ASSET_DEDUP_11
+        },
+        {
+          "id": "age",
+          "etiqueta": "Age",
+          "sub": "Edad",
+          "pista": "12 años",
+          "imagen": "mundo-campo-edad",
+          "img": _ASSET_DEDUP_12
+        },
+        {
+          "id": "from",
+          "etiqueta": "From",
+          "sub": "De dónde es",
+          "pista": "Australia",
+          "imagen": "mundo-campo-pais",
+          "img": _ASSET_DEDUP_13
+        },
+        {
+          "id": "lives",
+          "etiqueta": "Lives in",
+          "sub": "Dónde vive",
+          "pista": "Perth",
+          "imagen": "mundo-campo-vive",
+          "img": _ASSET_DEDUP_14
+        },
+        {
+          "id": "school",
+          "etiqueta": "School",
+          "sub": "Escuela",
+          "pista": "Hill",
+          "imagen": "mundo-icono-escuela",
+          "img": _ASSET_DEDUP_15
+        }
+      ],
+      "objetivo": {
+        "name": "Sam",
+        "age": "12",
+        "from": "Australia",
+        "lives": "Perth",
+        "school": "Hill School"
+      },
+      "piezas": [
+        {
+          "id": "b",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "age": "13"
+          }
+        },
+        {
+          "id": "c",
+          "texto": "I'm Sam.",
+          "efecto": {
+            "name": "Sam"
+          }
+        },
+        {
+          "id": "z",
+          "texto": "I go to River School.",
+          "efecto": {
+            "school": "River School"
+          }
+        },
+        {
+          "id": "f",
+          "texto": "I'm twelve.",
+          "efecto": {
+            "age": "12"
+          }
+        },
+        {
+          "id": "x",
+          "texto": "I live from Australia.",
+          "efecto": null,
+          "forma": {
+            "campo": "from",
+            "valor": "live from Australia"
+          }
+        },
+        {
+          "id": "h",
+          "texto": "I'm from Australia.",
+          "efecto": {
+            "from": "Australia"
+          }
+        },
+        {
+          "id": "a",
+          "texto": "I live in Perth.",
+          "efecto": {
+            "lives": "Perth"
+          }
+        },
+        {
+          "id": "d",
+          "texto": "I go to Hill School.",
+          "efecto": {
+            "school": "Hill School"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        },
+        {
+          "id": "h5"
+        }
+      ],
+      "reacciones": {},
+      "demo": {
+        "error": {
+          "h1": "c",
+          "h2": "b",
+          "h3": "h",
+          "h4": "x",
+          "h5": "z"
+        }
+      },
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Ficha - Sam (clase)",
+      "enListado": false,
+      "ejercicioId": "EN-A2-U01-819",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-801",
+      "ambientacion": "cuento",
+      "ayudas": [
+        "La frase con from dice el país; la frase con live in dice la ciudad. Con I'm también van el nombre y la edad.",
+        "Compará la ficha con los datos de Sam, fila por fila. La fila marcada la escribió una frase que dice otro dato."
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "La frase con from dice el país; la frase con live in dice la ciudad. Con I'm también van el nombre y la edad."
+    },
+    "feedbackExtra": "Compará la ficha con los datos de Sam, fila por fila. La fila marcada la escribió una frase que dice otro dato."
+  },
+  {
+    "id": "MUNDOS-002",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
     "question": "Decile a Leo quién es Maya.",
     "feedback": "¡La ficha quedó igual al carnet!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_1,
+    "avatar": _ASSET_DEDUP_16,
     "mundo": {
       "id": "mundo-ficha-maya-l1",
       "tipo": "ficha",
@@ -329,14 +605,14 @@ const EXERCISES_M0 = [
         "circuloDorado": "mundo-circulo-dorado",
         "etiquetaNombre": "mundo-etiqueta-nombre",
         "fichaImg": "../pdp-assets/c2d2f6f6755536f6fc0f8b1bcc1dea23.png",
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -370,7 +646,7 @@ const EXERCISES_M0 = [
           "sub": "Nombre",
           "pista": "Maya",
           "imagen": "mundo-campo-nombre",
-          "img": _ASSET_DEDUP_10
+          "img": _ASSET_DEDUP_11
         },
         {
           "id": "age",
@@ -378,7 +654,7 @@ const EXERCISES_M0 = [
           "sub": "Edad",
           "pista": "12 años",
           "imagen": "mundo-campo-edad",
-          "img": _ASSET_DEDUP_11
+          "img": _ASSET_DEDUP_12
         },
         {
           "id": "from",
@@ -386,7 +662,7 @@ const EXERCISES_M0 = [
           "sub": "De dónde es",
           "pista": "Chile",
           "imagen": "mundo-campo-pais",
-          "img": _ASSET_DEDUP_12
+          "img": _ASSET_DEDUP_13
         },
         {
           "id": "lives",
@@ -394,7 +670,7 @@ const EXERCISES_M0 = [
           "sub": "Dónde vive",
           "pista": "Santiago",
           "imagen": "mundo-campo-vive",
-          "img": _ASSET_DEDUP_13
+          "img": _ASSET_DEDUP_14
         },
         {
           "id": "school",
@@ -402,7 +678,7 @@ const EXERCISES_M0 = [
           "sub": "Escuela",
           "pista": "Escuela San Martín",
           "imagen": "mundo-icono-escuela",
-          "img": _ASSET_DEDUP_14
+          "img": _ASSET_DEDUP_15
         },
         {
           "id": "grade",
@@ -410,7 +686,7 @@ const EXERCISES_M0 = [
           "sub": "Grado",
           "pista": "7.º grado",
           "imagen": "mundo-campo-grado",
-          "img": _ASSET_DEDUP_15
+          "img": _ASSET_DEDUP_17
         }
       ],
       "objetivo": {
@@ -534,7 +810,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará la ficha con el carnet, fila por fila. La fila marcada la escribió una frase que dice otro dato."
   },
   {
-    "id": "MUNDOS-002",
+    "id": "MUNDOS-003",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -545,7 +821,7 @@ const EXERCISES_M0 = [
     "question": "Armá el día de Maya.",
     "feedback": "¡El día de Maya quedó completo!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_16,
+    "avatar": _ASSET_DEDUP_18,
     "mundo": {
       "id": "mundo-agenda-maya-l2",
       "tipo": "agenda",
@@ -622,18 +898,18 @@ const EXERCISES_M0 = [
         "retratoPos": "29% 30%",
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
-        "fichaImg": _ASSET_DEDUP_17,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_16,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_18,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -814,7 +1090,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Maya no dijo; una fila vacía, una actividad que falta."
   },
   {
-    "id": "MUNDOS-003",
+    "id": "MUNDOS-004",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -825,7 +1101,7 @@ const EXERCISES_M0 = [
     "question": "Contestale a Leo como Sofia.",
     "feedback": "¡Leo anotó todo bien!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_20,
+    "avatar": _ASSET_DEDUP_21,
     "mundo": {
       "id": "mundo-dialogo-leo-l4",
       "tipo": "dialogo",
@@ -896,18 +1172,18 @@ const EXERCISES_M0 = [
         "retratoArriba": true,
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
-        "fichaImg": _ASSET_DEDUP_21,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_22,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_23,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -941,7 +1217,7 @@ const EXERCISES_M0 = [
           "sub": "Nombre",
           "pista": "Sofia",
           "imagen": "mundo-campo-nombre",
-          "img": _ASSET_DEDUP_10
+          "img": _ASSET_DEDUP_11
         },
         {
           "id": "from",
@@ -949,7 +1225,7 @@ const EXERCISES_M0 = [
           "sub": "De dónde es",
           "pista": "Argentina",
           "imagen": "mundo-campo-pais",
-          "img": _ASSET_DEDUP_12
+          "img": _ASSET_DEDUP_13
         },
         {
           "id": "getup",
@@ -957,7 +1233,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta",
           "pista": "7:00",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_23
+          "img": _ASSET_DEDUP_24
         },
         {
           "id": "lunch",
@@ -965,7 +1241,7 @@ const EXERCISES_M0 = [
           "sub": "Almuerza en la escuela",
           "pista": "No",
           "imagen": "mundo-campo-almuerzo",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_25
         }
       ],
       "objetivo": {
@@ -1141,7 +1417,285 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
   },
   {
-    "id": "MUNDOS-004",
+    "id": "MUNDOS-005",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Evaluación",
+    "skill": "PROD_01",
+    "difficulty": 3,
+    "question": "Decile al médico quién es Kim.",
+    "feedback": "Lo lograste solo.",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-ficha-kim-l1-sc",
+      "tipo": "ficha",
+      "role": "skill_check",
+      "skillCheck": {
+        "intentos": 1,
+        "ayuda": false,
+        "mundo": "neutro"
+      },
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L1",
+      "titulo": "Decile al médico quién es Kim.",
+      "consigna": {
+        "banner": "Skill Check: armá lo que Kim le dice al médico. Lo hacés vos solo, con un solo intento.",
+        "tip": ""
+      },
+      "escena": {
+        "hablante": "Kim",
+        "receptor": "el médico",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Ficha del hospital",
+        "tableroSub": "Datos de Kim",
+        "rotuloArmado": "Lo que dice Kim · en orden",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-libreta-azul-alta",
+        "fichaCeldas": {
+          "name": [
+            126,
+            128,
+            470,
+            54
+          ],
+          "age": [
+            126,
+            186,
+            470,
+            54
+          ],
+          "from": [
+            126,
+            244,
+            470,
+            54
+          ],
+          "lives": [
+            126,
+            302,
+            470,
+            54
+          ],
+          "school": [
+            126,
+            360,
+            470,
+            54
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 520,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          150,
+          38,
+          330,
+          62
+        ],
+        "fichaMax": 350,
+        "fichaEtiquetaPct": 50,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la ficha de datos",
+        "receptor": "el médico",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "Lo lograste solo.",
+        "okTexto": "Los cinco datos coinciden. Queda registrado como independiente.",
+        "casiTitulo": "Todavía no."
+      },
+      "campos": [
+        {
+          "id": "name",
+          "etiqueta": "Name",
+          "sub": "Nombre",
+          "pista": "Kim",
+          "imagen": "mundo-campo-nombre",
+          "img": _ASSET_DEDUP_11
+        },
+        {
+          "id": "age",
+          "etiqueta": "Age",
+          "sub": "Edad",
+          "pista": "14 años",
+          "imagen": "mundo-campo-edad",
+          "img": _ASSET_DEDUP_12
+        },
+        {
+          "id": "from",
+          "etiqueta": "From",
+          "sub": "De dónde es",
+          "pista": "New Zealand",
+          "imagen": "mundo-campo-pais",
+          "img": _ASSET_DEDUP_13
+        },
+        {
+          "id": "lives",
+          "etiqueta": "Lives in",
+          "sub": "Dónde vive",
+          "pista": "Auckland",
+          "imagen": "mundo-campo-vive",
+          "img": _ASSET_DEDUP_14
+        },
+        {
+          "id": "school",
+          "etiqueta": "School",
+          "sub": "Escuela",
+          "pista": "Park",
+          "imagen": "mundo-icono-escuela",
+          "img": _ASSET_DEDUP_15
+        }
+      ],
+      "objetivo": {
+        "name": "Kim",
+        "age": "14",
+        "from": "New Zealand",
+        "lives": "Auckland",
+        "school": "Park School"
+      },
+      "piezas": [
+        {
+          "id": "b",
+          "texto": "I'm fifteen.",
+          "efecto": {
+            "age": "15"
+          }
+        },
+        {
+          "id": "c",
+          "texto": "I'm Kim.",
+          "efecto": {
+            "name": "Kim"
+          }
+        },
+        {
+          "id": "z",
+          "texto": "I go to Ocean School.",
+          "efecto": {
+            "school": "Ocean School"
+          }
+        },
+        {
+          "id": "f",
+          "texto": "I'm fourteen.",
+          "efecto": {
+            "age": "14"
+          }
+        },
+        {
+          "id": "x",
+          "texto": "I live from New Zealand.",
+          "efecto": null,
+          "forma": {
+            "campo": "from",
+            "valor": "live from New Zealand"
+          }
+        },
+        {
+          "id": "h",
+          "texto": "I'm from New Zealand.",
+          "efecto": {
+            "from": "New Zealand"
+          }
+        },
+        {
+          "id": "a",
+          "texto": "I live in Auckland.",
+          "efecto": {
+            "lives": "Auckland"
+          }
+        },
+        {
+          "id": "d",
+          "texto": "I go to Park School.",
+          "efecto": {
+            "school": "Park School"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        },
+        {
+          "id": "h5"
+        }
+      ],
+      "reacciones": {},
+      "apoyo": [
+        "Cada frase escribe un dato: I'm + el nombre escribe el nombre; I'm + un número, la edad; I live in + un lugar, dónde vive.",
+        "Compará la ficha con el carnet, fila por fila. La fila marcada la escribió una frase que dice otro dato."
+      ],
+      "demo": {
+        "error": {
+          "h1": "c",
+          "h2": "b",
+          "h3": "h",
+          "h4": "x",
+          "h5": "z"
+        }
+      },
+      "insertar": {
+        "reemplaza": "EN-A2-U01-404"
+      },
+      "nombre": "Ficha - Kim · SC (clase)",
+      "enListado": false,
+      "ambientacion": "cuento"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase escribe un dato: I'm + el nombre escribe el nombre; I'm + un número, la edad; I live in + un lugar, dónde vive."
+    },
+    "feedbackExtra": "Compará la ficha con el carnet, fila por fila. La fila marcada la escribió una frase que dice otro dato.",
+    "role": "skill_check"
+  },
+  {
+    "id": "MUNDOS-006",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -1152,7 +1706,7 @@ const EXERCISES_M0 = [
     "question": "Decile a Leo quién es Sofia.",
     "feedback": "Lo lograste solo.",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_22,
+    "avatar": _ASSET_DEDUP_23,
     "mundo": {
       "id": "mundo-ficha-sofia-l1-sc",
       "tipo": "ficha",
@@ -1234,15 +1788,15 @@ const EXERCISES_M0 = [
         "circuloAzul": "mundo-circulo-azul",
         "circuloDorado": "mundo-circulo-dorado",
         "etiquetaNombre": "mundo-etiqueta-nombre",
-        "fichaImg": _ASSET_DEDUP_17,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -1276,7 +1830,7 @@ const EXERCISES_M0 = [
           "sub": "Nombre",
           "pista": "Sofia",
           "imagen": "mundo-campo-nombre",
-          "img": _ASSET_DEDUP_10
+          "img": _ASSET_DEDUP_11
         },
         {
           "id": "age",
@@ -1284,7 +1838,7 @@ const EXERCISES_M0 = [
           "sub": "Edad",
           "pista": "14 años",
           "imagen": "mundo-campo-edad",
-          "img": _ASSET_DEDUP_11
+          "img": _ASSET_DEDUP_12
         },
         {
           "id": "from",
@@ -1292,7 +1846,7 @@ const EXERCISES_M0 = [
           "sub": "De dónde es",
           "pista": "Argentina",
           "imagen": "mundo-campo-pais",
-          "img": _ASSET_DEDUP_12
+          "img": _ASSET_DEDUP_13
         },
         {
           "id": "lives",
@@ -1300,7 +1854,7 @@ const EXERCISES_M0 = [
           "sub": "Dónde vive",
           "pista": "Salta",
           "imagen": "mundo-campo-vive",
-          "img": _ASSET_DEDUP_13
+          "img": _ASSET_DEDUP_14
         },
         {
           "id": "school",
@@ -1308,7 +1862,7 @@ const EXERCISES_M0 = [
           "sub": "Escuela",
           "pista": "Rivadavia",
           "imagen": "mundo-icono-escuela",
-          "img": _ASSET_DEDUP_14
+          "img": _ASSET_DEDUP_15
         }
       ],
       "objetivo": {
@@ -1423,7 +1977,7 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-005",
+    "id": "MUNDOS-007",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -1434,7 +1988,7 @@ const EXERCISES_M0 = [
     "question": "Armá el día de Tom.",
     "feedback": "Lo lograste solo.",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_25,
+    "avatar": _ASSET_DEDUP_26,
     "mundo": {
       "id": "mundo-agenda-tom-l2-sc",
       "tipo": "agenda",
@@ -1517,18 +2071,18 @@ const EXERCISES_M0 = [
         "retratoPos": "62% 25%",
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
-        "fichaImg": _ASSET_DEDUP_17,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_25,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_26,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -1705,7 +2259,7 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-006",
+    "id": "MUNDOS-008",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -1793,18 +2347,18 @@ const EXERCISES_M0 = [
         "retratoArriba": true,
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
-        "fichaImg": _ASSET_DEDUP_21,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_1,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_16,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -1838,7 +2392,7 @@ const EXERCISES_M0 = [
           "sub": "Nombre",
           "pista": "Maya",
           "imagen": "mundo-campo-nombre",
-          "img": _ASSET_DEDUP_10
+          "img": _ASSET_DEDUP_11
         },
         {
           "id": "from",
@@ -1846,7 +2400,7 @@ const EXERCISES_M0 = [
           "sub": "De dónde es",
           "pista": "Chile",
           "imagen": "mundo-campo-pais",
-          "img": _ASSET_DEDUP_12
+          "img": _ASSET_DEDUP_13
         },
         {
           "id": "getup",
@@ -1854,7 +2408,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta",
           "pista": "6:00",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_23
+          "img": _ASSET_DEDUP_24
         },
         {
           "id": "breakfast",
@@ -2034,7 +2588,7 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-007",
+    "id": "MUNDOS-009",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2045,7 +2599,7 @@ const EXERCISES_M0 = [
     "question": "Decile a Leo en qué trabajan la mamá y el tío de Maya.",
     "feedback": "¡La tarjeta quedó bien armada!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-ficha-trabajos-l6",
       "tipo": "ficha",
@@ -2115,15 +2669,15 @@ const EXERCISES_M0 = [
         "circuloAzul": "mundo-circulo-azul",
         "circuloDorado": "mundo-circulo-dorado",
         "etiquetaNombre": "mundo-etiqueta-nombre",
-        "fichaImg": _ASSET_DEDUP_21,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -2157,7 +2711,7 @@ const EXERCISES_M0 = [
           "sub": "Trabajo de mamá",
           "pista": "enfermera",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_27
+          "img": _ASSET_DEDUP_28
         },
         {
           "id": "mum_place",
@@ -2165,7 +2719,7 @@ const EXERCISES_M0 = [
           "sub": "Dónde trabaja",
           "pista": "en un hospital",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_27
+          "img": _ASSET_DEDUP_28
         },
         {
           "id": "uncle_job",
@@ -2173,7 +2727,7 @@ const EXERCISES_M0 = [
           "sub": "Trabajo del tío",
           "pista": "granjero",
           "imagen": "mundo-retrato-tio",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_29
         },
         {
           "id": "uncle_place",
@@ -2181,7 +2735,7 @@ const EXERCISES_M0 = [
           "sub": "Dónde trabaja",
           "pista": "en una granja",
           "imagen": "mundo-retrato-tio",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_29
         }
       ],
       "objetivo": {
@@ -2282,7 +2836,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará la tarjeta con las frases, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
   },
   {
-    "id": "MUNDOS-008",
+    "id": "MUNDOS-010",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2293,7 +2847,7 @@ const EXERCISES_M0 = [
     "question": "Ayudá a Leo a ubicar dónde trabaja cada uno.",
     "feedback": "¡Cada uno llegó a su trabajo!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-zonas-lugares-l6",
       "tipo": "zonas",
@@ -2321,10 +2875,10 @@ const EXERCISES_M0 = [
             "marco": "mundo-bandera-roja",
             "fondo": "mundo-lugar-hospital",
             "iconoImagen": "mundo-icono-hospital",
-            "img": _ASSET_DEDUP_29,
+            "img": _ASSET_DEDUP_30,
             "marcoImg": "../pdp-assets/09d098e1d1bc1e8d62bdf9109c7a0184.png",
             "iconoImg": "../pdp-assets/cf9f9eb36a068d84c75823f011662f9c.png",
-            "fondoImg": _ASSET_DEDUP_29
+            "fondoImg": _ASSET_DEDUP_30
           },
           {
             "id": "on a farm",
@@ -2334,10 +2888,10 @@ const EXERCISES_M0 = [
             "marco": "mundo-bandera-verde",
             "fondo": "mundo-lugar-granja",
             "iconoImagen": "mundo-icono-granja",
-            "img": _ASSET_DEDUP_30,
+            "img": _ASSET_DEDUP_31,
             "marcoImg": "../pdp-assets/0a59af5b21c5f9e8e6adc43694e15eb7.png",
             "iconoImg": "../pdp-assets/853f9141b04fef33bf5f8dba3133c5a0.png",
-            "fondoImg": _ASSET_DEDUP_30
+            "fondoImg": _ASSET_DEDUP_31
           },
           {
             "id": "at a school",
@@ -2347,10 +2901,10 @@ const EXERCISES_M0 = [
             "marco": "mundo-bandera-azul",
             "fondo": "mundo-lugar-escuela",
             "iconoImagen": "mundo-icono-escuela",
-            "img": _ASSET_DEDUP_31,
+            "img": _ASSET_DEDUP_32,
             "marcoImg": "../pdp-assets/f071953680b1e64ca67d51a3ebd08ee8.png",
-            "iconoImg": _ASSET_DEDUP_14,
-            "fondoImg": _ASSET_DEDUP_31
+            "iconoImg": _ASSET_DEDUP_15,
+            "fondoImg": _ASSET_DEDUP_32
           }
         ],
         "vista": "arcos",
@@ -2363,10 +2917,10 @@ const EXERCISES_M0 = [
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
         "etiquetaNombre": "mundo-etiqueta-nombre",
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_26,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_27,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
         "fondoPantallaImg": "../pdp-assets/e283e209dc0e8ee50ef61dd69c6cab57.jpg"
       },
       "vocab": {
@@ -2402,7 +2956,7 @@ const EXERCISES_M0 = [
           "pista": "en un hospital",
           "icono": "👩‍⚕️",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_27
+          "img": _ASSET_DEDUP_28
         },
         {
           "id": "uncle",
@@ -2411,7 +2965,7 @@ const EXERCISES_M0 = [
           "pista": "en una granja",
           "icono": "🧑‍🌾",
           "imagen": "mundo-retrato-tio",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_29
         },
         {
           "id": "aunt",
@@ -2519,7 +3073,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará el mapa con las frases. La persona marcada la mandó una frase que dice otro lugar o que está mal armada."
   },
   {
-    "id": "MUNDOS-009",
+    "id": "MUNDOS-011",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2530,7 +3084,7 @@ const EXERCISES_M0 = [
     "question": "Armá la mañana de la mamá de Maya.",
     "feedback": "¡La mañana de su mamá quedó completa!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_32,
+    "avatar": _ASSET_DEDUP_33,
     "mundo": {
       "id": "mundo-agenda-mama-l5",
       "tipo": "agenda",
@@ -2595,18 +3149,18 @@ const EXERCISES_M0 = [
         "retratoPos": "32% 20%",
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
-        "fichaImg": _ASSET_DEDUP_21,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_32,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_33,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -2761,7 +3315,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Maya no dijo; una fila vacía, una actividad que falta."
   },
   {
-    "id": "MUNDOS-010",
+    "id": "MUNDOS-012",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2772,7 +3326,7 @@ const EXERCISES_M0 = [
     "question": "Ayudá a Leo a armar el horario del club.",
     "feedback": "¡El horario quedó bien armado!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-zonas-horario-l3",
       "tipo": "zonas",
@@ -2800,7 +3354,7 @@ const EXERCISES_M0 = [
             "fondo": "mundo-lugar-escuela",
             "insignia": "si",
             "marcoImg": "../pdp-assets/a26ba69e9f178ac76b345a530a2d7da5.png",
-            "fondoImg": _ASSET_DEDUP_31
+            "fondoImg": _ASSET_DEDUP_32
           },
           {
             "id": "no",
@@ -2825,10 +3379,10 @@ const EXERCISES_M0 = [
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
         "etiquetaNombre": "mundo-etiqueta-nombre",
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_26,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_27,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
         "maletaImg": "../pdp-assets/fed028b88031aaf10459fffb42c728fb.png",
         "fondoPantallaImg": "../pdp-assets/6cdb0a3c59a4abfaaf4f6458214550d5.jpg"
       },
@@ -2993,7 +3547,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará el mapa con lo que cuenta Maya. La actividad marcada la mandó una frase que dice lo contrario o que está mal armada."
   },
   {
-    "id": "MUNDOS-011",
+    "id": "MUNDOS-013",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3074,15 +3628,15 @@ const EXERCISES_M0 = [
         "circuloAzul": "mundo-circulo-azul",
         "circuloDorado": "mundo-circulo-dorado",
         "etiquetaNombre": "mundo-etiqueta-nombre",
-        "fichaImg": _ASSET_DEDUP_21,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -3124,7 +3678,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta",
           "pista": "a las 5",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_23
+          "img": _ASSET_DEDUP_24
         },
         {
           "id": "sat",
@@ -3140,7 +3694,7 @@ const EXERCISES_M0 = [
           "sub": "Almuerza",
           "pista": "en su casa",
           "imagen": "mundo-campo-almuerzo",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_25
         }
       ],
       "objetivo": {
@@ -3257,7 +3811,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará la ficha con la de Pedro, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
   },
   {
-    "id": "MUNDOS-012",
+    "id": "MUNDOS-014",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3268,7 +3822,7 @@ const EXERCISES_M0 = [
     "question": "Contestale a Leo como Maya.",
     "feedback": "¡Leo anotó todo bien!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_20,
+    "avatar": _ASSET_DEDUP_21,
     "mundo": {
       "id": "mundo-dialogo-entrevista-l7",
       "tipo": "dialogo",
@@ -3339,18 +3893,18 @@ const EXERCISES_M0 = [
         "retratoArriba": true,
         "retratoMarco": "mundo-retrato-marco",
         "globoPunta": "mundo-globo-punta",
-        "fichaImg": _ASSET_DEDUP_21,
-        "botonImg": _ASSET_DEDUP_2,
-        "pildoraCremaImg": _ASSET_DEDUP_3,
-        "opcionAzulImg": _ASSET_DEDUP_4,
-        "opcionDoradaImg": _ASSET_DEDUP_5,
-        "circuloAzulImg": _ASSET_DEDUP_6,
-        "circuloDoradoImg": _ASSET_DEDUP_7,
-        "etiquetaNombreImg": _ASSET_DEDUP_8,
-        "retratoImg": _ASSET_DEDUP_1,
-        "retratoMarcoImg": _ASSET_DEDUP_18,
-        "globoPuntaImg": _ASSET_DEDUP_19,
-        "fondoPantallaImg": _ASSET_DEDUP_9
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "retratoImg": _ASSET_DEDUP_16,
+        "retratoMarcoImg": _ASSET_DEDUP_19,
+        "globoPuntaImg": _ASSET_DEDUP_20,
+        "fondoPantallaImg": _ASSET_DEDUP_10
       },
       "vocab": {
         "dato": [
@@ -3384,7 +3938,7 @@ const EXERCISES_M0 = [
           "sub": "Almuerza en la escuela",
           "pista": "No",
           "imagen": "mundo-campo-almuerzo",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_25
         },
         {
           "id": "brother",
@@ -3400,7 +3954,7 @@ const EXERCISES_M0 = [
           "sub": "Empieza a trabajar",
           "pista": "6:00",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_27
+          "img": _ASSET_DEDUP_28
         },
         {
           "id": "getup",
@@ -3408,7 +3962,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta a las 7",
           "pista": "Sí",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_23
+          "img": _ASSET_DEDUP_24
         }
       ],
       "objetivo": {
@@ -3585,7 +4139,372 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
   },
   {
-    "id": "MUNDOS-013",
+    "id": "MUNDOS-015",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Uní cada dato de Sam con su frase.",
+    "feedback": "¡Todas las cuerdas se iluminaron!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-cuerdas-sam-l1",
+      "tipo": "cuerdas",
+      "nombre": "Cuerdas - Sam (clase)",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L1",
+      "titulo": "Uní cada dato de Sam con su frase.",
+      "consigna": {
+        "banner": "Sam cuenta sobre su vida en Perth. Uní cada dato con la frase en inglés que lo dice.",
+        "tip": "Tocá uno de la izquierda y después el que le corresponde a la derecha. Para soltar una cuerda, tocá su extremo."
+      },
+      "escena": {
+        "hablante": "Sam",
+        "receptor": "el médico",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Unir",
+        "rotuloIzq": "DATO",
+        "rotuloDer": "EN INGLÉS",
+        "marcoCuerdas": "mundo-marco-cuerdas",
+        "cartel": "mundo-cartel-oro",
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
+      },
+      "vocab": {
+        "dato": [
+          "cuerda",
+          "cuerdas"
+        ],
+        "referencia": "lo que dice Sam",
+        "receptor": "el médico",
+        "pieza": [
+          "unión",
+          "uniones"
+        ],
+        "sobra": [
+          "cuerda de más",
+          "cuerdas de más"
+        ],
+        "falta": [
+          "cuerda",
+          "cuerdas"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Todas las cuerdas se iluminaron!",
+        "okTexto": "Cada uno quedó unido con lo que le corresponde.",
+        "casiTitulo": "Casi."
+      },
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
+        "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
+      ],
+      "demo": {
+        "error": {
+          "h_edad": "edad__x",
+          "h_pais": "pais__p",
+          "h_ciudad": "ciudad__e",
+          "h_grado": "grado__g"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-818",
+      "insertar": {
+        "antesSC": true
+      },
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-812",
+      "ambientacion": "cuento",
+      "cuerdas": {
+        "izquierda": [
+          {
+            "id": "edad",
+            "texto": "Tengo doce años.",
+            "imagen": "mundo-campo-edad",
+            "img": _ASSET_DEDUP_12
+          },
+          {
+            "id": "pais",
+            "texto": "Soy de Australia.",
+            "imagen": "mundo-campo-pais",
+            "img": _ASSET_DEDUP_13
+          },
+          {
+            "id": "ciudad",
+            "texto": "Vivo en Perth.",
+            "imagen": "mundo-campo-vive",
+            "img": _ASSET_DEDUP_14
+          },
+          {
+            "id": "grado",
+            "texto": "Estoy en séptimo grado.",
+            "imagen": "mundo-campo-grado",
+            "img": _ASSET_DEDUP_17
+          }
+        ],
+        "derecha": [
+          {
+            "id": "e",
+            "texto": "I'm twelve."
+          },
+          {
+            "id": "p",
+            "texto": "I'm from Australia."
+          },
+          {
+            "id": "c",
+            "texto": "I live in Perth."
+          },
+          {
+            "id": "g",
+            "texto": "I'm in seventh grade."
+          },
+          {
+            "id": "x",
+            "texto": "I'm thirteen."
+          }
+        ]
+      },
+      "campos": [
+        {
+          "id": "edad",
+          "etiqueta": "Tengo doce años.",
+          "imagen": "mundo-campo-edad",
+          "img": _ASSET_DEDUP_12
+        },
+        {
+          "id": "pais",
+          "etiqueta": "Soy de Australia.",
+          "imagen": "mundo-campo-pais",
+          "img": _ASSET_DEDUP_13
+        },
+        {
+          "id": "ciudad",
+          "etiqueta": "Vivo en Perth.",
+          "imagen": "mundo-campo-vive",
+          "img": _ASSET_DEDUP_14
+        },
+        {
+          "id": "grado",
+          "etiqueta": "Estoy en séptimo grado.",
+          "imagen": "mundo-campo-grado",
+          "img": _ASSET_DEDUP_17
+        }
+      ],
+      "objetivo": {
+        "edad": "I'm twelve.",
+        "pais": "I'm from Australia.",
+        "ciudad": "I live in Perth.",
+        "grado": "I'm in seventh grade."
+      },
+      "piezas": [
+        {
+          "id": "edad__e",
+          "texto": "I'm twelve.",
+          "efecto": {
+            "edad": "I'm twelve."
+          }
+        },
+        {
+          "id": "edad__p",
+          "texto": "I'm from Australia.",
+          "efecto": {
+            "edad": "I'm from Australia."
+          }
+        },
+        {
+          "id": "edad__c",
+          "texto": "I live in Perth.",
+          "efecto": {
+            "edad": "I live in Perth."
+          }
+        },
+        {
+          "id": "edad__g",
+          "texto": "I'm in seventh grade.",
+          "efecto": {
+            "edad": "I'm in seventh grade."
+          }
+        },
+        {
+          "id": "edad__x",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "edad": "I'm thirteen."
+          }
+        },
+        {
+          "id": "pais__e",
+          "texto": "I'm twelve.",
+          "efecto": {
+            "pais": "I'm twelve."
+          }
+        },
+        {
+          "id": "pais__p",
+          "texto": "I'm from Australia.",
+          "efecto": {
+            "pais": "I'm from Australia."
+          }
+        },
+        {
+          "id": "pais__c",
+          "texto": "I live in Perth.",
+          "efecto": {
+            "pais": "I live in Perth."
+          }
+        },
+        {
+          "id": "pais__g",
+          "texto": "I'm in seventh grade.",
+          "efecto": {
+            "pais": "I'm in seventh grade."
+          }
+        },
+        {
+          "id": "pais__x",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "pais": "I'm thirteen."
+          }
+        },
+        {
+          "id": "ciudad__e",
+          "texto": "I'm twelve.",
+          "efecto": {
+            "ciudad": "I'm twelve."
+          }
+        },
+        {
+          "id": "ciudad__p",
+          "texto": "I'm from Australia.",
+          "efecto": {
+            "ciudad": "I'm from Australia."
+          }
+        },
+        {
+          "id": "ciudad__c",
+          "texto": "I live in Perth.",
+          "efecto": {
+            "ciudad": "I live in Perth."
+          }
+        },
+        {
+          "id": "ciudad__g",
+          "texto": "I'm in seventh grade.",
+          "efecto": {
+            "ciudad": "I'm in seventh grade."
+          }
+        },
+        {
+          "id": "ciudad__x",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "ciudad": "I'm thirteen."
+          }
+        },
+        {
+          "id": "grado__e",
+          "texto": "I'm twelve.",
+          "efecto": {
+            "grado": "I'm twelve."
+          }
+        },
+        {
+          "id": "grado__p",
+          "texto": "I'm from Australia.",
+          "efecto": {
+            "grado": "I'm from Australia."
+          }
+        },
+        {
+          "id": "grado__c",
+          "texto": "I live in Perth.",
+          "efecto": {
+            "grado": "I live in Perth."
+          }
+        },
+        {
+          "id": "grado__g",
+          "texto": "I'm in seventh grade.",
+          "efecto": {
+            "grado": "I'm in seventh grade."
+          }
+        },
+        {
+          "id": "grado__x",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "grado": "I'm thirteen."
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h_edad",
+          "rotulo": "Tengo doce años.",
+          "opciones": [
+            "edad__e",
+            "edad__p",
+            "edad__c",
+            "edad__g",
+            "edad__x"
+          ]
+        },
+        {
+          "id": "h_pais",
+          "rotulo": "Soy de Australia.",
+          "opciones": [
+            "pais__e",
+            "pais__p",
+            "pais__c",
+            "pais__g",
+            "pais__x"
+          ]
+        },
+        {
+          "id": "h_ciudad",
+          "rotulo": "Vivo en Perth.",
+          "opciones": [
+            "ciudad__e",
+            "ciudad__p",
+            "ciudad__c",
+            "ciudad__g",
+            "ciudad__x"
+          ]
+        },
+        {
+          "id": "h_grado",
+          "rotulo": "Estoy en séptimo grado.",
+          "opciones": [
+            "grado__e",
+            "grado__p",
+            "grado__c",
+            "grado__g",
+            "grado__x"
+          ]
+        }
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
+    },
+    "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
+  },
+  {
+    "id": "MUNDOS-016",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3596,7 +4515,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada dato de Maya con su frase.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_1,
+    "avatar": _ASSET_DEDUP_16,
     "mundo": {
       "id": "mundo-cuerdas-datos-l1",
       "tipo": "cuerdas",
@@ -3617,8 +4536,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_33,
-        "cartelImg": _ASSET_DEDUP_34
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
       },
       "vocab": {
         "dato": [
@@ -3674,25 +4593,25 @@ const EXERCISES_M0 = [
             "id": "edad",
             "texto": "Tengo doce años.",
             "imagen": "mundo-campo-edad",
-            "img": _ASSET_DEDUP_11
+            "img": _ASSET_DEDUP_12
           },
           {
             "id": "pais",
             "texto": "Soy de Chile.",
             "imagen": "mundo-campo-pais",
-            "img": _ASSET_DEDUP_12
+            "img": _ASSET_DEDUP_13
           },
           {
             "id": "ciudad",
             "texto": "Vivo en Santiago.",
             "imagen": "mundo-campo-vive",
-            "img": _ASSET_DEDUP_13
+            "img": _ASSET_DEDUP_14
           },
           {
             "id": "grado",
             "texto": "Estoy en séptimo grado.",
             "imagen": "mundo-campo-grado",
-            "img": _ASSET_DEDUP_15
+            "img": _ASSET_DEDUP_17
           }
         ],
         "derecha": [
@@ -3723,25 +4642,25 @@ const EXERCISES_M0 = [
           "id": "edad",
           "etiqueta": "Tengo doce años.",
           "imagen": "mundo-campo-edad",
-          "img": _ASSET_DEDUP_11
+          "img": _ASSET_DEDUP_12
         },
         {
           "id": "pais",
           "etiqueta": "Soy de Chile.",
           "imagen": "mundo-campo-pais",
-          "img": _ASSET_DEDUP_12
+          "img": _ASSET_DEDUP_13
         },
         {
           "id": "ciudad",
           "etiqueta": "Vivo en Santiago.",
           "imagen": "mundo-campo-vive",
-          "img": _ASSET_DEDUP_13
+          "img": _ASSET_DEDUP_14
         },
         {
           "id": "grado",
           "etiqueta": "Estoy en séptimo grado.",
           "imagen": "mundo-campo-grado",
-          "img": _ASSET_DEDUP_15
+          "img": _ASSET_DEDUP_17
         }
       ],
       "objetivo": {
@@ -3946,7 +4865,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
   },
   {
-    "id": "MUNDOS-014",
+    "id": "MUNDOS-017",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3957,7 +4876,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada frase con cómo se dice.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-cuerdas-dia-l8",
       "tipo": "cuerdas",
@@ -3978,8 +4897,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_33,
-        "cartelImg": _ASSET_DEDUP_34
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
       },
       "vocab": {
         "dato": [
@@ -4291,7 +5210,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
   },
   {
-    "id": "MUNDOS-015",
+    "id": "MUNDOS-018",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -4302,7 +5221,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada momento con su frase.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_16,
+    "avatar": _ASSET_DEDUP_18,
     "mundo": {
       "id": "mundo-cuerdas-horas-l2",
       "tipo": "cuerdas",
@@ -4323,8 +5242,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_33,
-        "cartelImg": _ASSET_DEDUP_34
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
       },
       "vocab": {
         "dato": [
@@ -4380,25 +5299,25 @@ const EXERCISES_M0 = [
             "id": "lev",
             "texto": "Me levanto a las siete.",
             "imagen": "mundo-cu-levanta",
-            "img": _ASSET_DEDUP_35
+            "img": _ASSET_DEDUP_36
           },
           {
             "id": "esc",
             "texto": "Empiezo la escuela a las ocho.",
             "imagen": "mundo-cu-entra",
-            "img": _ASSET_DEDUP_36
+            "img": _ASSET_DEDUP_37
           },
           {
             "id": "alm",
             "texto": "Almuerzo a la una.",
             "imagen": "mundo-cu-almuerza",
-            "img": _ASSET_DEDUP_37
+            "img": _ASSET_DEDUP_38
           },
           {
             "id": "ter",
             "texto": "Termino la escuela a las cuatro.",
             "imagen": "mundo-cu-sale",
-            "img": _ASSET_DEDUP_38
+            "img": _ASSET_DEDUP_39
           }
         ],
         "derecha": [
@@ -4429,25 +5348,25 @@ const EXERCISES_M0 = [
           "id": "lev",
           "etiqueta": "Me levanto a las siete.",
           "imagen": "mundo-cu-levanta",
-          "img": _ASSET_DEDUP_35
+          "img": _ASSET_DEDUP_36
         },
         {
           "id": "esc",
           "etiqueta": "Empiezo la escuela a las ocho.",
           "imagen": "mundo-cu-entra",
-          "img": _ASSET_DEDUP_36
+          "img": _ASSET_DEDUP_37
         },
         {
           "id": "alm",
           "etiqueta": "Almuerzo a la una.",
           "imagen": "mundo-cu-almuerza",
-          "img": _ASSET_DEDUP_37
+          "img": _ASSET_DEDUP_38
         },
         {
           "id": "ter",
           "etiqueta": "Termino la escuela a las cuatro.",
           "imagen": "mundo-cu-sale",
-          "img": _ASSET_DEDUP_38
+          "img": _ASSET_DEDUP_39
         }
       ],
       "objetivo": {
@@ -4652,7 +5571,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
   },
   {
-    "id": "MUNDOS-016",
+    "id": "MUNDOS-019",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -4663,7 +5582,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada trabajo con lo que hace.",
     "feedback": "¡Cada trabajo tiene su cuerda!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-cuerdas-oficios-l6",
       "tipo": "cuerdas",
@@ -4683,8 +5602,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "QUÉ HACE",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_33,
-        "cartelImg": _ASSET_DEDUP_34
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
       },
       "vocab": {
         "dato": [
@@ -4740,25 +5659,25 @@ const EXERCISES_M0 = [
             "id": "nurse",
             "texto": "a nurse",
             "imagen": "mundo-cu-enfermera",
-            "img": _ASSET_DEDUP_39
+            "img": _ASSET_DEDUP_40
           },
           {
             "id": "farmer",
             "texto": "a farmer",
             "imagen": "mundo-cu-granjero",
-            "img": _ASSET_DEDUP_40
+            "img": _ASSET_DEDUP_41
           },
           {
             "id": "teacher",
             "texto": "a teacher",
             "imagen": "mundo-cu-docente",
-            "img": _ASSET_DEDUP_41
+            "img": _ASSET_DEDUP_42
           },
           {
             "id": "driver",
             "texto": "a driver",
             "imagen": "mundo-cu-chofer",
-            "img": _ASSET_DEDUP_42
+            "img": _ASSET_DEDUP_43
           }
         ],
         "derecha": [
@@ -4793,25 +5712,25 @@ const EXERCISES_M0 = [
           "id": "nurse",
           "etiqueta": "a nurse",
           "imagen": "mundo-cu-enfermera",
-          "img": _ASSET_DEDUP_39
+          "img": _ASSET_DEDUP_40
         },
         {
           "id": "farmer",
           "etiqueta": "a farmer",
           "imagen": "mundo-cu-granjero",
-          "img": _ASSET_DEDUP_40
+          "img": _ASSET_DEDUP_41
         },
         {
           "id": "teacher",
           "etiqueta": "a teacher",
           "imagen": "mundo-cu-docente",
-          "img": _ASSET_DEDUP_41
+          "img": _ASSET_DEDUP_42
         },
         {
           "id": "driver",
           "etiqueta": "a driver",
           "imagen": "mundo-cu-chofer",
-          "img": _ASSET_DEDUP_42
+          "img": _ASSET_DEDUP_43
         }
       ],
       "objetivo": {
@@ -4984,7 +5903,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Pensá en lo que dijo Maya de cada persona: dónde trabaja y qué hace. Unís el trabajo con lo que se dice de él."
   },
   {
-    "id": "MUNDOS-017",
+    "id": "MUNDOS-020",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -4995,7 +5914,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada frase con cómo se dice.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_22,
+    "avatar": _ASSET_DEDUP_23,
     "mundo": {
       "id": "mundo-cuerdas-presentacion-l4",
       "tipo": "cuerdas",
@@ -5016,8 +5935,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_33,
-        "cartelImg": _ASSET_DEDUP_34
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
       },
       "vocab": {
         "dato": [
@@ -5329,7 +6248,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Primero quién sos, después tu día: los datos de la persona (nombre, edad, país) van con I'm; lo que hace o no hace, con un verbo."
   },
   {
-    "id": "MUNDOS-018",
+    "id": "MUNDOS-021",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -5340,7 +6259,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada frase con cómo se dice.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-cuerdas-rutina-l3",
       "tipo": "cuerdas",
@@ -5361,8 +6280,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_33,
-        "cartelImg": _ASSET_DEDUP_34
+        "marcoImg": _ASSET_DEDUP_34,
+        "cartelImg": _ASSET_DEDUP_35
       },
       "vocab": {
         "dato": [
@@ -5674,7 +6593,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Mirá quién hace la cosa (yo, nosotros, ellos) y si dice que NO la hace: en inglés el «no» va con don't."
   },
   {
-    "id": "MUNDOS-019",
+    "id": "MUNDOS-022",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -5685,7 +6604,7 @@ const EXERCISES_M0 = [
     "question": "Armá la frase de Maya y mirá qué marca el analizador.",
     "feedback": "¡La línea quedó limpia!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-analizador-mama-l5",
       "tipo": "analizador",
@@ -5875,7 +6794,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé la línea como si la dijera Maya: con una sola persona (mamá, hermano) el verbo lleva una -s, y con las horas exactas va at."
   },
   {
-    "id": "MUNDOS-020",
+    "id": "MUNDOS-023",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -5886,7 +6805,7 @@ const EXERCISES_M0 = [
     "question": "Armá la pregunta de Maya y mirá qué marca el analizador.",
     "feedback": "¡La línea quedó limpia!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-analizador-pregunta-l7",
       "tipo": "analizador",
