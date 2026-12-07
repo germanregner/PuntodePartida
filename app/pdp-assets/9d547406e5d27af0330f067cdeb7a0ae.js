@@ -3,15 +3,15 @@
 const _ASSET_DEDUP_0 = "../pdp-assets/09c6ff6fbf91136cff481d96749a6bf7.png";
 const _ASSET_DEDUP_1 = "../pdp-assets/b3b56e1df2cd49f0b9a82744601b8626.png";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-05T02:59:20.434Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-07T14:06:34.889Z
    Proyecto: projects/en-a2-ev03-free-time
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-04 23:59",
-  "id": "a618b1"
+  "fecha": "2026-12-07 11:06",
+  "id": "25b490"
 };
 
 const APP_CONFIG = {
@@ -819,8 +819,8 @@ const EXERCISES_M0 = [
         "b": "glasses"
       },
       {
-        "a": "You hear with them.",
-        "b": "ears"
+        "a": "You smell with it.",
+        "b": "nose"
       }
     ],
     "feedback": "¡Pares completos!",
@@ -829,46 +829,6 @@ const EXERCISES_M0 = [
     "guided": true,
     "guidedMessages": [
       "Encontrá los pares: una palabra y su significado."
-    ]
-  },
-  {
-    "status": "draft",
-    "nivelId": "m0-r2",
-    "kind": "word-bank",
-    "stage": "Reading · Part 2",
-    "skill": "PROD_01",
-    "difficulty": 2,
-    "question": "Completá con la palabra correcta.",
-    "sentence": "A ___ is a gadget.",
-    "bank": [
-      "tablet",
-      "forehead",
-      "beard"
-    ],
-    "correct": 0,
-    "answers": [
-      "tablet"
-    ],
-    "feedback": "¡Correcto! A tablet is a gadget.",
-    "feedbackWrong": "Dos opciones son partes de la cara: una es un aparato.",
-    "hint": "Pensá qué se carga y se enchufa.",
-    "feedbackExtra": "tablet = tableta: es un aparato. Forehead = frente y beard = barba son partes de la cara.",
-    "scaffold": {
-      "example": {
-        "label": "Un caso parecido",
-        "steps": [
-          {
-            "math": "A ___ is a gadget → laptop",
-            "reason": "laptop = computadora portátil"
-          }
-        ]
-      },
-      "altExplanation": "Separá lo que se carga de lo que forma parte del cuerpo."
-    },
-    "id": "EN-EV03-012",
-    "guided": true,
-    "guidedMessages": [
-      "Elegí la palabra del banco que completa la oración."
     ]
   },
   {
@@ -905,6 +865,46 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Tablet, laptop y smartphone son aparatos. Nose = nariz, ears = orejas y hands = manos son partes del cuerpo.",
     "scaffold": {
       "altExplanation": "Separá lo que se enchufa de lo que tenés en el cuerpo."
+    },
+    "id": "EN-EV03-012",
+    "guided": true,
+    "guidedMessages": [
+      "Poné cada oración en el grupo que le corresponde."
+    ]
+  },
+  {
+    "status": "draft",
+    "nivelId": "m0-r2",
+    "kind": "word-bank",
+    "stage": "Reading · Part 2",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Completá con la palabra correcta.",
+    "sentence": "A ___ is a gadget.",
+    "bank": [
+      "tablet",
+      "forehead",
+      "beard"
+    ],
+    "correct": 0,
+    "answers": [
+      "tablet"
+    ],
+    "feedback": "¡Correcto! A tablet is a gadget.",
+    "feedbackWrong": "Dos opciones son partes de la cara: una es un aparato.",
+    "hint": "Pensá qué se carga y se enchufa.",
+    "feedbackExtra": "tablet = tableta: es un aparato. Forehead = frente y beard = barba son partes de la cara.",
+    "scaffold": {
+      "example": {
+        "label": "Un caso parecido",
+        "steps": [
+          {
+            "math": "A ___ is a gadget → laptop",
+            "reason": "laptop = computadora portátil"
+          }
+        ]
+      },
+      "altExplanation": "Separá lo que se carga de lo que forma parte del cuerpo."
     },
     "role": "skill_check",
     "id": "EN-EV03-013"
@@ -988,7 +988,11 @@ const EXERCISES_M0 = [
       },
       "altExplanation": "Preguntate si quien hace la acción es una sola persona."
     },
-    "id": "EN-EV03-015"
+    "id": "EN-EV03-015",
+    "guided": true,
+    "guidedMessages": [
+      "Elegí la palabra del banco que completa la oración."
+    ]
   },
   {
     "status": "draft",
@@ -1061,84 +1065,6 @@ const EXERCISES_M0 = [
   {
     "status": "draft",
     "nivelId": "m0-r3",
-    "kind": "classify",
-    "stage": "Reading · Part 3",
-    "skill": "CLAS_01",
-    "difficulty": 2,
-    "question": "Ordená cada oración según qué tan seguido pasa.",
-    "items": [
-      "I always do my homework.",
-      "I never eat insects.",
-      "I sometimes read in bed.",
-      "I usually walk to school.",
-      "I never play chess.",
-      "I often chat online."
-    ],
-    "categories": [
-      "muchas veces",
-      "a veces",
-      "nunca"
-    ],
-    "correct": [
-      0,
-      2,
-      1,
-      0,
-      2,
-      0
-    ],
-    "feedback": "¡Bien! Cada frase va con lo que dice su adverbio.",
-    "feedbackWrong": "Alguna oración está en un grupo que no le corresponde: revisá el adverbio.",
-    "hint": "Mirá el adverbio de cada oración.",
-    "feedbackExtra": "Always, usually y often = muchas veces; sometimes = a veces; never = nunca.",
-    "scaffold": {
-      "altExplanation": "Fijate solo en el adverbio: dice qué tan seguido pasa."
-    },
-    "id": "EN-EV03-018",
-    "guided": true,
-    "guidedMessages": [
-      "Poné cada oración en el grupo que le corresponde."
-    ]
-  },
-  {
-    "status": "draft",
-    "nivelId": "m0-r3",
-    "kind": "word-bank",
-    "stage": "Reading · Part 3",
-    "skill": "PROD_01",
-    "difficulty": 2,
-    "question": "Completá con la palabra correcta.",
-    "sentence": "They ___ play chess at school.",
-    "bank": [
-      "don't",
-      "doesn't",
-      "isn't"
-    ],
-    "correct": 0,
-    "answers": [
-      "don't"
-    ],
-    "feedback": "¡Correcto! They don't play chess at school.",
-    "feedbackWrong": "Con varias personas la negación no es la misma que con una sola.",
-    "hint": "Pensá en quién habla: ¿una persona o varias?",
-    "feedbackExtra": "Con they, we, you e I se usa don't; con he, she e it, doesn't: they don't play.",
-    "scaffold": {
-      "example": {
-        "label": "Un caso parecido",
-        "steps": [
-          {
-            "math": "We don't like spiders → don't con we",
-            "reason": "we, they, you, I → don't"
-          }
-        ]
-      },
-      "altExplanation": "Elegí la negación según quién hace la acción."
-    },
-    "id": "EN-EV03-019"
-  },
-  {
-    "status": "draft",
-    "nivelId": "m0-r3",
     "kind": "order",
     "stage": "Reading · Part 3",
     "skill": "TEMP_01",
@@ -1180,6 +1106,84 @@ const EXERCISES_M0 = [
         ]
       },
       "altExplanation": "El adverbio va entre quién y el verbo."
+    },
+    "id": "EN-EV03-018",
+    "guided": true,
+    "guidedMessages": [
+      "Tocá las palabras en el orden correcto para armar la oración."
+    ]
+  },
+  {
+    "status": "draft",
+    "nivelId": "m0-r3",
+    "kind": "classify",
+    "stage": "Reading · Part 3",
+    "skill": "CLAS_01",
+    "difficulty": 2,
+    "question": "Ordená cada oración según qué tan seguido pasa.",
+    "items": [
+      "I always do my homework.",
+      "I never eat insects.",
+      "I sometimes read in bed.",
+      "I usually walk to school.",
+      "I never play chess.",
+      "I often chat online."
+    ],
+    "categories": [
+      "muchas veces",
+      "a veces",
+      "nunca"
+    ],
+    "correct": [
+      0,
+      2,
+      1,
+      0,
+      2,
+      0
+    ],
+    "feedback": "¡Bien! Cada frase va con lo que dice su adverbio.",
+    "feedbackWrong": "Alguna oración está en un grupo que no le corresponde: revisá el adverbio.",
+    "hint": "Mirá el adverbio de cada oración.",
+    "feedbackExtra": "Always, usually y often = muchas veces; sometimes = a veces; never = nunca.",
+    "scaffold": {
+      "altExplanation": "Fijate solo en el adverbio: dice qué tan seguido pasa."
+    },
+    "id": "EN-EV03-019"
+  },
+  {
+    "status": "draft",
+    "nivelId": "m0-r3",
+    "kind": "word-bank",
+    "stage": "Reading · Part 3",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Completá con la palabra correcta.",
+    "sentence": "They ___ play chess at school.",
+    "bank": [
+      "don't",
+      "doesn't",
+      "isn't"
+    ],
+    "correct": 0,
+    "answers": [
+      "don't"
+    ],
+    "feedback": "¡Correcto! They don't play chess at school.",
+    "feedbackWrong": "Con varias personas la negación no es la misma que con una sola.",
+    "hint": "Pensá en quién habla: ¿una persona o varias?",
+    "feedbackExtra": "Con they, we, you e I se usa don't; con he, she e it, doesn't: they don't play.",
+    "scaffold": {
+      "example": {
+        "label": "Un caso parecido",
+        "steps": [
+          {
+            "math": "She doesn't like spiders → con she va doesn't (el caso contrario)",
+            "reason": "Con we, they, you e I va la otra forma"
+          }
+        ]
+      },
+      "altExplanation": "Elegí la negación según quién hace la acción."
     },
     "role": "skill_check",
     "id": "EN-EV03-020"
@@ -1309,11 +1313,7 @@ const EXERCISES_M0 = [
       },
       "altExplanation": "Primero quién, después el adverbio y el verbo."
     },
-    "id": "EN-EV03-023",
-    "guided": true,
-    "guidedMessages": [
-      "Tocá las palabras en el orden correcto para armar la oración."
-    ]
+    "id": "EN-EV03-023"
   },
   {
     "status": "draft",
@@ -1327,8 +1327,7 @@ const EXERCISES_M0 = [
     "acceptVariants": [
       "does not like",
       "doesnt like",
-      "doesn’t like",
-      "doesn't likes"
+      "doesn’t like"
     ],
     "feedback": "¡Correcto!",
     "feedbackWrong": "Falta la negación con «he» y el verbo, sin terminación.",
@@ -1339,12 +1338,12 @@ const EXERCISES_M0 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "She ___ (not / play) → doesn't play",
-            "reason": "doesn't + verbo sin -s"
+            "math": "They don't play → con they va don't (el caso contrario)",
+            "reason": "Con he o she va la otra forma"
           }
         ]
       },
-      "altExplanation": "Con he o she la negación es doesn't."
+      "altExplanation": "Con he o she la negación no es la de they."
     },
     "id": "EN-EV03-024"
   },
@@ -1433,7 +1432,7 @@ const EXERCISES_M0 = [
     "stage": "Writing · Part 1",
     "skill": "PROD_01",
     "difficulty": 2,
-    "question": "Completá: How ___ do you play tennis? Twice a week.",
+    "question": "Completá: How ___ (cada cuánto) do you play tennis? Twice a week.",
     "answer": "often",
     "acceptVariants": [
       "Often"
@@ -1447,8 +1446,8 @@ const EXERCISES_M0 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "How ___ do you swim? → often",
-            "reason": "How often = cada cuánto"
+            "math": "How ___ do you swim? Every day. → la respuesta dice cada cuánto",
+            "reason": "La respuesta «every day» dice cada cuánto"
           }
         ]
       },
@@ -1605,8 +1604,8 @@ const EXERCISES_M0 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "We is happy → we are happy",
-            "reason": "we, you, they → are"
+            "math": "He is happy → con he se usa is (el caso contrario)",
+            "reason": "Con he, she, it: is; con varias personas, otra forma"
           }
         ]
       },
@@ -1676,8 +1675,8 @@ const EXERCISES_M0 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "Ana don't dance → Ana doesn't dance",
-            "reason": "he/she → doesn't"
+            "math": "They don't dance → con they va don't (el caso contrario)",
+            "reason": "Con they va don't; con una persona, la otra forma"
           }
         ]
       },
@@ -2179,8 +2178,8 @@ const EXERCISES_M1 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "We ___ to school → go",
-            "reason": "we/they → verbo sin -s"
+            "math": "My dad goes to work → con una persona, goes (el caso contrario)",
+            "reason": "Con una persona el verbo lleva -s; con varias, no"
           }
         ]
       },
@@ -2215,8 +2214,8 @@ const EXERCISES_M1 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "My dad ___ the piano → plays",
-            "reason": "he + verbo con -s"
+            "math": "My friends play the piano → con varias personas, play (el caso contrario)",
+            "reason": "Con una persona el verbo lleva -s"
           }
         ]
       },
@@ -2406,14 +2405,50 @@ const EXERCISES_M1 = [
         "label": "Un caso parecido",
         "steps": [
           {
-            "math": "She ___ (not / run) → doesn't run",
-            "reason": "he/she + doesn't"
+            "math": "We don't run → con we va don't (el caso contrario)",
+            "reason": "Con una persona va la otra forma"
           }
         ]
       },
       "altExplanation": "Con una persona, doesn't."
     },
     "id": "EN-EV03-057"
+  },
+  {
+    "status": "draft",
+    "nivelId": "m1-rw",
+    "kind": "word-bank",
+    "stage": "Simulacro",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Completá con la palabra correcta.",
+    "sentence": "She ___ have a smartphone.",
+    "bank": [
+      "don't",
+      "isn't",
+      "doesn't"
+    ],
+    "correct": 2,
+    "answers": [
+      "doesn't"
+    ],
+    "feedback": "¡Correcto! She doesn't have a smartphone.",
+    "feedbackWrong": "Fijate quién es: con una sola persona la negación no es la misma.",
+    "hint": "Pensá quién es: ¿una persona o varias?",
+    "feedbackExtra": "She = ella: se usa doesn't. Con I, you, we y they se usa don't.",
+    "scaffold": {
+      "example": {
+        "label": "Un caso parecido",
+        "steps": [
+          {
+            "math": "They don't have a tablet → con they va don't (el caso contrario)",
+            "reason": "Con una persona va la otra forma"
+          }
+        ]
+      },
+      "altExplanation": "Elegí la negación según quién es."
+    },
+    "id": "EN-EV03-058"
   },
   {
     "status": "draft",
@@ -2450,7 +2485,7 @@ const EXERCISES_M1 = [
       },
       "altExplanation": "Compará cada palabra con cómo se escribe en la lección y tocá la que no coincide."
     },
-    "id": "EN-EV03-058"
+    "id": "EN-EV03-059"
   },
   {
     "status": "draft",
@@ -2484,7 +2519,51 @@ const EXERCISES_M1 = [
       ],
       "centrado": true
     },
-    "id": "EN-EV03-059"
+    "id": "EN-EV03-060"
+  },
+  {
+    "status": "draft",
+    "nivelId": "m1-rw",
+    "kind": "order",
+    "stage": "Simulacro",
+    "skill": "TEMP_01",
+    "difficulty": 2,
+    "question": "Ordená las palabras para formar la oración.",
+    "words": [
+      "wears",
+      "glasses",
+      "never",
+      "she"
+    ],
+    "correctOrder": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "correct": [
+      3,
+      2,
+      0,
+      1
+    ],
+    "feedback": "¡Correcto! She never wears glasses.",
+    "feedbackWrong": "Revisá el orden: quién, el adverbio y el verbo con -s.",
+    "hint": "Primero quién, después cada cuánto.",
+    "feedbackExtra": "She never wears glasses. Quién + adverbio + verbo con -s.",
+    "scaffold": {
+      "example": {
+        "label": "Un caso parecido",
+        "steps": [
+          {
+            "math": "He never plays → quién + adverbio + verbo",
+            "reason": "sujeto + adverbio + verbo"
+          }
+        ]
+      },
+      "altExplanation": "El adverbio va entre quién y el verbo."
+    },
+    "id": "EN-EV03-061"
   },
   {
     "status": "draft",
@@ -2518,7 +2597,7 @@ const EXERCISES_M1 = [
     "scaffold": {
       "altExplanation": "Fijate solo en el adverbio."
     },
-    "id": "EN-EV03-060"
+    "id": "EN-EV03-062"
   },
   {
     "status": "draft",
@@ -2546,7 +2625,7 @@ const EXERCISES_M1 = [
       },
       "altExplanation": "Pensá cómo se dice en inglés y escribilo despacio, letra por letra."
     },
-    "id": "EN-EV03-061"
+    "id": "EN-EV03-063"
   },
   {
     "status": "draft",
@@ -2558,11 +2637,11 @@ const EXERCISES_M1 = [
     "question": "Completá con la palabra correcta.",
     "sentence": "Do you ___ to music in the morning?",
     "bank": [
+      "listen",
       "listens",
-      "listening",
-      "listen"
+      "listening"
     ],
-    "correct": 2,
+    "correct": 0,
     "answers": [
       "listen"
     ],
@@ -2582,7 +2661,7 @@ const EXERCISES_M1 = [
       },
       "altExplanation": "Con Do el verbo queda en su forma simple."
     },
-    "id": "EN-EV03-062"
+    "id": "EN-EV03-064"
   },
   {
     "status": "draft",
@@ -2604,7 +2683,7 @@ const EXERCISES_M1 = [
     "feedbackWrong": "Escuchá otra vez: la respuesta es una de las tres opciones.",
     "hint": "Escuchá quién juega y cada cuánto.",
     "feedbackExtra": "often = a menudo; at night = de noche.",
-    "id": "EN-EV03-063"
+    "id": "EN-EV03-065"
   },
   {
     "status": "draft",
@@ -2626,7 +2705,7 @@ const EXERCISES_M1 = [
     "feedbackWrong": "Escuchá otra vez: la respuesta es una de las tres opciones.",
     "hint": "Escuchá cómo es el pelo y qué lleva.",
     "feedbackExtra": "short = corto; wavy = ondulado; glasses = anteojos.",
-    "id": "EN-EV03-064"
+    "id": "EN-EV03-066"
   },
   {
     "status": "draft",
@@ -2658,7 +2737,7 @@ const EXERCISES_M1 = [
     },
     "vozEntrada": "She sometimes reads in bed.",
     "audio": "../pdp-assets/49a8290fb62b0ef10473c833df96f074.mp3",
-    "id": "EN-EV03-065"
+    "id": "EN-EV03-067"
   },
   {
     "status": "draft",
@@ -2680,7 +2759,7 @@ const EXERCISES_M1 = [
     "feedbackWrong": "Escuchá otra vez: la respuesta es una de las tres opciones.",
     "hint": "Escuchá cada cuánto y qué día.",
     "feedbackExtra": "never = nunca; hang out = pasar el rato.",
-    "id": "EN-EV03-066"
+    "id": "EN-EV03-068"
   },
   {
     "status": "draft",
@@ -2702,7 +2781,7 @@ const EXERCISES_M1 = [
     "feedbackWrong": "Escuchá otra vez: la respuesta es una de las tres opciones.",
     "hint": "Escuchá quién y con qué.",
     "feedbackExtra": "headphones = auriculares.",
-    "id": "EN-EV03-067"
+    "id": "EN-EV03-069"
   },
   {
     "status": "draft",
@@ -2734,7 +2813,7 @@ const EXERCISES_M1 = [
     },
     "vozEntrada": "weekend",
     "audio": "../pdp-assets/baed2a3fcac3789ad4f01a7996493b6e.mp3",
-    "id": "EN-EV03-068"
+    "id": "EN-EV03-070"
   }
 ];
 

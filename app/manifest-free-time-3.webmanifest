@@ -1,0 +1,33 @@
+{
+  "name": "Free Time 3",
+  "short_name": "Free Time 3",
+  "description": "Free Time · inglés",
+  "lang": "es",
+  "start_url": "./en-a2-ev03-free-time.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1015",
+  "theme_color": "#0A1015",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./en-a2-ev03-free-time.html"
+}
