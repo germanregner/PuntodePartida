@@ -21,39 +21,63 @@ const _ASSET_DEDUP_17 = "../pdp-assets/5982c5ea470c1aec215e104f6e1ea95a.png";
 const _ASSET_DEDUP_18 = "../pdp-assets/032ca0ccc93e99541340abfdaf2f84ff.jpg";
 const _ASSET_DEDUP_19 = "../pdp-assets/24ba8576ae4f78af96e5751236a2a7e6.png";
 const _ASSET_DEDUP_20 = "../pdp-assets/66dfd2b40e8b86a3f7754f201527fe7d.png";
-const _ASSET_DEDUP_21 = "../pdp-assets/5db0cc90f03642fd56ee73e8b44ebef9.jpg";
+const _ASSET_DEDUP_21 = "../pdp-assets/42b04928a8c71618e9160cf6776b29e5.jpg";
 const _ASSET_DEDUP_22 = "../pdp-assets/528e43088e23b646417eeafc6b78bc52.png";
-const _ASSET_DEDUP_23 = "../pdp-assets/3ca5e9ed1bff7a5162b4619b5da7dd56.jpg";
-const _ASSET_DEDUP_24 = "../pdp-assets/f2766273e4ff28bd5063b61c1a65720f.png";
-const _ASSET_DEDUP_25 = "../pdp-assets/4fa742f7c607dd0a4406db38e523d76d.png";
-const _ASSET_DEDUP_26 = "../pdp-assets/9009944f5a8015d4b2da35079108c112.jpg";
-const _ASSET_DEDUP_27 = "../pdp-assets/772bfc0d1dd2e3056c585470d642eddc.jpg";
-const _ASSET_DEDUP_28 = "../pdp-assets/087985807413052528ce11d021fc129d.jpg";
-const _ASSET_DEDUP_29 = "../pdp-assets/daa35f68203b9b2d17d3b316a54ebada.jpg";
-const _ASSET_DEDUP_30 = "../pdp-assets/6b2c0cb3bc48e39c5d003e64913a270d.jpg";
-const _ASSET_DEDUP_31 = "../pdp-assets/9426b66f8d8968bd947d8ca224384d2e.jpg";
-const _ASSET_DEDUP_32 = "../pdp-assets/18ad8eed8da2b4542a919b102f560ffc.jpg";
-const _ASSET_DEDUP_33 = "../pdp-assets/a38c31cfedb73aac282f6d172798cfb9.jpg";
-const _ASSET_DEDUP_34 = "../pdp-assets/6a4177fed3d4c99ba8373303d1327295.png";
-const _ASSET_DEDUP_35 = "../pdp-assets/8848b4b6c14a97cb8f79aacad1ab629d.png";
-const _ASSET_DEDUP_36 = "../pdp-assets/8a8cac192427fa304801e29a396a02be.jpg";
-const _ASSET_DEDUP_37 = "../pdp-assets/20d9cf077f4d8d50c4ec0df92e4992e5.jpg";
-const _ASSET_DEDUP_38 = "../pdp-assets/22ac1d646fe0aa51ff28ba7ea5a1fb7e.jpg";
-const _ASSET_DEDUP_39 = "../pdp-assets/29e928e917f70c7f8db076196c8a6bbb.jpg";
-const _ASSET_DEDUP_40 = "../pdp-assets/749ed8b0e237ca4e68cac17cba5139d8.jpg";
-const _ASSET_DEDUP_41 = "../pdp-assets/465cf5cb04e039991f799124bf08da6d.jpg";
-const _ASSET_DEDUP_42 = "../pdp-assets/91bbe7357f143114b982a3162cccb4a6.jpg";
-const _ASSET_DEDUP_43 = "../pdp-assets/22cbb41a64375fa756832af4f47a7bc8.jpg";
+const _ASSET_DEDUP_23 = "../pdp-assets/f2766273e4ff28bd5063b61c1a65720f.png";
+const _ASSET_DEDUP_24 = "../pdp-assets/4fa742f7c607dd0a4406db38e523d76d.png";
+const _ASSET_DEDUP_25 = "../pdp-assets/5db0cc90f03642fd56ee73e8b44ebef9.jpg";
+const _ASSET_DEDUP_26 = "../pdp-assets/3ca5e9ed1bff7a5162b4619b5da7dd56.jpg";
+const _ASSET_DEDUP_27 = "../pdp-assets/9009944f5a8015d4b2da35079108c112.jpg";
+const _ASSET_DEDUP_28 = "../pdp-assets/0944e3fa4b706a4a22885188ddb8ddc5.png";
+const _ASSET_DEDUP_29 = "../pdp-assets/772bfc0d1dd2e3056c585470d642eddc.jpg";
+const _ASSET_DEDUP_30 = "../pdp-assets/087985807413052528ce11d021fc129d.jpg";
+const _ASSET_DEDUP_31 = "../pdp-assets/daa35f68203b9b2d17d3b316a54ebada.jpg";
+const _ASSET_DEDUP_32 = "../pdp-assets/6b2c0cb3bc48e39c5d003e64913a270d.jpg";
+const _ASSET_DEDUP_33 = "../pdp-assets/09d098e1d1bc1e8d62bdf9109c7a0184.png";
+const _ASSET_DEDUP_34 = "../pdp-assets/cf9f9eb36a068d84c75823f011662f9c.png";
+const _ASSET_DEDUP_35 = "../pdp-assets/9426b66f8d8968bd947d8ca224384d2e.jpg";
+const _ASSET_DEDUP_36 = "../pdp-assets/0a59af5b21c5f9e8e6adc43694e15eb7.png";
+const _ASSET_DEDUP_37 = "../pdp-assets/853f9141b04fef33bf5f8dba3133c5a0.png";
+const _ASSET_DEDUP_38 = "../pdp-assets/18ad8eed8da2b4542a919b102f560ffc.jpg";
+const _ASSET_DEDUP_39 = "../pdp-assets/f071953680b1e64ca67d51a3ebd08ee8.png";
+const _ASSET_DEDUP_40 = "../pdp-assets/e283e209dc0e8ee50ef61dd69c6cab57.jpg";
+const _ASSET_DEDUP_41 = "../pdp-assets/a38c31cfedb73aac282f6d172798cfb9.jpg";
+const _ASSET_DEDUP_42 = "../pdp-assets/a26ba69e9f178ac76b345a530a2d7da5.png";
+const _ASSET_DEDUP_43 = "../pdp-assets/846bad23e95e5327e19f1b5adc8ba938.png";
+const _ASSET_DEDUP_44 = "../pdp-assets/e74b4c074f5fabb2e4fd8896a5a8eb13.jpg";
+const _ASSET_DEDUP_45 = "../pdp-assets/fed028b88031aaf10459fffb42c728fb.png";
+const _ASSET_DEDUP_46 = "../pdp-assets/6cdb0a3c59a4abfaaf4f6458214550d5.jpg";
+const _ASSET_DEDUP_47 = "../pdp-assets/bdc8ee68431600aad3d2eaa39b384742.jpg";
+const _ASSET_DEDUP_48 = "../pdp-assets/9af3973a80e983b9451eed485ad90c0d.jpg";
+const _ASSET_DEDUP_49 = "../pdp-assets/d72cf356adc52d5ec803ad5907a43d13.jpg";
+const _ASSET_DEDUP_50 = "../pdp-assets/9eb8c8bfcdf0a3771bb076d529decd0b.jpg";
+const _ASSET_DEDUP_51 = "../pdp-assets/bff7a1507df891a67b5580e0518ffb80.jpg";
+const _ASSET_DEDUP_52 = "../pdp-assets/6f2a0ee55714e9aeee8bf3def2191509.png";
+const _ASSET_DEDUP_53 = "../pdp-assets/c054b1ffbef3795614f768e84eb62e20.png";
+const _ASSET_DEDUP_54 = "../pdp-assets/6a4177fed3d4c99ba8373303d1327295.png";
+const _ASSET_DEDUP_55 = "../pdp-assets/8848b4b6c14a97cb8f79aacad1ab629d.png";
+const _ASSET_DEDUP_56 = "../pdp-assets/749ed8b0e237ca4e68cac17cba5139d8.jpg";
+const _ASSET_DEDUP_57 = "../pdp-assets/465cf5cb04e039991f799124bf08da6d.jpg";
+const _ASSET_DEDUP_58 = "../pdp-assets/91bbe7357f143114b982a3162cccb4a6.jpg";
+const _ASSET_DEDUP_59 = "../pdp-assets/22cbb41a64375fa756832af4f47a7bc8.jpg";
+const _ASSET_DEDUP_60 = "../pdp-assets/cc0f6adb4e2abd2885c3fecfc3c15a95.jpg";
+const _ASSET_DEDUP_61 = "../pdp-assets/895ce34d149cbe6396277fa4d62eecf5.jpg";
+const _ASSET_DEDUP_62 = "../pdp-assets/64637647495d4ac0f881770130fb972c.jpg";
+const _ASSET_DEDUP_63 = "../pdp-assets/1e890e05587ae890797d56d315b91099.jpg";
+const _ASSET_DEDUP_64 = "../pdp-assets/8a8cac192427fa304801e29a396a02be.jpg";
+const _ASSET_DEDUP_65 = "../pdp-assets/20d9cf077f4d8d50c4ec0df92e4992e5.jpg";
+const _ASSET_DEDUP_66 = "../pdp-assets/22ac1d646fe0aa51ff28ba7ea5a1fb7e.jpg";
+const _ASSET_DEDUP_67 = "../pdp-assets/29e928e917f70c7f8db076196c8a6bbb.jpg";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-07T13:53:24.544Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-08T15:08:28.121Z
    Proyecto: C:\Users\germa\OneDrive\Escritorio\Punto de partida\_trabajo\2026-10-19-mundos\unidad_mundos
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-07 10:53",
-  "id": "260199"
+  "fecha": "2026-12-08 12:08",
+  "id": "87747a"
 };
 
 const APP_CONFIG = {
@@ -1098,10 +1122,610 @@ const EXERCISES_M0 = [
     "stage": "Producción guiada",
     "skill": "PROD_01",
     "difficulty": 2,
+    "question": "Armá el día de Sam.",
+    "feedback": "¡El día de Sam quedó completo!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-clase-agenda-sam-l2",
+      "tipo": "agenda",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L2",
+      "titulo": "Armá el día de Sam.",
+      "consigna": {
+        "banner": "La agenda de Sam está vacía. Decí cuándo hace cada cosa y mirá cómo se llena el día.",
+        "tip": "Cada frase pone una actividad en una hora de la agenda. Mirá lo que tiene que quedar a la derecha."
+      },
+      "escena": {
+        "hablante": "Sam",
+        "receptor": "la agenda",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Agenda de Sam",
+        "tableroSub": "Lo que tiene que quedar a la derecha",
+        "rotuloArmado": "Lo que dice Sam",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-libreta-azul-alta",
+        "fichaCeldas": {
+          "h07": [
+            126,
+            128,
+            470,
+            54
+          ],
+          "h08": [
+            126,
+            186,
+            470,
+            54
+          ],
+          "h13": [
+            126,
+            244,
+            470,
+            54
+          ],
+          "h16": [
+            126,
+            302,
+            470,
+            54
+          ],
+          "h21": [
+            126,
+            360,
+            470,
+            54
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 520,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          150,
+          38,
+          330,
+          62
+        ],
+        "fichaMax": 350,
+        "fichaEtiquetaPct": 38,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "hora",
+          "horas"
+        ],
+        "referencia": "el día de Sam",
+        "receptor": "La agenda",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "actividad que Sam no tiene a esa hora",
+          "actividades que Sam no tiene a esa hora"
+        ],
+        "falta": [
+          "hora vacía",
+          "horas vacías"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡El día de Sam quedó completo!",
+        "okTexto": "Cada actividad cayó en su hora.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "h06",
+          "etiqueta": "6:00",
+          "sub": "mañana",
+          "fuera": true
+        },
+        {
+          "id": "h07",
+          "etiqueta": "7:00",
+          "sub": "mañana",
+          "pista": "se levanta"
+        },
+        {
+          "id": "h08",
+          "etiqueta": "8:00",
+          "sub": "mañana",
+          "pista": "va al hospital"
+        },
+        {
+          "id": "h13",
+          "etiqueta": "1:00",
+          "sub": "tarde",
+          "pista": "almuerza"
+        },
+        {
+          "id": "h16",
+          "etiqueta": "4:00",
+          "sub": "tarde",
+          "pista": "vuelve a casa"
+        },
+        {
+          "id": "h21",
+          "etiqueta": "9:00",
+          "sub": "noche",
+          "pista": "se acuesta"
+        }
+      ],
+      "objetivo": {
+        "h07": "get up",
+        "h08": "go to the hospital",
+        "h13": "have lunch",
+        "h16": "go home",
+        "h21": "go to bed"
+      },
+      "piezas": [
+        {
+          "id": "d1",
+          "texto": "I get up at six.",
+          "efecto": {
+            "h06": "get up"
+          }
+        },
+        {
+          "id": "p1",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "h07": "get up"
+          }
+        },
+        {
+          "id": "d3",
+          "texto": "I have lunch in one o'clock.",
+          "efecto": null,
+          "forma": {
+            "campo": "h13",
+            "valor": "have lunch in one o'clock"
+          }
+        },
+        {
+          "id": "p2",
+          "texto": "I go to the hospital at eight.",
+          "efecto": {
+            "h08": "go to the hospital"
+          }
+        },
+        {
+          "id": "d4",
+          "texto": "I have breakfast at seven.",
+          "efecto": {
+            "h07": "have breakfast"
+          }
+        },
+        {
+          "id": "p3",
+          "texto": "I have lunch at one.",
+          "efecto": {
+            "h13": "have lunch"
+          }
+        },
+        {
+          "id": "p4",
+          "texto": "I go home at four.",
+          "efecto": {
+            "h16": "go home"
+          }
+        },
+        {
+          "id": "p5",
+          "texto": "I go to bed at nine.",
+          "efecto": {
+            "h21": "go to bed"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        },
+        {
+          "id": "h5"
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "La agenda no entendió…",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada frase lleva una actividad a una hora: at + la hora decide en qué fila de la agenda cae. La agenda ordena el día sola.",
+        "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Sam no dijo; una fila vacía, una actividad que falta."
+      ],
+      "demo": {
+        "error": {
+          "h1": "p1",
+          "h2": "d1",
+          "h3": "d3",
+          "h4": "p4",
+          "h5": "p5"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-820",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Agenda (clase)",
+      "ambientacion": "cuento",
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-802"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase lleva una actividad a una hora: at + la hora decide en qué fila de la agenda cae. La agenda ordena el día sola."
+    },
+    "feedbackExtra": "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Sam no dijo; una fila vacía, una actividad que falta."
+  },
+  {
+    "id": "MUNDOS-005",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Contestale a Peter como Anna.",
+    "feedback": "¡Peter anotó todo bien!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-dialogo-anna-l4",
+      "tipo": "dialogo",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L4",
+      "titulo": "Contestale a Peter como Anna.",
+      "consigna": {
+        "banner": "Peter te hace preguntas. Vos sos Anna: elegí qué le contestás a cada una.",
+        "tip": "Peter anota en su libreta lo que entiende. Mirá cómo es Anna en la libreta de la derecha."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "Peter",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Libreta de Peter",
+        "tableroSub": "Cómo es Anna, a la derecha",
+        "rotuloArmado": "La entrevista",
+        "rotuloBanco": "",
+        "ficha": "mundo-tablero-madera",
+        "fichaCeldas": {
+          "name": [
+            49,
+            94,
+            625,
+            47
+          ],
+          "from": [
+            49,
+            143,
+            625,
+            51
+          ],
+          "getup": [
+            49,
+            196,
+            625,
+            51
+          ],
+          "lunch": [
+            49,
+            249,
+            625,
+            62
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 360,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          118,
+          18,
+          420,
+          64
+        ],
+        "fichaMax": 390,
+        "fondoPantalla": "mundo-fondo-noche",
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaEtiquetaPct": 48.3,
+        "retratoArriba": true,
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la libreta",
+        "receptor": "Peter",
+        "pieza": [
+          "respuesta",
+          "respuestas"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Peter anotó todo bien!",
+        "okTexto": "Peter entendió las cuatro respuestas y la libreta quedó igual a Anna.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "name",
+          "etiqueta": "Name",
+          "sub": "Nombre",
+          "pista": "Anna",
+          "imagen": "mundo-campo-nombre",
+          "img": _ASSET_DEDUP_11
+        },
+        {
+          "id": "from",
+          "etiqueta": "From",
+          "sub": "De dónde es",
+          "pista": "Austria",
+          "imagen": "mundo-campo-pais",
+          "img": _ASSET_DEDUP_13
+        },
+        {
+          "id": "getup",
+          "etiqueta": "Gets up",
+          "sub": "Se levanta",
+          "pista": "7:00",
+          "imagen": "mundo-campo-despierta",
+          "img": _ASSET_DEDUP_23
+        },
+        {
+          "id": "lunch",
+          "etiqueta": "Lunch",
+          "sub": "Almuerza en el hospital",
+          "pista": "No",
+          "imagen": "mundo-campo-almuerzo",
+          "img": _ASSET_DEDUP_24
+        }
+      ],
+      "objetivo": {
+        "name": "Anna",
+        "from": "Austria",
+        "getup": "7:00",
+        "lunch": "No"
+      },
+      "piezas": [
+        {
+          "id": "n1",
+          "texto": "I'm Anna.",
+          "efecto": {
+            "name": "Anna"
+          }
+        },
+        {
+          "id": "n2",
+          "texto": "I Anna.",
+          "efecto": null,
+          "forma": {
+            "campo": "name",
+            "valor": "I Anna"
+          }
+        },
+        {
+          "id": "n3",
+          "texto": "I'm Austria.",
+          "efecto": {
+            "name": "Austria"
+          }
+        },
+        {
+          "id": "f1",
+          "texto": "I'm from Italy.",
+          "efecto": {
+            "from": "Italy"
+          }
+        },
+        {
+          "id": "f2",
+          "texto": "I'm from Austria.",
+          "efecto": {
+            "from": "Austria"
+          }
+        },
+        {
+          "id": "f3",
+          "texto": "I from Austria.",
+          "efecto": null,
+          "forma": {
+            "campo": "from",
+            "valor": "I from Austria"
+          }
+        },
+        {
+          "id": "g1",
+          "texto": "I get up in seven.",
+          "efecto": null,
+          "forma": {
+            "campo": "getup",
+            "valor": "get up in seven"
+          }
+        },
+        {
+          "id": "g2",
+          "texto": "I get up at eight.",
+          "efecto": {
+            "getup": "8:00"
+          }
+        },
+        {
+          "id": "g3",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "getup": "7:00"
+          }
+        },
+        {
+          "id": "l1",
+          "texto": "I have lunch at the hospital.",
+          "efecto": {
+            "lunch": "Sí"
+          }
+        },
+        {
+          "id": "l2",
+          "texto": "I don't have lunch at the hospital.",
+          "efecto": {
+            "lunch": "No"
+          }
+        },
+        {
+          "id": "l3",
+          "texto": "I no have lunch at the hospital.",
+          "efecto": null,
+          "forma": {
+            "campo": "lunch",
+            "valor": "no have lunch"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "t1",
+          "rotulo": "1",
+          "pregunta": "Hi! I'm Peter. What's your name?",
+          "opciones": [
+            "n1",
+            "n2",
+            "n3"
+          ]
+        },
+        {
+          "id": "t2",
+          "rotulo": "2",
+          "pregunta": "Where are you from?",
+          "opciones": [
+            "f1",
+            "f2",
+            "f3"
+          ]
+        },
+        {
+          "id": "t3",
+          "rotulo": "3",
+          "pregunta": "What time do you get up?",
+          "opciones": [
+            "g1",
+            "g2",
+            "g3"
+          ]
+        },
+        {
+          "id": "t4",
+          "rotulo": "4",
+          "pregunta": "Do you have lunch at the hospital?",
+          "opciones": [
+            "l1",
+            "l2",
+            "l3"
+          ]
+        }
+      ],
+      "reacciones": {
+        "ok": "Got it.",
+        "distinto": "Hmm… are you sure?",
+        "no-entendio": "Sorry? I didn't get that.",
+        "sobra": "Hmm… OK."
+      },
+      "ayudas": [
+        "Peter anota solo lo que entiende. Si una respuesta le suena mal armada, deja la fila vacía; si entiende otro dato, lo anota igual.",
+        "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
+      ],
+      "demo": {
+        "error": {
+          "t1": "n1",
+          "t2": "f1",
+          "t3": "g1",
+          "t4": "l2"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-824",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Diálogo (clase)",
+      "ambientacion": "cuento",
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-803"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Peter anota solo lo que entiende. Si una respuesta le suena mal armada, deja la fila vacía; si entiende otro dato, lo anota igual."
+    },
+    "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
+  },
+  {
+    "id": "MUNDOS-006",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
     "question": "Contestale a Leo como Sofia.",
     "feedback": "¡Leo anotó todo bien!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_21,
+    "avatar": _ASSET_DEDUP_25,
     "mundo": {
       "id": "mundo-dialogo-leo-l4",
       "tipo": "dialogo",
@@ -1180,7 +1804,7 @@ const EXERCISES_M0 = [
         "circuloAzulImg": _ASSET_DEDUP_7,
         "circuloDoradoImg": _ASSET_DEDUP_8,
         "etiquetaNombreImg": _ASSET_DEDUP_9,
-        "retratoImg": _ASSET_DEDUP_23,
+        "retratoImg": _ASSET_DEDUP_26,
         "retratoMarcoImg": _ASSET_DEDUP_19,
         "globoPuntaImg": _ASSET_DEDUP_20,
         "fondoPantallaImg": _ASSET_DEDUP_10
@@ -1233,7 +1857,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta",
           "pista": "7:00",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_23
         },
         {
           "id": "lunch",
@@ -1241,7 +1865,7 @@ const EXERCISES_M0 = [
           "sub": "Almuerza en la escuela",
           "pista": "No",
           "imagen": "mundo-campo-almuerzo",
-          "img": _ASSET_DEDUP_25
+          "img": _ASSET_DEDUP_24
         }
       ],
       "objetivo": {
@@ -1417,7 +2041,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
   },
   {
-    "id": "MUNDOS-005",
+    "id": "MUNDOS-007",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -1695,7 +2319,7 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-006",
+    "id": "MUNDOS-008",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -1706,7 +2330,7 @@ const EXERCISES_M0 = [
     "question": "Decile a Leo quién es Sofia.",
     "feedback": "Lo lograste solo.",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_23,
+    "avatar": _ASSET_DEDUP_26,
     "mundo": {
       "id": "mundo-ficha-sofia-l1-sc",
       "tipo": "ficha",
@@ -1977,7 +2601,7 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-007",
+    "id": "MUNDOS-009",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -1988,7 +2612,7 @@ const EXERCISES_M0 = [
     "question": "Armá el día de Tom.",
     "feedback": "Lo lograste solo.",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_26,
+    "avatar": _ASSET_DEDUP_27,
     "mundo": {
       "id": "mundo-agenda-tom-l2-sc",
       "tipo": "agenda",
@@ -2079,7 +2703,7 @@ const EXERCISES_M0 = [
         "circuloAzulImg": _ASSET_DEDUP_7,
         "circuloDoradoImg": _ASSET_DEDUP_8,
         "etiquetaNombreImg": _ASSET_DEDUP_9,
-        "retratoImg": _ASSET_DEDUP_26,
+        "retratoImg": _ASSET_DEDUP_27,
         "retratoMarcoImg": _ASSET_DEDUP_19,
         "globoPuntaImg": _ASSET_DEDUP_20,
         "fondoPantallaImg": _ASSET_DEDUP_10
@@ -2259,7 +2883,603 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-008",
+    "id": "MUNDOS-010",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Evaluación",
+    "skill": "PROD_01",
+    "difficulty": 3,
+    "question": "Armá el día de Kim.",
+    "feedback": "Lo lograste solo.",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-clase-agenda-kim-l2-sc",
+      "tipo": "agenda",
+      "role": "skill_check",
+      "skillCheck": {
+        "intentos": 1,
+        "ayuda": false,
+        "mundo": "neutro"
+      },
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L2",
+      "titulo": "Armá el día de Kim.",
+      "consigna": {
+        "banner": "Skill Check: la agenda de Kim está vacía. Decí cuándo hace cada cosa. Lo hacés vos solo, con un solo intento.",
+        "tip": ""
+      },
+      "escena": {
+        "hablante": "Kim",
+        "receptor": "la agenda",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Agenda de Kim",
+        "tableroSub": "Lo que tiene que quedar a la derecha",
+        "rotuloArmado": "Lo que dice Kim",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-libreta-azul-alta",
+        "fichaCeldas": {
+          "h0630": [
+            126,
+            128,
+            470,
+            54
+          ],
+          "h0815": [
+            126,
+            186,
+            470,
+            54
+          ],
+          "h1230": [
+            126,
+            244,
+            470,
+            54
+          ],
+          "h1645": [
+            126,
+            302,
+            470,
+            54
+          ],
+          "h2200": [
+            126,
+            360,
+            470,
+            54
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 520,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          150,
+          38,
+          330,
+          62
+        ],
+        "fichaMax": 326,
+        "fichaEtiquetaPct": 38,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_2,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "hora",
+          "horas"
+        ],
+        "referencia": "el día de Kim",
+        "receptor": "La agenda",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "actividad que Kim no tiene a esa hora",
+          "actividades que Kim no tiene a esa hora"
+        ],
+        "falta": [
+          "hora vacía",
+          "horas vacías"
+        ]
+      },
+      "textos": {
+        "okTitulo": "Lo lograste solo.",
+        "okTexto": "Cada actividad cayó en su hora. Queda registrado como independiente.",
+        "casiTitulo": "Todavía no."
+      },
+      "campos": [
+        {
+          "id": "h0630",
+          "etiqueta": "6:30",
+          "sub": "mañana",
+          "pista": "se levanta"
+        },
+        {
+          "id": "h0730",
+          "etiqueta": "7:30",
+          "sub": "mañana",
+          "fuera": true
+        },
+        {
+          "id": "h0815",
+          "etiqueta": "8:15",
+          "sub": "mañana",
+          "pista": "va al hospital"
+        },
+        {
+          "id": "h1230",
+          "etiqueta": "12:30",
+          "sub": "mediodía",
+          "pista": "almuerza"
+        },
+        {
+          "id": "h1645",
+          "etiqueta": "4:45",
+          "sub": "tarde",
+          "pista": "hace la tarea"
+        },
+        {
+          "id": "h2200",
+          "etiqueta": "10:00",
+          "sub": "noche",
+          "pista": "se acuesta"
+        }
+      ],
+      "objetivo": {
+        "h0630": "get up",
+        "h0815": "go to the hospital",
+        "h1230": "have lunch",
+        "h1645": "do homework",
+        "h2200": "go to bed"
+      },
+      "piezas": [
+        {
+          "id": "d1",
+          "texto": "I get up at half past seven.",
+          "efecto": {
+            "h0730": "get up"
+          }
+        },
+        {
+          "id": "p1",
+          "texto": "I get up at half past six.",
+          "efecto": {
+            "h0630": "get up"
+          }
+        },
+        {
+          "id": "d3",
+          "texto": "I do my homework in quarter to five.",
+          "efecto": null,
+          "forma": {
+            "campo": "h1645",
+            "valor": "do homework in quarter to five"
+          }
+        },
+        {
+          "id": "p2",
+          "texto": "I go to the hospital at quarter past eight.",
+          "efecto": {
+            "h0815": "go to the hospital"
+          }
+        },
+        {
+          "id": "d4",
+          "texto": "I have dinner at quarter to five.",
+          "efecto": {
+            "h1645": "have dinner"
+          }
+        },
+        {
+          "id": "p3",
+          "texto": "I have lunch at half past twelve.",
+          "efecto": {
+            "h1230": "have lunch"
+          }
+        },
+        {
+          "id": "p4",
+          "texto": "I do my homework at quarter to five.",
+          "efecto": {
+            "h1645": "do homework"
+          }
+        },
+        {
+          "id": "p5",
+          "texto": "I go to bed at ten.",
+          "efecto": {
+            "h2200": "go to bed"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        },
+        {
+          "id": "h5"
+        }
+      ],
+      "reacciones": {},
+      "apoyo": [
+        "Cada frase lleva una actividad a una hora: at + la hora decide en qué fila de la agenda cae. La agenda ordena el día sola.",
+        "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Kim no dijo; una fila vacía, una actividad que falta."
+      ],
+      "demo": {
+        "error": {
+          "h1": "p1",
+          "h2": "d1",
+          "h3": "p3",
+          "h4": "d3",
+          "h5": "p5"
+        }
+      },
+      "insertar": {
+        "reemplaza": "EN-A2-U01-412"
+      },
+      "nombre": "Agenda - Kim · SC (clase)",
+      "enListado": false,
+      "ambientacion": "cuento"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase lleva una actividad a una hora: at + la hora decide en qué fila de la agenda cae. La agenda ordena el día sola."
+    },
+    "feedbackExtra": "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Kim no dijo; una fila vacía, una actividad que falta.",
+    "role": "skill_check"
+  },
+  {
+    "id": "MUNDOS-011",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Evaluación",
+    "skill": "PROD_01",
+    "difficulty": 3,
+    "question": "Contestale a Anna como Peter.",
+    "feedback": "Lo lograste solo.",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-dialogo-peter-l4-sc",
+      "tipo": "dialogo",
+      "role": "skill_check",
+      "skillCheck": {
+        "intentos": 1,
+        "ayuda": false,
+        "mundo": "neutro"
+      },
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L4",
+      "titulo": "Contestale a Anna como Peter.",
+      "consigna": {
+        "banner": "Skill Check: Anna te hace preguntas y vos sos Peter. Elegí qué le contestás a cada una. Lo hacés vos solo, con un solo intento.",
+        "tip": ""
+      },
+      "escena": {
+        "hablante": "Peter",
+        "receptor": "Anna",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Libreta de Anna",
+        "tableroSub": "Cómo es Peter, a la derecha",
+        "rotuloArmado": "La entrevista",
+        "rotuloBanco": "",
+        "ficha": "mundo-tablero-madera",
+        "fichaCeldas": {
+          "name": [
+            49,
+            94,
+            625,
+            47
+          ],
+          "from": [
+            49,
+            143,
+            625,
+            51
+          ],
+          "getup": [
+            49,
+            196,
+            625,
+            51
+          ],
+          "breakfast": [
+            49,
+            249,
+            625,
+            62
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 360,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          118,
+          18,
+          420,
+          64
+        ],
+        "fichaMax": 390,
+        "fondoPantalla": "mundo-fondo-noche",
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaEtiquetaPct": 48.3,
+        "retratoArriba": true,
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la libreta",
+        "receptor": "Anna",
+        "pieza": [
+          "respuesta",
+          "respuestas"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "Lo lograste solo.",
+        "okTexto": "Anna entendió las cuatro respuestas y la libreta quedó igual. Queda registrado como independiente.",
+        "casiTitulo": "Todavía no."
+      },
+      "campos": [
+        {
+          "id": "name",
+          "etiqueta": "Name",
+          "sub": "Nombre",
+          "pista": "Peter",
+          "imagen": "mundo-campo-nombre",
+          "img": _ASSET_DEDUP_11
+        },
+        {
+          "id": "from",
+          "etiqueta": "From",
+          "sub": "De dónde es",
+          "pista": "Hungary",
+          "imagen": "mundo-campo-pais",
+          "img": _ASSET_DEDUP_13
+        },
+        {
+          "id": "getup",
+          "etiqueta": "Gets up",
+          "sub": "Se levanta",
+          "pista": "6:00",
+          "imagen": "mundo-campo-despierta",
+          "img": _ASSET_DEDUP_23
+        },
+        {
+          "id": "breakfast",
+          "etiqueta": "Breakfast at home",
+          "sub": "Desayuna en su casa",
+          "pista": "Sí",
+          "imagen": "mundo-campo-desayuno",
+          "img": _ASSET_DEDUP_28
+        }
+      ],
+      "objetivo": {
+        "name": "Peter",
+        "from": "Hungary",
+        "getup": "6:00",
+        "breakfast": "Sí"
+      },
+      "piezas": [
+        {
+          "id": "n1",
+          "texto": "I Peter.",
+          "efecto": null,
+          "forma": {
+            "campo": "name",
+            "valor": "I Peter"
+          }
+        },
+        {
+          "id": "n2",
+          "texto": "I'm Hungary.",
+          "efecto": {
+            "name": "Hungary"
+          }
+        },
+        {
+          "id": "n3",
+          "texto": "I'm Peter.",
+          "efecto": {
+            "name": "Peter"
+          }
+        },
+        {
+          "id": "f1",
+          "texto": "I'm from Hungary.",
+          "efecto": {
+            "from": "Hungary"
+          }
+        },
+        {
+          "id": "f2",
+          "texto": "I'm from France.",
+          "efecto": {
+            "from": "France"
+          }
+        },
+        {
+          "id": "f3",
+          "texto": "I from Hungary.",
+          "efecto": null,
+          "forma": {
+            "campo": "from",
+            "valor": "I from Hungary"
+          }
+        },
+        {
+          "id": "g1",
+          "texto": "I get up in six.",
+          "efecto": null,
+          "forma": {
+            "campo": "getup",
+            "valor": "get up in six"
+          }
+        },
+        {
+          "id": "g2",
+          "texto": "I get up at six.",
+          "efecto": {
+            "getup": "6:00"
+          }
+        },
+        {
+          "id": "g3",
+          "texto": "I get up at half past six.",
+          "efecto": {
+            "getup": "6:30"
+          }
+        },
+        {
+          "id": "b1",
+          "texto": "I don't have breakfast at home.",
+          "efecto": {
+            "breakfast": "No"
+          }
+        },
+        {
+          "id": "b2",
+          "texto": "I no have breakfast at home.",
+          "efecto": null,
+          "forma": {
+            "campo": "breakfast",
+            "valor": "no have breakfast"
+          }
+        },
+        {
+          "id": "b3",
+          "texto": "I have breakfast at home.",
+          "efecto": {
+            "breakfast": "Sí"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "t1",
+          "rotulo": "1",
+          "pregunta": "Hello! What's your name?",
+          "opciones": [
+            "n1",
+            "n2",
+            "n3"
+          ]
+        },
+        {
+          "id": "t2",
+          "rotulo": "2",
+          "pregunta": "Where are you from?",
+          "opciones": [
+            "f1",
+            "f2",
+            "f3"
+          ]
+        },
+        {
+          "id": "t3",
+          "rotulo": "3",
+          "pregunta": "What time do you get up?",
+          "opciones": [
+            "g1",
+            "g2",
+            "g3"
+          ]
+        },
+        {
+          "id": "t4",
+          "rotulo": "4",
+          "pregunta": "Do you have breakfast at home?",
+          "opciones": [
+            "b1",
+            "b2",
+            "b3"
+          ]
+        }
+      ],
+      "reacciones": {},
+      "apoyo": [
+        "Anna anota solo lo que entiende. Si una respuesta le suena mal armada, deja la fila vacía; si entiende otro dato, lo anota igual.",
+        "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
+      ],
+      "demo": {
+        "error": {
+          "t1": "n3",
+          "t2": "f2",
+          "t3": "g1",
+          "t4": "b3"
+        }
+      },
+      "insertar": {
+        "reemplaza": "EN-A2-U01-433"
+      },
+      "nombre": "Diálogo - Peter · SC (clase)",
+      "enListado": false,
+      "ambientacion": "cuento"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Anna anota solo lo que entiende. Si una respuesta le suena mal armada, deja la fila vacía; si entiende otro dato, lo anota igual."
+    },
+    "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta.",
+    "role": "skill_check"
+  },
+  {
+    "id": "MUNDOS-012",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2408,7 +3628,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta",
           "pista": "6:00",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_23
         },
         {
           "id": "breakfast",
@@ -2416,7 +3636,7 @@ const EXERCISES_M0 = [
           "sub": "Desayuna en su casa",
           "pista": "Sí",
           "imagen": "mundo-campo-desayuno",
-          "img": "../pdp-assets/0944e3fa4b706a4a22885188ddb8ddc5.png"
+          "img": _ASSET_DEDUP_28
         }
       ],
       "objetivo": {
@@ -2588,7 +3808,251 @@ const EXERCISES_M0 = [
     "role": "skill_check"
   },
   {
-    "id": "MUNDOS-009",
+    "id": "MUNDOS-013",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Decile a Peter en qué trabajan la mamá y el tío de Anna.",
+    "feedback": "¡La tarjeta quedó bien armada!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-ficha-anna-l6",
+      "tipo": "ficha",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L6",
+      "titulo": "Decile a Peter en qué trabajan la mamá y el tío de Anna.",
+      "consigna": {
+        "banner": "Peter llena la tarjeta de trabajos de la familia de Anna. Armá lo que Anna le cuenta.",
+        "tip": "Cada frase escribe un dato en la tarjeta: el trabajo de alguien o el lugar donde trabaja."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "Peter",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Tarjeta de trabajos",
+        "tableroSub": "La familia de Anna",
+        "rotuloArmado": "Lo que cuenta Anna · en orden",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-tablero-madera",
+        "fichaCeldas": {
+          "mum_job": [
+            49,
+            94,
+            625,
+            47
+          ],
+          "mum_place": [
+            49,
+            143,
+            625,
+            51
+          ],
+          "uncle_job": [
+            49,
+            196,
+            625,
+            51
+          ],
+          "uncle_place": [
+            49,
+            249,
+            625,
+            62
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 360,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          118,
+          18,
+          420,
+          64
+        ],
+        "fichaAvatar": [
+          548,
+          20,
+          58
+        ],
+        "fichaMax": 390,
+        "fichaEtiquetaPct": 48.3,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la tarjeta",
+        "receptor": "Peter",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡La tarjeta quedó bien armada!",
+        "okTexto": "Los cuatro datos coinciden con lo que cuenta Anna.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "mum_job",
+          "etiqueta": "Mum",
+          "sub": "Trabajo de mamá",
+          "pista": "enfermera"
+        },
+        {
+          "id": "mum_place",
+          "etiqueta": "Mum",
+          "sub": "Dónde trabaja",
+          "pista": "en un hospital"
+        },
+        {
+          "id": "uncle_job",
+          "etiqueta": "Uncle",
+          "sub": "Trabajo del tío",
+          "pista": "granjero"
+        },
+        {
+          "id": "uncle_place",
+          "etiqueta": "Uncle",
+          "sub": "Dónde trabaja",
+          "pista": "en una granja"
+        }
+      ],
+      "objetivo": {
+        "mum_job": "a nurse",
+        "mum_place": "in a hospital",
+        "uncle_job": "a farmer",
+        "uncle_place": "on a farm"
+      },
+      "piezas": [
+        {
+          "id": "a",
+          "texto": "My mum is a nurse.",
+          "efecto": {
+            "mum_job": "a nurse"
+          }
+        },
+        {
+          "id": "b",
+          "texto": "My mum works in a hospital.",
+          "efecto": {
+            "mum_place": "in a hospital"
+          }
+        },
+        {
+          "id": "g",
+          "texto": "My uncle is a driver.",
+          "efecto": {
+            "uncle_job": "a driver"
+          }
+        },
+        {
+          "id": "c",
+          "texto": "My uncle is a farmer.",
+          "efecto": {
+            "uncle_job": "a farmer"
+          }
+        },
+        {
+          "id": "z",
+          "texto": "My uncle works in a farm.",
+          "efecto": null,
+          "forma": {
+            "campo": "uncle_place",
+            "valor": "in a farm"
+          }
+        },
+        {
+          "id": "d",
+          "texto": "My uncle works on a farm.",
+          "efecto": {
+            "uncle_place": "on a farm"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "Peter no entendió",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada frase escribe un dato: My mum o My uncle + is a + el trabajo escribe el trabajo; works in o on + el lugar escribe dónde trabaja.",
+        "Compará la tarjeta con las frases, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
+      ],
+      "demo": {
+        "error": {
+          "h1": "a",
+          "h2": "g",
+          "h3": "d",
+          "h4": "z"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-828",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Ficha - trabajos (clase)",
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-804"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase escribe un dato: My mum o My uncle + is a + el trabajo escribe el trabajo; works in o on + el lugar escribe dónde trabaja."
+    },
+    "feedbackExtra": "Compará la tarjeta con las frases, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
+  },
+  {
+    "id": "MUNDOS-014",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2599,7 +4063,7 @@ const EXERCISES_M0 = [
     "question": "Decile a Leo en qué trabajan la mamá y el tío de Maya.",
     "feedback": "¡La tarjeta quedó bien armada!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-ficha-trabajos-l6",
       "tipo": "ficha",
@@ -2711,7 +4175,7 @@ const EXERCISES_M0 = [
           "sub": "Trabajo de mamá",
           "pista": "enfermera",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_30
         },
         {
           "id": "mum_place",
@@ -2719,7 +4183,7 @@ const EXERCISES_M0 = [
           "sub": "Dónde trabaja",
           "pista": "en un hospital",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_30
         },
         {
           "id": "uncle_job",
@@ -2727,7 +4191,7 @@ const EXERCISES_M0 = [
           "sub": "Trabajo del tío",
           "pista": "granjero",
           "imagen": "mundo-retrato-tio",
-          "img": _ASSET_DEDUP_29
+          "img": _ASSET_DEDUP_31
         },
         {
           "id": "uncle_place",
@@ -2735,7 +4199,7 @@ const EXERCISES_M0 = [
           "sub": "Dónde trabaja",
           "pista": "en una granja",
           "imagen": "mundo-retrato-tio",
-          "img": _ASSET_DEDUP_29
+          "img": _ASSET_DEDUP_31
         }
       ],
       "objetivo": {
@@ -2836,7 +4300,235 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará la tarjeta con las frases, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
   },
   {
-    "id": "MUNDOS-010",
+    "id": "MUNDOS-015",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Ayudá a Peter a ubicar dónde trabaja cada uno.",
+    "feedback": "¡Cada uno llegó a su trabajo!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-zonas-anna-l6",
+      "tipo": "zonas",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L6",
+      "titulo": "Ayudá a Peter a ubicar dónde trabaja cada uno.",
+      "consigna": {
+        "banner": "Peter no sabe dónde trabaja cada uno. Armá lo que Anna le cuenta y mirá a dónde va cada persona.",
+        "tip": "Cada frase manda a una persona a su lugar de trabajo."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "Peter",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "¿Dónde trabaja cada uno?",
+        "tableroSub": "La familia de Anna",
+        "rotuloArmado": "Lo que cuenta Anna · en orden",
+        "rotuloBanco": "Frases",
+        "zonas": [
+          {
+            "id": "in a hospital",
+            "etiqueta": "Hospital",
+            "icono": "🏥",
+            "imagen": "mundo-lugar-hospital",
+            "marco": "mundo-bandera-roja",
+            "fondo": "mundo-lugar-hospital",
+            "iconoImagen": "mundo-icono-hospital",
+            "img": _ASSET_DEDUP_32,
+            "marcoImg": _ASSET_DEDUP_33,
+            "iconoImg": _ASSET_DEDUP_34,
+            "fondoImg": _ASSET_DEDUP_32
+          },
+          {
+            "id": "on a farm",
+            "etiqueta": "Granja",
+            "icono": "🌾",
+            "imagen": "mundo-lugar-granja",
+            "marco": "mundo-bandera-verde",
+            "fondo": "mundo-lugar-granja",
+            "iconoImagen": "mundo-icono-granja",
+            "img": _ASSET_DEDUP_35,
+            "marcoImg": _ASSET_DEDUP_36,
+            "iconoImg": _ASSET_DEDUP_37,
+            "fondoImg": _ASSET_DEDUP_35
+          },
+          {
+            "id": "at a school",
+            "etiqueta": "Escuela",
+            "icono": "🏫",
+            "imagen": "mundo-lugar-escuela",
+            "marco": "mundo-bandera-azul",
+            "fondo": "mundo-lugar-escuela",
+            "iconoImagen": "mundo-icono-escuela",
+            "img": _ASSET_DEDUP_38,
+            "marcoImg": _ASSET_DEDUP_39,
+            "iconoImg": _ASSET_DEDUP_15,
+            "fondoImg": _ASSET_DEDUP_38
+          }
+        ],
+        "vista": "arcos",
+        "fondoPantalla": "mundo-fondo-biblioteca",
+        "cuenta": "Anna cuenta: su mamá trabaja en un hospital, su tío en una granja y su tía en una escuela.",
+        "arcosEstilo": "banderas",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_40
+      },
+      "vocab": {
+        "dato": [
+          "lugar",
+          "lugares"
+        ],
+        "referencia": "el mapa",
+        "receptor": "Peter",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "lugar",
+          "lugares"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Cada uno llegó a su trabajo!",
+        "okTexto": "Los tres están donde Anna cuenta.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "mum",
+          "etiqueta": "Mum",
+          "sub": "Mamá",
+          "pista": "en un hospital",
+          "icono": "👩‍⚕️"
+        },
+        {
+          "id": "uncle",
+          "etiqueta": "Uncle",
+          "sub": "Tío",
+          "pista": "en una granja",
+          "icono": "🧑‍🌾"
+        },
+        {
+          "id": "aunt",
+          "etiqueta": "Aunt",
+          "sub": "Tía",
+          "pista": "en una escuela",
+          "icono": "👩‍🏫"
+        }
+      ],
+      "objetivo": {
+        "mum": "in a hospital",
+        "uncle": "on a farm",
+        "aunt": "at a school"
+      },
+      "piezas": [
+        {
+          "id": "a",
+          "texto": "My mum works in a hospital.",
+          "efecto": {
+            "mum": "in a hospital"
+          }
+        },
+        {
+          "id": "x",
+          "texto": "My uncle works in a farm.",
+          "efecto": null,
+          "forma": {
+            "campo": "uncle",
+            "valor": "in a farm",
+            "zona": "on a farm"
+          }
+        },
+        {
+          "id": "b",
+          "texto": "My uncle works on a farm.",
+          "efecto": {
+            "uncle": "on a farm"
+          }
+        },
+        {
+          "id": "g",
+          "texto": "My aunt works in a hospital.",
+          "efecto": {
+            "aunt": "in a hospital"
+          }
+        },
+        {
+          "id": "c",
+          "texto": "My aunt works at a school.",
+          "efecto": {
+            "aunt": "at a school"
+          }
+        },
+        {
+          "id": "y",
+          "texto": "My mum works on a hospital.",
+          "efecto": null,
+          "forma": {
+            "campo": "mum",
+            "valor": "on a hospital",
+            "zona": "in a hospital"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "Peter no entendió",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada frase manda a una persona a su lugar: works in, on o at + el lugar. Mirá a dónde va cada una.",
+        "Compará el mapa con las frases. La persona marcada la mandó una frase que dice otro lugar o que está mal armada."
+      ],
+      "demo": {
+        "error": {
+          "h1": "g",
+          "h2": "x",
+          "h3": "c"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-829",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Zonas - lugares (clase)",
+      "ambientacion": "cuento",
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-805"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase manda a una persona a su lugar: works in, on o at + el lugar. Mirá a dónde va cada una."
+    },
+    "feedbackExtra": "Compará el mapa con las frases. La persona marcada la mandó una frase que dice otro lugar o que está mal armada."
+  },
+  {
+    "id": "MUNDOS-016",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -2847,7 +4539,7 @@ const EXERCISES_M0 = [
     "question": "Ayudá a Leo a ubicar dónde trabaja cada uno.",
     "feedback": "¡Cada uno llegó a su trabajo!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-zonas-lugares-l6",
       "tipo": "zonas",
@@ -2875,10 +4567,10 @@ const EXERCISES_M0 = [
             "marco": "mundo-bandera-roja",
             "fondo": "mundo-lugar-hospital",
             "iconoImagen": "mundo-icono-hospital",
-            "img": _ASSET_DEDUP_30,
-            "marcoImg": "../pdp-assets/09d098e1d1bc1e8d62bdf9109c7a0184.png",
-            "iconoImg": "../pdp-assets/cf9f9eb36a068d84c75823f011662f9c.png",
-            "fondoImg": _ASSET_DEDUP_30
+            "img": _ASSET_DEDUP_32,
+            "marcoImg": _ASSET_DEDUP_33,
+            "iconoImg": _ASSET_DEDUP_34,
+            "fondoImg": _ASSET_DEDUP_32
           },
           {
             "id": "on a farm",
@@ -2888,10 +4580,10 @@ const EXERCISES_M0 = [
             "marco": "mundo-bandera-verde",
             "fondo": "mundo-lugar-granja",
             "iconoImagen": "mundo-icono-granja",
-            "img": _ASSET_DEDUP_31,
-            "marcoImg": "../pdp-assets/0a59af5b21c5f9e8e6adc43694e15eb7.png",
-            "iconoImg": "../pdp-assets/853f9141b04fef33bf5f8dba3133c5a0.png",
-            "fondoImg": _ASSET_DEDUP_31
+            "img": _ASSET_DEDUP_35,
+            "marcoImg": _ASSET_DEDUP_36,
+            "iconoImg": _ASSET_DEDUP_37,
+            "fondoImg": _ASSET_DEDUP_35
           },
           {
             "id": "at a school",
@@ -2901,10 +4593,10 @@ const EXERCISES_M0 = [
             "marco": "mundo-bandera-azul",
             "fondo": "mundo-lugar-escuela",
             "iconoImagen": "mundo-icono-escuela",
-            "img": _ASSET_DEDUP_32,
-            "marcoImg": "../pdp-assets/f071953680b1e64ca67d51a3ebd08ee8.png",
+            "img": _ASSET_DEDUP_38,
+            "marcoImg": _ASSET_DEDUP_39,
             "iconoImg": _ASSET_DEDUP_15,
-            "fondoImg": _ASSET_DEDUP_32
+            "fondoImg": _ASSET_DEDUP_38
           }
         ],
         "vista": "arcos",
@@ -2918,10 +4610,10 @@ const EXERCISES_M0 = [
         "globoPunta": "mundo-globo-punta",
         "etiquetaNombre": "mundo-etiqueta-nombre",
         "etiquetaNombreImg": _ASSET_DEDUP_9,
-        "retratoImg": _ASSET_DEDUP_27,
+        "retratoImg": _ASSET_DEDUP_29,
         "retratoMarcoImg": _ASSET_DEDUP_19,
         "globoPuntaImg": _ASSET_DEDUP_20,
-        "fondoPantallaImg": "../pdp-assets/e283e209dc0e8ee50ef61dd69c6cab57.jpg"
+        "fondoPantallaImg": _ASSET_DEDUP_40
       },
       "vocab": {
         "dato": [
@@ -2956,7 +4648,7 @@ const EXERCISES_M0 = [
           "pista": "en un hospital",
           "icono": "👩‍⚕️",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_30
         },
         {
           "id": "uncle",
@@ -2965,7 +4657,7 @@ const EXERCISES_M0 = [
           "pista": "en una granja",
           "icono": "🧑‍🌾",
           "imagen": "mundo-retrato-tio",
-          "img": _ASSET_DEDUP_29
+          "img": _ASSET_DEDUP_31
         },
         {
           "id": "aunt",
@@ -3073,7 +4765,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará el mapa con las frases. La persona marcada la mandó una frase que dice otro lugar o que está mal armada."
   },
   {
-    "id": "MUNDOS-011",
+    "id": "MUNDOS-017",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3084,7 +4776,7 @@ const EXERCISES_M0 = [
     "question": "Armá la mañana de la mamá de Maya.",
     "feedback": "¡La mañana de su mamá quedó completa!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_33,
+    "avatar": _ASSET_DEDUP_41,
     "mundo": {
       "id": "mundo-agenda-mama-l5",
       "tipo": "agenda",
@@ -3157,7 +4849,7 @@ const EXERCISES_M0 = [
         "circuloAzulImg": _ASSET_DEDUP_7,
         "circuloDoradoImg": _ASSET_DEDUP_8,
         "etiquetaNombreImg": _ASSET_DEDUP_9,
-        "retratoImg": _ASSET_DEDUP_33,
+        "retratoImg": _ASSET_DEDUP_41,
         "retratoMarcoImg": _ASSET_DEDUP_19,
         "globoPuntaImg": _ASSET_DEDUP_20,
         "fondoPantallaImg": _ASSET_DEDUP_10
@@ -3315,7 +5007,473 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Maya no dijo; una fila vacía, una actividad que falta."
   },
   {
-    "id": "MUNDOS-012",
+    "id": "MUNDOS-018",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Armá la mañana de la mamá de Anna.",
+    "feedback": "¡La mañana de su mamá quedó completa!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-agenda-mama-l5",
+      "tipo": "agenda",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L5",
+      "titulo": "Armá la mañana de la mamá de Anna.",
+      "consigna": {
+        "banner": "La agenda de la mamá de Anna está vacía. Decí cuándo hace cada cosa y mirá cómo se llena la mañana.",
+        "tip": "Cada frase pone una actividad en una hora de la agenda. Con my mum el verbo lleva -s."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "la agenda",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Agenda de la mamá de Anna",
+        "tableroSub": "Lo que tiene que quedar a la derecha",
+        "rotuloArmado": "Lo que dice Anna",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-tablero-madera",
+        "fichaCeldas": {
+          "h06": [
+            49,
+            94,
+            625,
+            47
+          ],
+          "h0630": [
+            49,
+            143,
+            625,
+            51
+          ],
+          "h07": [
+            49,
+            196,
+            625,
+            51
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 360,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          118,
+          18,
+          420,
+          64
+        ],
+        "fichaMax": 390,
+        "fichaEtiquetaPct": 48.3,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "hora",
+          "horas"
+        ],
+        "referencia": "la mañana de su mamá",
+        "receptor": "La agenda",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "actividad que su mamá no tiene a esa hora",
+          "actividades que su mamá no tiene a esa hora"
+        ],
+        "falta": [
+          "hora vacía",
+          "horas vacías"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡La mañana de su mamá quedó completa!",
+        "okTexto": "Cada actividad cayó en su hora.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "h05",
+          "etiqueta": "4:00",
+          "sub": "mañana",
+          "fuera": true
+        },
+        {
+          "id": "h06",
+          "etiqueta": "5:00",
+          "sub": "mañana",
+          "pista": "se levanta"
+        },
+        {
+          "id": "h0630",
+          "etiqueta": "5:30",
+          "sub": "mañana",
+          "pista": "desayuna"
+        },
+        {
+          "id": "h07",
+          "etiqueta": "6:00",
+          "sub": "mañana",
+          "pista": "va al hospital"
+        }
+      ],
+      "objetivo": {
+        "h06": "gets up",
+        "h0630": "has breakfast",
+        "h07": "goes to the hospital"
+      },
+      "piezas": [
+        {
+          "id": "x1",
+          "texto": "My mum get up at five.",
+          "efecto": null,
+          "forma": {
+            "campo": "h06",
+            "valor": "get up"
+          }
+        },
+        {
+          "id": "p1",
+          "texto": "My mum gets up at five.",
+          "efecto": {
+            "h06": "gets up"
+          }
+        },
+        {
+          "id": "d1",
+          "texto": "My mum gets up at four.",
+          "efecto": {
+            "h05": "gets up"
+          }
+        },
+        {
+          "id": "p2",
+          "texto": "My mum has breakfast at half past five.",
+          "efecto": {
+            "h0630": "has breakfast"
+          }
+        },
+        {
+          "id": "x2",
+          "texto": "My mum have breakfast at half past five.",
+          "efecto": null,
+          "forma": {
+            "campo": "h0630",
+            "valor": "have breakfast"
+          }
+        },
+        {
+          "id": "p3",
+          "texto": "My mum goes to the hospital at six.",
+          "efecto": {
+            "h07": "goes to the hospital"
+          }
+        },
+        {
+          "id": "d2",
+          "texto": "My mum has breakfast at six.",
+          "efecto": {
+            "h07": "has breakfast"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "La agenda no entendió…",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada frase lleva una actividad a una hora: at + la hora decide en qué fila de la agenda cae. Con my mum el verbo lleva -s. La agenda ordena la mañana sola.",
+        "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Anna no dijo; una fila vacía, una actividad que falta."
+      ],
+      "demo": {
+        "error": {
+          "h1": "d1",
+          "h2": "p2",
+          "h3": "x2"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-826",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Agenda - mamá (clase)",
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-807"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase lleva una actividad a una hora: at + la hora decide en qué fila de la agenda cae. Con my mum el verbo lleva -s. La agenda ordena la mañana sola."
+    },
+    "feedbackExtra": "Compará lo que quedó con lo que tiene que quedar. Una fila de más es una hora que Anna no dijo; una fila vacía, una actividad que falta."
+  },
+  {
+    "id": "MUNDOS-019",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Armá el horario de Sam y Kim en el hospital.",
+    "feedback": "¡El horario quedó bien armado!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-clase-zonas-kim-l3",
+      "tipo": "zonas",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L3",
+      "titulo": "Armá el horario de Sam y Kim en el hospital.",
+      "consigna": {
+        "banner": "Armá lo que Kim cuenta del día en el hospital y mirá qué hacen y qué no.",
+        "tip": "Cada frase manda una actividad a «Lo hacemos» o a «No lo hacemos»."
+      },
+      "escena": {
+        "hablante": "Kim",
+        "receptor": "el médico",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "¿Qué hacemos en el hospital?",
+        "tableroSub": "El horario de Sam y Kim",
+        "rotuloArmado": "Lo que cuenta Kim · en orden",
+        "rotuloBanco": "Frases",
+        "zonas": [
+          {
+            "id": "sí",
+            "etiqueta": "Lo hacemos",
+            "icono": "✅",
+            "marco": "mundo-arco-si",
+            "fondo": "mundo-lugar-escuela",
+            "insignia": "si",
+            "marcoImg": _ASSET_DEDUP_42,
+            "fondoImg": _ASSET_DEDUP_38
+          },
+          {
+            "id": "no",
+            "etiqueta": "No lo hacemos",
+            "icono": "🚫",
+            "marco": "mundo-arco-no",
+            "fondo": "mundo-lugar-comedor",
+            "insignia": "no",
+            "marcoImg": _ASSET_DEDUP_43,
+            "fondoImg": _ASSET_DEDUP_44
+          }
+        ],
+        "vista": "arcos",
+        "cuenta": "Kim cuenta: empiezan a las 8, no almuerzan en el hospital, terminan a las 4 y no cenan ahí.",
+        "fondoPantalla": "mundo-fondo-estudio",
+        "fondoPantallaNoche": "mundo-fondo-estudio-noche",
+        "arcosEstilo": "maleta",
+        "maleta": "mundo-maleta",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "maletaImg": _ASSET_DEDUP_45,
+        "fondoPantallaImg": _ASSET_DEDUP_46
+      },
+      "vocab": {
+        "dato": [
+          "actividad",
+          "actividades"
+        ],
+        "referencia": "el horario",
+        "receptor": "el médico",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "actividad",
+          "actividades"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡El horario quedó bien armado!",
+        "okTexto": "Las cuatro actividades están donde Kim cuenta.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "start",
+          "etiqueta": "Empezar",
+          "sub": "en el hospital",
+          "pista": "a las 8",
+          "icono": "🏫",
+          "imagen": "mundo-act-empezar",
+          "img": _ASSET_DEDUP_47
+        },
+        {
+          "id": "lunch",
+          "etiqueta": "Almorzar",
+          "sub": "en el hospital",
+          "pista": "no almuerzan",
+          "icono": "🍽️",
+          "imagen": "mundo-act-almorzar",
+          "img": _ASSET_DEDUP_48
+        },
+        {
+          "id": "finish",
+          "etiqueta": "Terminar",
+          "sub": "a las 4",
+          "pista": "a las 4",
+          "icono": "🏠",
+          "imagen": "mundo-act-terminar",
+          "img": _ASSET_DEDUP_49
+        },
+        {
+          "id": "dinner",
+          "etiqueta": "Cenar",
+          "sub": "a las 6",
+          "pista": "no cenan",
+          "icono": "🌙",
+          "imagen": "mundo-act-cenar",
+          "img": _ASSET_DEDUP_50
+        }
+      ],
+      "objetivo": {
+        "start": "sí",
+        "lunch": "no",
+        "finish": "sí",
+        "dinner": "no"
+      },
+      "piezas": [
+        {
+          "id": "a",
+          "texto": "We start at eight.",
+          "efecto": {
+            "start": "sí"
+          }
+        },
+        {
+          "id": "x",
+          "texto": "We no have lunch at the hospital.",
+          "efecto": null,
+          "forma": {
+            "campo": "lunch",
+            "valor": "no have lunch",
+            "zona": "no"
+          }
+        },
+        {
+          "id": "b",
+          "texto": "We don't have lunch at the hospital.",
+          "efecto": {
+            "lunch": "no"
+          }
+        },
+        {
+          "id": "e",
+          "texto": "We have lunch at the hospital.",
+          "efecto": {
+            "lunch": "sí"
+          }
+        },
+        {
+          "id": "c",
+          "texto": "We finish at four.",
+          "efecto": {
+            "finish": "sí"
+          }
+        },
+        {
+          "id": "d",
+          "texto": "We don't have dinner at six.",
+          "efecto": {
+            "dinner": "no"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "el médico no entendió",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada frase manda una actividad a su lugar: si dice que sí la hacen, va a «Lo hacemos»; si tiene don't antes del verbo, va a «No lo hacemos».",
+        "Compará el mapa con lo que cuenta Kim. La actividad marcada la mandó una frase que dice lo contrario o que está mal armada."
+      ],
+      "demo": {
+        "error": {
+          "h1": "e",
+          "h2": "x",
+          "h3": "c",
+          "h4": "d"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-823",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Zonas - horario (clase)",
+      "ambientacion": "cuento",
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-806"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase manda una actividad a su lugar: si dice que sí la hacen, va a «Lo hacemos»; si tiene don't antes del verbo, va a «No lo hacemos»."
+    },
+    "feedbackExtra": "Compará el mapa con lo que cuenta Kim. La actividad marcada la mandó una frase que dice lo contrario o que está mal armada."
+  },
+  {
+    "id": "MUNDOS-020",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3326,7 +5484,7 @@ const EXERCISES_M0 = [
     "question": "Ayudá a Leo a armar el horario del club.",
     "feedback": "¡El horario quedó bien armado!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-zonas-horario-l3",
       "tipo": "zonas",
@@ -3353,8 +5511,8 @@ const EXERCISES_M0 = [
             "marco": "mundo-arco-si",
             "fondo": "mundo-lugar-escuela",
             "insignia": "si",
-            "marcoImg": "../pdp-assets/a26ba69e9f178ac76b345a530a2d7da5.png",
-            "fondoImg": _ASSET_DEDUP_32
+            "marcoImg": _ASSET_DEDUP_42,
+            "fondoImg": _ASSET_DEDUP_38
           },
           {
             "id": "no",
@@ -3363,8 +5521,8 @@ const EXERCISES_M0 = [
             "marco": "mundo-arco-no",
             "fondo": "mundo-lugar-comedor",
             "insignia": "no",
-            "marcoImg": "../pdp-assets/846bad23e95e5327e19f1b5adc8ba938.png",
-            "fondoImg": "../pdp-assets/e74b4c074f5fabb2e4fd8896a5a8eb13.jpg"
+            "marcoImg": _ASSET_DEDUP_43,
+            "fondoImg": _ASSET_DEDUP_44
           }
         ],
         "vista": "arcos",
@@ -3380,11 +5538,11 @@ const EXERCISES_M0 = [
         "globoPunta": "mundo-globo-punta",
         "etiquetaNombre": "mundo-etiqueta-nombre",
         "etiquetaNombreImg": _ASSET_DEDUP_9,
-        "retratoImg": _ASSET_DEDUP_27,
+        "retratoImg": _ASSET_DEDUP_29,
         "retratoMarcoImg": _ASSET_DEDUP_19,
         "globoPuntaImg": _ASSET_DEDUP_20,
-        "maletaImg": "../pdp-assets/fed028b88031aaf10459fffb42c728fb.png",
-        "fondoPantallaImg": "../pdp-assets/6cdb0a3c59a4abfaaf4f6458214550d5.jpg"
+        "maletaImg": _ASSET_DEDUP_45,
+        "fondoPantallaImg": _ASSET_DEDUP_46
       },
       "vocab": {
         "dato": [
@@ -3419,7 +5577,7 @@ const EXERCISES_M0 = [
           "pista": "a las 8",
           "icono": "🏫",
           "imagen": "mundo-act-empezar",
-          "img": "../pdp-assets/bdc8ee68431600aad3d2eaa39b384742.jpg"
+          "img": _ASSET_DEDUP_47
         },
         {
           "id": "lunch",
@@ -3428,7 +5586,7 @@ const EXERCISES_M0 = [
           "pista": "no almuerzan",
           "icono": "🍽️",
           "imagen": "mundo-act-almorzar",
-          "img": "../pdp-assets/9af3973a80e983b9451eed485ad90c0d.jpg"
+          "img": _ASSET_DEDUP_48
         },
         {
           "id": "finish",
@@ -3437,7 +5595,7 @@ const EXERCISES_M0 = [
           "pista": "a las 4",
           "icono": "🏠",
           "imagen": "mundo-act-terminar",
-          "img": "../pdp-assets/d72cf356adc52d5ec803ad5907a43d13.jpg"
+          "img": _ASSET_DEDUP_49
         },
         {
           "id": "dinner",
@@ -3446,7 +5604,7 @@ const EXERCISES_M0 = [
           "pista": "no cenan",
           "icono": "🌙",
           "imagen": "mundo-act-cenar",
-          "img": "../pdp-assets/9eb8c8bfcdf0a3771bb076d529decd0b.jpg"
+          "img": _ASSET_DEDUP_50
         }
       ],
       "objetivo": {
@@ -3547,7 +5705,275 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará el mapa con lo que cuenta Maya. La actividad marcada la mandó una frase que dice lo contrario o que está mal armada."
   },
   {
-    "id": "MUNDOS-013",
+    "id": "MUNDOS-021",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Decile a Hans cómo es el día de Otto.",
+    "feedback": "¡La ficha de Otto quedó bien!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_51,
+    "mundo": {
+      "id": "mundo-clase-ficha-otto-l8",
+      "tipo": "ficha",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L8",
+      "titulo": "Decile a Hans cómo es el día de Otto.",
+      "consigna": {
+        "banner": "Hans llena la ficha de Otto, el papá de Greta. Armá lo que Greta le cuenta.",
+        "tip": "Cada frase escribe un dato en la ficha. Mirá lo que dice la ficha de Otto."
+      },
+      "escena": {
+        "hablante": "Greta",
+        "receptor": "Hans",
+        "imagen": "a2u01-baile-calle",
+        "tablero": "Ficha de Otto",
+        "tableroSub": "Lo que tiene que quedar a la derecha",
+        "rotuloArmado": "Lo que cuenta Greta · en orden",
+        "rotuloBanco": "Frases",
+        "fondoPantalla": "mundo-fondo-noche",
+        "ficha": "mundo-tablero-madera",
+        "fichaCeldas": {
+          "job": [
+            49,
+            94,
+            625,
+            47
+          ],
+          "up": [
+            49,
+            143,
+            625,
+            51
+          ],
+          "sat": [
+            49,
+            196,
+            625,
+            51
+          ],
+          "lunch": [
+            49,
+            249,
+            625,
+            62
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 360,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          118,
+          18,
+          420,
+          64
+        ],
+        "fichaAvatar": [
+          548,
+          20,
+          58
+        ],
+        "fichaMax": 390,
+        "fichaEtiquetaPct": 48.3,
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la ficha",
+        "receptor": "Hans",
+        "pieza": [
+          "frase",
+          "frases"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡La ficha de Otto quedó bien!",
+        "okTexto": "Los cuatro datos coinciden con lo que cuenta Greta.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "job",
+          "etiqueta": "Job",
+          "sub": "Trabajo",
+          "pista": "granjero",
+          "imagen": "mundo-campo-trabajo",
+          "img": _ASSET_DEDUP_52
+        },
+        {
+          "id": "up",
+          "etiqueta": "Gets up",
+          "sub": "Se levanta",
+          "pista": "a las 5",
+          "imagen": "mundo-campo-despierta",
+          "img": _ASSET_DEDUP_23
+        },
+        {
+          "id": "sat",
+          "etiqueta": "On Saturday",
+          "sub": "El sábado",
+          "pista": "no trabaja",
+          "imagen": "mundo-campo-sabado",
+          "img": _ASSET_DEDUP_53
+        },
+        {
+          "id": "lunch",
+          "etiqueta": "Lunch",
+          "sub": "Almuerza",
+          "pista": "en su casa",
+          "imagen": "mundo-campo-almuerzo",
+          "img": _ASSET_DEDUP_24
+        }
+      ],
+      "objetivo": {
+        "job": "a farmer",
+        "up": "at five",
+        "sat": "doesn't work",
+        "lunch": "at home"
+      },
+      "piezas": [
+        {
+          "id": "a",
+          "texto": "He is a farmer.",
+          "efecto": {
+            "job": "a farmer"
+          }
+        },
+        {
+          "id": "x",
+          "texto": "He get up at five.",
+          "efecto": null,
+          "forma": {
+            "campo": "up",
+            "valor": "get up at five"
+          }
+        },
+        {
+          "id": "b",
+          "texto": "He gets up at five.",
+          "efecto": {
+            "up": "at five"
+          }
+        },
+        {
+          "id": "g",
+          "texto": "He is a driver.",
+          "efecto": {
+            "job": "a driver"
+          }
+        },
+        {
+          "id": "c",
+          "texto": "He doesn't work on Saturday.",
+          "efecto": {
+            "sat": "doesn't work"
+          }
+        },
+        {
+          "id": "y",
+          "texto": "He don't work on Saturday.",
+          "efecto": null,
+          "forma": {
+            "campo": "sat",
+            "valor": "don't work"
+          }
+        },
+        {
+          "id": "d",
+          "texto": "He has lunch at home.",
+          "efecto": {
+            "lunch": "at home"
+          }
+        },
+        {
+          "id": "h",
+          "texto": "He gets up at six.",
+          "efecto": {
+            "up": "at six"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h1"
+        },
+        {
+          "id": "h2"
+        },
+        {
+          "id": "h3"
+        },
+        {
+          "id": "h4"
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "Hans no entendió",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada frase escribe un dato: el trabajo con He is a…, la hora con gets up at…, el sábado con la forma negativa y el almuerzo con has lunch at…. Con he el verbo lleva -s.",
+        "Compará la ficha con la de Otto, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
+      ],
+      "demo": {
+        "error": {
+          "h1": "g",
+          "h2": "x",
+          "h3": "c",
+          "h4": "d"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-833",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Ficha - Otto (clase)",
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-809"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada frase escribe un dato: el trabajo con He is a…, la hora con gets up at…, el sábado con la forma negativa y el almuerzo con has lunch at…. Con he el verbo lleva -s."
+    },
+    "feedbackExtra": "Compará la ficha con la de Otto, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
+  },
+  {
+    "id": "MUNDOS-022",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3670,7 +6096,7 @@ const EXERCISES_M0 = [
           "sub": "Trabajo",
           "pista": "granjero",
           "imagen": "mundo-campo-trabajo",
-          "img": "../pdp-assets/6f2a0ee55714e9aeee8bf3def2191509.png"
+          "img": _ASSET_DEDUP_52
         },
         {
           "id": "up",
@@ -3678,7 +6104,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta",
           "pista": "a las 5",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_23
         },
         {
           "id": "sat",
@@ -3686,7 +6112,7 @@ const EXERCISES_M0 = [
           "sub": "El sábado",
           "pista": "no trabaja",
           "imagen": "mundo-campo-sabado",
-          "img": "../pdp-assets/c054b1ffbef3795614f768e84eb62e20.png"
+          "img": _ASSET_DEDUP_53
         },
         {
           "id": "lunch",
@@ -3694,7 +6120,7 @@ const EXERCISES_M0 = [
           "sub": "Almuerza",
           "pista": "en su casa",
           "imagen": "mundo-campo-almuerzo",
-          "img": _ASSET_DEDUP_25
+          "img": _ASSET_DEDUP_24
         }
       ],
       "objetivo": {
@@ -3811,7 +6237,327 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Compará la ficha con la de Pedro, fila por fila. La fila marcada la escribió una frase que dice otro dato o que está mal armada."
   },
   {
-    "id": "MUNDOS-014",
+    "id": "MUNDOS-023",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Contestale a Hans como Greta.",
+    "feedback": "¡Hans anotó todo bien!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_51,
+    "mundo": {
+      "id": "mundo-clase-dialogo-greta-l7",
+      "tipo": "dialogo",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L7",
+      "titulo": "Contestale a Hans como Greta.",
+      "consigna": {
+        "banner": "Hans te hace preguntas. Vos sos Greta: elegí qué le contestás a cada una.",
+        "tip": "Hans anota en su libreta lo que entiende. Mirá cómo es Greta en la libreta de la derecha."
+      },
+      "escena": {
+        "hablante": "Greta",
+        "receptor": "Hans",
+        "imagen": "a2u01-baile-calle",
+        "tablero": "Libreta de Hans",
+        "tableroSub": "Cómo es Greta, a la derecha",
+        "rotuloArmado": "La entrevista",
+        "rotuloBanco": "",
+        "ficha": "mundo-tablero-madera",
+        "fichaCeldas": {
+          "lunch": [
+            49,
+            94,
+            625,
+            47
+          ],
+          "brother": [
+            49,
+            143,
+            625,
+            51
+          ],
+          "mum": [
+            49,
+            196,
+            625,
+            51
+          ],
+          "getup": [
+            49,
+            249,
+            625,
+            62
+          ]
+        },
+        "fichaAncho": 720,
+        "fichaAlto": 360,
+        "fichaEtiquetas": true,
+        "fichaTitulo": [
+          118,
+          18,
+          420,
+          64
+        ],
+        "fichaMax": 390,
+        "fondoPantalla": "mundo-fondo-noche",
+        "boton": "mundo-boton-dorado",
+        "pildoraCrema": "mundo-pildora-crema",
+        "opcionAzul": "mundo-opcion-azul",
+        "opcionDorada": "mundo-opcion-dorada",
+        "circuloAzul": "mundo-circulo-azul",
+        "circuloDorado": "mundo-circulo-dorado",
+        "etiquetaNombre": "mundo-etiqueta-nombre",
+        "fichaEtiquetaPct": 48.3,
+        "retratoArriba": true,
+        "fichaImg": _ASSET_DEDUP_22,
+        "botonImg": _ASSET_DEDUP_3,
+        "pildoraCremaImg": _ASSET_DEDUP_4,
+        "opcionAzulImg": _ASSET_DEDUP_5,
+        "opcionDoradaImg": _ASSET_DEDUP_6,
+        "circuloAzulImg": _ASSET_DEDUP_7,
+        "circuloDoradoImg": _ASSET_DEDUP_8,
+        "etiquetaNombreImg": _ASSET_DEDUP_9,
+        "fondoPantallaImg": _ASSET_DEDUP_10
+      },
+      "vocab": {
+        "dato": [
+          "dato",
+          "datos"
+        ],
+        "referencia": "la libreta",
+        "receptor": "Hans",
+        "pieza": [
+          "respuesta",
+          "respuestas"
+        ],
+        "sobra": [
+          "cosa de más",
+          "cosas de más"
+        ],
+        "falta": [
+          "dato",
+          "datos"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Hans anotó todo bien!",
+        "okTexto": "Hans entendió las cuatro respuestas y la libreta quedó igual a Greta.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "lunch",
+          "etiqueta": "Dances",
+          "sub": "Baila en la calle",
+          "pista": "No",
+          "imagen": "mundo-campo-almuerzo",
+          "img": _ASSET_DEDUP_24
+        },
+        {
+          "id": "brother",
+          "etiqueta": "Brother",
+          "sub": "Su hermano: a las 7",
+          "pista": "Sí"
+        },
+        {
+          "id": "mum",
+          "etiqueta": "Mum",
+          "sub": "Empieza a trabajar",
+          "pista": "6:00"
+        },
+        {
+          "id": "getup",
+          "etiqueta": "Gets up at 7",
+          "sub": "Se levanta a las 7",
+          "pista": "Sí",
+          "imagen": "mundo-campo-despierta",
+          "img": _ASSET_DEDUP_23
+        }
+      ],
+      "objetivo": {
+        "lunch": "No",
+        "brother": "Sí",
+        "mum": "6:00",
+        "getup": "Sí"
+      },
+      "piezas": [
+        {
+          "id": "l1",
+          "texto": "No, I don't.",
+          "efecto": {
+            "lunch": "No"
+          }
+        },
+        {
+          "id": "l2",
+          "texto": "Yes, I do.",
+          "efecto": {
+            "lunch": "Sí"
+          }
+        },
+        {
+          "id": "l3",
+          "texto": "No, I doesn't.",
+          "efecto": null,
+          "forma": {
+            "campo": "lunch",
+            "valor": "I doesn't"
+          }
+        },
+        {
+          "id": "b1",
+          "texto": "Yes, he does.",
+          "efecto": {
+            "brother": "Sí"
+          }
+        },
+        {
+          "id": "b2",
+          "texto": "No, he doesn't.",
+          "efecto": {
+            "brother": "No"
+          }
+        },
+        {
+          "id": "b3",
+          "texto": "Yes, he do.",
+          "efecto": null,
+          "forma": {
+            "campo": "brother",
+            "valor": "he do"
+          }
+        },
+        {
+          "id": "m1",
+          "texto": "She starts at six.",
+          "efecto": {
+            "mum": "6:00"
+          }
+        },
+        {
+          "id": "m2",
+          "texto": "She starts at seven.",
+          "efecto": {
+            "mum": "7:00"
+          }
+        },
+        {
+          "id": "m3",
+          "texto": "She start at six.",
+          "efecto": null,
+          "forma": {
+            "campo": "mum",
+            "valor": "start at six"
+          }
+        },
+        {
+          "id": "g1",
+          "texto": "Yes, I do.",
+          "efecto": {
+            "getup": "Sí"
+          }
+        },
+        {
+          "id": "g2",
+          "texto": "No, I don't.",
+          "efecto": {
+            "getup": "No"
+          }
+        },
+        {
+          "id": "g3",
+          "texto": "Yes, I does.",
+          "efecto": null,
+          "forma": {
+            "campo": "getup",
+            "valor": "I does"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "t1",
+          "rotulo": "1",
+          "pregunta": "Hi! I'm Hans. Do you dance in the street?",
+          "opciones": [
+            "l2",
+            "l1",
+            "l3"
+          ]
+        },
+        {
+          "id": "t2",
+          "rotulo": "2",
+          "pregunta": "Does your brother get up at seven?",
+          "opciones": [
+            "b2",
+            "b3",
+            "b1"
+          ]
+        },
+        {
+          "id": "t3",
+          "rotulo": "3",
+          "pregunta": "What time does your mum start work?",
+          "opciones": [
+            "m3",
+            "m1",
+            "m2"
+          ]
+        },
+        {
+          "id": "t4",
+          "rotulo": "4",
+          "pregunta": "Do you get up at seven?",
+          "opciones": [
+            "g1",
+            "g3",
+            "g2"
+          ]
+        }
+      ],
+      "reacciones": {
+        "ok": "Got it.",
+        "distinto": "Hmm… are you sure?",
+        "no-entendio": "Sorry? I didn't get that.",
+        "sobra": "Hmm… OK."
+      },
+      "ayudas": [
+        "Hans anota solo lo que entiende. Si una respuesta le suena mal armada, deja la fila vacía; si entiende otro dato, lo anota igual.",
+        "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
+      ],
+      "demo": {
+        "error": {
+          "t1": "l1",
+          "t2": "b2",
+          "t3": "m3",
+          "t4": "g1"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-831",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Diálogo - entrevista (clase)",
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-808"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Hans anota solo lo que entiende. Si una respuesta le suena mal armada, deja la fila vacía; si entiende otro dato, lo anota igual."
+    },
+    "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
+  },
+  {
+    "id": "MUNDOS-024",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -3822,7 +6568,7 @@ const EXERCISES_M0 = [
     "question": "Contestale a Leo como Maya.",
     "feedback": "¡Leo anotó todo bien!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_21,
+    "avatar": _ASSET_DEDUP_25,
     "mundo": {
       "id": "mundo-dialogo-entrevista-l7",
       "tipo": "dialogo",
@@ -3938,7 +6684,7 @@ const EXERCISES_M0 = [
           "sub": "Almuerza en la escuela",
           "pista": "No",
           "imagen": "mundo-campo-almuerzo",
-          "img": _ASSET_DEDUP_25
+          "img": _ASSET_DEDUP_24
         },
         {
           "id": "brother",
@@ -3954,7 +6700,7 @@ const EXERCISES_M0 = [
           "sub": "Empieza a trabajar",
           "pista": "6:00",
           "imagen": "mundo-retrato-ana",
-          "img": _ASSET_DEDUP_28
+          "img": _ASSET_DEDUP_30
         },
         {
           "id": "getup",
@@ -3962,7 +6708,7 @@ const EXERCISES_M0 = [
           "sub": "Se levanta a las 7",
           "pista": "Sí",
           "imagen": "mundo-campo-despierta",
-          "img": _ASSET_DEDUP_24
+          "img": _ASSET_DEDUP_23
         }
       ],
       "objetivo": {
@@ -4139,7 +6885,1391 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Para cada pregunta, buscá la respuesta que (1) está bien armada y (2) dice lo que muestra la libreta."
   },
   {
-    "id": "MUNDOS-015",
+    "id": "MUNDOS-025",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Uní cada frase con cómo se dice.",
+    "feedback": "¡Todas las cuerdas se iluminaron!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-cuerdas-anna-l4",
+      "tipo": "cuerdas",
+      "nombre": "Cuerdas - quién sos y tu día (clase)",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L4",
+      "titulo": "Uní cada frase con cómo se dice.",
+      "consigna": {
+        "banner": "Anna se presenta. Uní cada frase con cómo se dice en inglés.",
+        "tip": "Tocá uno de la izquierda y después el que le corresponde a la derecha. Para soltar una cuerda, tocá su extremo."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "Peter",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Unir",
+        "rotuloIzq": "ANNA DICE",
+        "rotuloDer": "EN INGLÉS",
+        "marcoCuerdas": "mundo-marco-cuerdas",
+        "cartel": "mundo-cartel-oro",
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
+      },
+      "vocab": {
+        "dato": [
+          "cuerda",
+          "cuerdas"
+        ],
+        "referencia": "lo que dice Anna",
+        "receptor": "Peter",
+        "pieza": [
+          "unión",
+          "uniones"
+        ],
+        "sobra": [
+          "cuerda de más",
+          "cuerdas de más"
+        ],
+        "falta": [
+          "cuerda",
+          "cuerdas"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Todas las cuerdas se iluminaron!",
+        "okTexto": "Cada uno quedó unido con lo que le corresponde.",
+        "casiTitulo": "Casi."
+      },
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
+        "Primero quién sos, después tu día: los datos de la persona (nombre, edad, país) van con I'm; lo que hace o no hace, con un verbo."
+      ],
+      "demo": {
+        "error": {
+          "h_nom": "nom__a",
+          "h_edad": "edad__x",
+          "h_pais": "pais__d",
+          "h_alm": "alm__c"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-825",
+      "insertar": {
+        "antesSC": true
+      },
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-816",
+      "cuerdas": {
+        "izquierda": [
+          {
+            "id": "nom",
+            "texto": "Soy Anna."
+          },
+          {
+            "id": "edad",
+            "texto": "Tengo trece años."
+          },
+          {
+            "id": "pais",
+            "texto": "Soy de Austria."
+          },
+          {
+            "id": "alm",
+            "texto": "No almuerzo en el hospital."
+          }
+        ],
+        "derecha": [
+          {
+            "id": "a",
+            "texto": "I'm Anna."
+          },
+          {
+            "id": "b",
+            "texto": "I'm thirteen."
+          },
+          {
+            "id": "c",
+            "texto": "I'm from Austria."
+          },
+          {
+            "id": "d",
+            "texto": "I don't have lunch at the hospital."
+          },
+          {
+            "id": "x",
+            "texto": "I have thirteen years."
+          }
+        ]
+      },
+      "campos": [
+        {
+          "id": "nom",
+          "etiqueta": "Soy Anna."
+        },
+        {
+          "id": "edad",
+          "etiqueta": "Tengo trece años."
+        },
+        {
+          "id": "pais",
+          "etiqueta": "Soy de Austria."
+        },
+        {
+          "id": "alm",
+          "etiqueta": "No almuerzo en el hospital."
+        }
+      ],
+      "objetivo": {
+        "nom": "I'm Anna.",
+        "edad": "I'm thirteen.",
+        "pais": "I'm from Austria.",
+        "alm": "I don't have lunch at the hospital."
+      },
+      "piezas": [
+        {
+          "id": "nom__a",
+          "texto": "I'm Anna.",
+          "efecto": {
+            "nom": "I'm Anna."
+          }
+        },
+        {
+          "id": "nom__b",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "nom": "I'm thirteen."
+          }
+        },
+        {
+          "id": "nom__c",
+          "texto": "I'm from Austria.",
+          "efecto": {
+            "nom": "I'm from Austria."
+          }
+        },
+        {
+          "id": "nom__d",
+          "texto": "I don't have lunch at the hospital.",
+          "efecto": {
+            "nom": "I don't have lunch at the hospital."
+          }
+        },
+        {
+          "id": "nom__x",
+          "texto": "I have thirteen years.",
+          "efecto": {
+            "nom": "I have thirteen years."
+          }
+        },
+        {
+          "id": "edad__a",
+          "texto": "I'm Anna.",
+          "efecto": {
+            "edad": "I'm Anna."
+          }
+        },
+        {
+          "id": "edad__b",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "edad": "I'm thirteen."
+          }
+        },
+        {
+          "id": "edad__c",
+          "texto": "I'm from Austria.",
+          "efecto": {
+            "edad": "I'm from Austria."
+          }
+        },
+        {
+          "id": "edad__d",
+          "texto": "I don't have lunch at the hospital.",
+          "efecto": {
+            "edad": "I don't have lunch at the hospital."
+          }
+        },
+        {
+          "id": "edad__x",
+          "texto": "I have thirteen years.",
+          "efecto": {
+            "edad": "I have thirteen years."
+          }
+        },
+        {
+          "id": "pais__a",
+          "texto": "I'm Anna.",
+          "efecto": {
+            "pais": "I'm Anna."
+          }
+        },
+        {
+          "id": "pais__b",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "pais": "I'm thirteen."
+          }
+        },
+        {
+          "id": "pais__c",
+          "texto": "I'm from Austria.",
+          "efecto": {
+            "pais": "I'm from Austria."
+          }
+        },
+        {
+          "id": "pais__d",
+          "texto": "I don't have lunch at the hospital.",
+          "efecto": {
+            "pais": "I don't have lunch at the hospital."
+          }
+        },
+        {
+          "id": "pais__x",
+          "texto": "I have thirteen years.",
+          "efecto": {
+            "pais": "I have thirteen years."
+          }
+        },
+        {
+          "id": "alm__a",
+          "texto": "I'm Anna.",
+          "efecto": {
+            "alm": "I'm Anna."
+          }
+        },
+        {
+          "id": "alm__b",
+          "texto": "I'm thirteen.",
+          "efecto": {
+            "alm": "I'm thirteen."
+          }
+        },
+        {
+          "id": "alm__c",
+          "texto": "I'm from Austria.",
+          "efecto": {
+            "alm": "I'm from Austria."
+          }
+        },
+        {
+          "id": "alm__d",
+          "texto": "I don't have lunch at the hospital.",
+          "efecto": {
+            "alm": "I don't have lunch at the hospital."
+          }
+        },
+        {
+          "id": "alm__x",
+          "texto": "I have thirteen years.",
+          "efecto": {
+            "alm": "I have thirteen years."
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h_nom",
+          "rotulo": "Soy Anna.",
+          "opciones": [
+            "nom__a",
+            "nom__b",
+            "nom__c",
+            "nom__d",
+            "nom__x"
+          ]
+        },
+        {
+          "id": "h_edad",
+          "rotulo": "Tengo trece años.",
+          "opciones": [
+            "edad__a",
+            "edad__b",
+            "edad__c",
+            "edad__d",
+            "edad__x"
+          ]
+        },
+        {
+          "id": "h_pais",
+          "rotulo": "Soy de Austria.",
+          "opciones": [
+            "pais__a",
+            "pais__b",
+            "pais__c",
+            "pais__d",
+            "pais__x"
+          ]
+        },
+        {
+          "id": "h_alm",
+          "rotulo": "No almuerzo en el hospital.",
+          "opciones": [
+            "alm__a",
+            "alm__b",
+            "alm__c",
+            "alm__d",
+            "alm__x"
+          ]
+        }
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
+    },
+    "feedbackExtra": "Primero quién sos, después tu día: los datos de la persona (nombre, edad, país) van con I'm; lo que hace o no hace, con un verbo."
+  },
+  {
+    "id": "MUNDOS-026",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Uní cada trabajo con lo que hace.",
+    "feedback": "¡Cada trabajo tiene su cuerda!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-cuerdas-anna-l6",
+      "tipo": "cuerdas",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L6",
+      "titulo": "Uní cada trabajo con lo que hace.",
+      "consigna": {
+        "banner": "Tendé una cuerda desde cada trabajo hasta lo que hace esa persona. Después probá y mirá cómo se iluminan.",
+        "tip": "Tocá un trabajo de la izquierda y después lo que hace, a la derecha. Para soltar una cuerda, tocá su extremo."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "Peter",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Trabajos",
+        "rotuloIzq": "TRABAJO",
+        "rotuloDer": "QUÉ HACE",
+        "marcoCuerdas": "mundo-marco-cuerdas",
+        "cartel": "mundo-cartel-oro",
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
+      },
+      "vocab": {
+        "dato": [
+          "cuerda",
+          "cuerdas"
+        ],
+        "referencia": "lo que hace cada trabajo",
+        "receptor": "Peter",
+        "pieza": [
+          "unión",
+          "uniones"
+        ],
+        "sobra": [
+          "cuerda de más",
+          "cuerdas de más"
+        ],
+        "falta": [
+          "cuerda",
+          "cuerdas"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Cada trabajo tiene su cuerda!",
+        "okTexto": "Las cuatro cuerdas se iluminaron: cada trabajo quedó unido con lo que hace.",
+        "casiTitulo": "Casi."
+      },
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada trabajo tiene una sola cuerda. Si una cuerda quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
+        "Pensá en lo que dijo Anna de cada persona: dónde trabaja y qué hace. Unís el trabajo con lo que se dice de él."
+      ],
+      "demo": {
+        "error": {
+          "h_nurse": "nurse__farm",
+          "h_farmer": "farmer__sick",
+          "h_teacher": "teacher__kids",
+          "h_driver": "driver__bus"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-830",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Cuerdas (clase)",
+      "ambientacion": "cuento",
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-810",
+      "cuerdas": {
+        "izquierda": [
+          {
+            "id": "nurse",
+            "texto": "a nurse",
+            "imagen": "mundo-cu-enfermera",
+            "img": _ASSET_DEDUP_56
+          },
+          {
+            "id": "farmer",
+            "texto": "a farmer",
+            "imagen": "mundo-cu-granjero",
+            "img": _ASSET_DEDUP_57
+          },
+          {
+            "id": "teacher",
+            "texto": "a teacher",
+            "imagen": "mundo-cu-docente",
+            "img": _ASSET_DEDUP_58
+          },
+          {
+            "id": "driver",
+            "texto": "a driver",
+            "imagen": "mundo-cu-chofer",
+            "img": _ASSET_DEDUP_59
+          }
+        ],
+        "derecha": [
+          {
+            "id": "sick",
+            "texto": "helps sick people",
+            "imagen": "mundo-cu-ayuda",
+            "img": _ASSET_DEDUP_60
+          },
+          {
+            "id": "farm",
+            "texto": "works on a farm",
+            "imagen": "mundo-cu-granja",
+            "img": _ASSET_DEDUP_61
+          },
+          {
+            "id": "kids",
+            "texto": "teaches children",
+            "imagen": "mundo-cu-ensena",
+            "img": _ASSET_DEDUP_62
+          },
+          {
+            "id": "bus",
+            "texto": "drives a bus",
+            "imagen": "mundo-cu-conduce",
+            "img": _ASSET_DEDUP_63
+          }
+        ]
+      },
+      "campos": [
+        {
+          "id": "nurse",
+          "etiqueta": "a nurse",
+          "imagen": "mundo-cu-enfermera",
+          "img": _ASSET_DEDUP_56
+        },
+        {
+          "id": "farmer",
+          "etiqueta": "a farmer",
+          "imagen": "mundo-cu-granjero",
+          "img": _ASSET_DEDUP_57
+        },
+        {
+          "id": "teacher",
+          "etiqueta": "a teacher",
+          "imagen": "mundo-cu-docente",
+          "img": _ASSET_DEDUP_58
+        },
+        {
+          "id": "driver",
+          "etiqueta": "a driver",
+          "imagen": "mundo-cu-chofer",
+          "img": _ASSET_DEDUP_59
+        }
+      ],
+      "objetivo": {
+        "nurse": "helps sick people",
+        "farmer": "works on a farm",
+        "teacher": "teaches children",
+        "driver": "drives a bus"
+      },
+      "piezas": [
+        {
+          "id": "nurse__sick",
+          "texto": "helps sick people",
+          "efecto": {
+            "nurse": "helps sick people"
+          }
+        },
+        {
+          "id": "nurse__farm",
+          "texto": "works on a farm",
+          "efecto": {
+            "nurse": "works on a farm"
+          }
+        },
+        {
+          "id": "nurse__kids",
+          "texto": "teaches children",
+          "efecto": {
+            "nurse": "teaches children"
+          }
+        },
+        {
+          "id": "nurse__bus",
+          "texto": "drives a bus",
+          "efecto": {
+            "nurse": "drives a bus"
+          }
+        },
+        {
+          "id": "farmer__sick",
+          "texto": "helps sick people",
+          "efecto": {
+            "farmer": "helps sick people"
+          }
+        },
+        {
+          "id": "farmer__farm",
+          "texto": "works on a farm",
+          "efecto": {
+            "farmer": "works on a farm"
+          }
+        },
+        {
+          "id": "farmer__kids",
+          "texto": "teaches children",
+          "efecto": {
+            "farmer": "teaches children"
+          }
+        },
+        {
+          "id": "farmer__bus",
+          "texto": "drives a bus",
+          "efecto": {
+            "farmer": "drives a bus"
+          }
+        },
+        {
+          "id": "teacher__sick",
+          "texto": "helps sick people",
+          "efecto": {
+            "teacher": "helps sick people"
+          }
+        },
+        {
+          "id": "teacher__farm",
+          "texto": "works on a farm",
+          "efecto": {
+            "teacher": "works on a farm"
+          }
+        },
+        {
+          "id": "teacher__kids",
+          "texto": "teaches children",
+          "efecto": {
+            "teacher": "teaches children"
+          }
+        },
+        {
+          "id": "teacher__bus",
+          "texto": "drives a bus",
+          "efecto": {
+            "teacher": "drives a bus"
+          }
+        },
+        {
+          "id": "driver__sick",
+          "texto": "helps sick people",
+          "efecto": {
+            "driver": "helps sick people"
+          }
+        },
+        {
+          "id": "driver__farm",
+          "texto": "works on a farm",
+          "efecto": {
+            "driver": "works on a farm"
+          }
+        },
+        {
+          "id": "driver__kids",
+          "texto": "teaches children",
+          "efecto": {
+            "driver": "teaches children"
+          }
+        },
+        {
+          "id": "driver__bus",
+          "texto": "drives a bus",
+          "efecto": {
+            "driver": "drives a bus"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h_nurse",
+          "rotulo": "a nurse",
+          "opciones": [
+            "nurse__sick",
+            "nurse__farm",
+            "nurse__kids",
+            "nurse__bus"
+          ]
+        },
+        {
+          "id": "h_farmer",
+          "rotulo": "a farmer",
+          "opciones": [
+            "farmer__sick",
+            "farmer__farm",
+            "farmer__kids",
+            "farmer__bus"
+          ]
+        },
+        {
+          "id": "h_teacher",
+          "rotulo": "a teacher",
+          "opciones": [
+            "teacher__sick",
+            "teacher__farm",
+            "teacher__kids",
+            "teacher__bus"
+          ]
+        },
+        {
+          "id": "h_driver",
+          "rotulo": "a driver",
+          "opciones": [
+            "driver__sick",
+            "driver__farm",
+            "driver__kids",
+            "driver__bus"
+          ]
+        }
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada trabajo tiene una sola cuerda. Si una cuerda quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
+    },
+    "feedbackExtra": "Pensá en lo que dijo Anna de cada persona: dónde trabaja y qué hace. Unís el trabajo con lo que se dice de él."
+  },
+  {
+    "id": "MUNDOS-027",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Uní cada frase con cómo se dice.",
+    "feedback": "¡Todas las cuerdas se iluminaron!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_51,
+    "mundo": {
+      "id": "mundo-clase-cuerdas-greta-l8",
+      "tipo": "cuerdas",
+      "nombre": "Cuerdas - un día con Greta (clase)",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L8",
+      "titulo": "Uní cada frase con cómo se dice.",
+      "consigna": {
+        "banner": "Greta cuenta su día y el de su papá. Uní lo que dice con la frase en inglés.",
+        "tip": "Tocá uno de la izquierda y después el que le corresponde a la derecha. Para soltar una cuerda, tocá su extremo."
+      },
+      "escena": {
+        "hablante": "Greta",
+        "receptor": "Hans",
+        "imagen": "a2u01-baile-calle",
+        "tablero": "Unir",
+        "rotuloIzq": "GRETA DICE",
+        "rotuloDer": "EN INGLÉS",
+        "marcoCuerdas": "mundo-marco-cuerdas",
+        "cartel": "mundo-cartel-oro",
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
+      },
+      "vocab": {
+        "dato": [
+          "cuerda",
+          "cuerdas"
+        ],
+        "referencia": "lo que dice Greta",
+        "receptor": "Hans",
+        "pieza": [
+          "unión",
+          "uniones"
+        ],
+        "sobra": [
+          "cuerda de más",
+          "cuerdas de más"
+        ],
+        "falta": [
+          "cuerda",
+          "cuerdas"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Todas las cuerdas se iluminaron!",
+        "okTexto": "Cada uno quedó unido con lo que le corresponde.",
+        "casiTitulo": "Casi."
+      },
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
+        "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
+      ],
+      "demo": {
+        "error": {
+          "h_mama": "mama__a",
+          "h_ella": "ella__x",
+          "h_yo": "yo__d",
+          "h_sab": "sab__c"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-834",
+      "insertar": {
+        "antesSC": true
+      },
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-817",
+      "cuerdas": {
+        "izquierda": [
+          {
+            "id": "mama",
+            "texto": "Mi papá es granjero."
+          },
+          {
+            "id": "ella",
+            "texto": "Él se levanta a las cinco."
+          },
+          {
+            "id": "yo",
+            "texto": "Me levanto a las siete."
+          },
+          {
+            "id": "sab",
+            "texto": "El sábado me levanto a las nueve."
+          }
+        ],
+        "derecha": [
+          {
+            "id": "a",
+            "texto": "My dad is a farmer."
+          },
+          {
+            "id": "b",
+            "texto": "He gets up at five."
+          },
+          {
+            "id": "c",
+            "texto": "I get up at seven."
+          },
+          {
+            "id": "d",
+            "texto": "On Saturday I get up at nine."
+          },
+          {
+            "id": "x",
+            "texto": "He get up at five."
+          }
+        ]
+      },
+      "campos": [
+        {
+          "id": "mama",
+          "etiqueta": "Mi papá es granjero."
+        },
+        {
+          "id": "ella",
+          "etiqueta": "Él se levanta a las cinco."
+        },
+        {
+          "id": "yo",
+          "etiqueta": "Me levanto a las siete."
+        },
+        {
+          "id": "sab",
+          "etiqueta": "El sábado me levanto a las nueve."
+        }
+      ],
+      "objetivo": {
+        "mama": "My dad is a farmer.",
+        "ella": "He gets up at five.",
+        "yo": "I get up at seven.",
+        "sab": "On Saturday I get up at nine."
+      },
+      "piezas": [
+        {
+          "id": "mama__a",
+          "texto": "My dad is a farmer.",
+          "efecto": {
+            "mama": "My dad is a farmer."
+          }
+        },
+        {
+          "id": "mama__b",
+          "texto": "He gets up at five.",
+          "efecto": {
+            "mama": "He gets up at five."
+          }
+        },
+        {
+          "id": "mama__c",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "mama": "I get up at seven."
+          }
+        },
+        {
+          "id": "mama__d",
+          "texto": "On Saturday I get up at nine.",
+          "efecto": {
+            "mama": "On Saturday I get up at nine."
+          }
+        },
+        {
+          "id": "mama__x",
+          "texto": "He get up at five.",
+          "efecto": {
+            "mama": "He get up at five."
+          }
+        },
+        {
+          "id": "ella__a",
+          "texto": "My dad is a farmer.",
+          "efecto": {
+            "ella": "My dad is a farmer."
+          }
+        },
+        {
+          "id": "ella__b",
+          "texto": "He gets up at five.",
+          "efecto": {
+            "ella": "He gets up at five."
+          }
+        },
+        {
+          "id": "ella__c",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "ella": "I get up at seven."
+          }
+        },
+        {
+          "id": "ella__d",
+          "texto": "On Saturday I get up at nine.",
+          "efecto": {
+            "ella": "On Saturday I get up at nine."
+          }
+        },
+        {
+          "id": "ella__x",
+          "texto": "He get up at five.",
+          "efecto": {
+            "ella": "He get up at five."
+          }
+        },
+        {
+          "id": "yo__a",
+          "texto": "My dad is a farmer.",
+          "efecto": {
+            "yo": "My dad is a farmer."
+          }
+        },
+        {
+          "id": "yo__b",
+          "texto": "He gets up at five.",
+          "efecto": {
+            "yo": "He gets up at five."
+          }
+        },
+        {
+          "id": "yo__c",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "yo": "I get up at seven."
+          }
+        },
+        {
+          "id": "yo__d",
+          "texto": "On Saturday I get up at nine.",
+          "efecto": {
+            "yo": "On Saturday I get up at nine."
+          }
+        },
+        {
+          "id": "yo__x",
+          "texto": "He get up at five.",
+          "efecto": {
+            "yo": "He get up at five."
+          }
+        },
+        {
+          "id": "sab__a",
+          "texto": "My dad is a farmer.",
+          "efecto": {
+            "sab": "My dad is a farmer."
+          }
+        },
+        {
+          "id": "sab__b",
+          "texto": "He gets up at five.",
+          "efecto": {
+            "sab": "He gets up at five."
+          }
+        },
+        {
+          "id": "sab__c",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "sab": "I get up at seven."
+          }
+        },
+        {
+          "id": "sab__d",
+          "texto": "On Saturday I get up at nine.",
+          "efecto": {
+            "sab": "On Saturday I get up at nine."
+          }
+        },
+        {
+          "id": "sab__x",
+          "texto": "He get up at five.",
+          "efecto": {
+            "sab": "He get up at five."
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h_mama",
+          "rotulo": "Mi papá es granjero.",
+          "opciones": [
+            "mama__a",
+            "mama__b",
+            "mama__c",
+            "mama__d",
+            "mama__x"
+          ]
+        },
+        {
+          "id": "h_ella",
+          "rotulo": "Él se levanta a las cinco.",
+          "opciones": [
+            "ella__a",
+            "ella__b",
+            "ella__c",
+            "ella__d",
+            "ella__x"
+          ]
+        },
+        {
+          "id": "h_yo",
+          "rotulo": "Me levanto a las siete.",
+          "opciones": [
+            "yo__a",
+            "yo__b",
+            "yo__c",
+            "yo__d",
+            "yo__x"
+          ]
+        },
+        {
+          "id": "h_sab",
+          "rotulo": "El sábado me levanto a las nueve.",
+          "opciones": [
+            "sab__a",
+            "sab__b",
+            "sab__c",
+            "sab__d",
+            "sab__x"
+          ]
+        }
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
+    },
+    "feedbackExtra": "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
+  },
+  {
+    "id": "MUNDOS-028",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Uní cada frase con cómo se dice.",
+    "feedback": "¡Todas las cuerdas se iluminaron!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-clase-cuerdas-kim-l3",
+      "tipo": "cuerdas",
+      "nombre": "Cuerdas - lo que hacemos y lo que no (clase)",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L3",
+      "titulo": "Uní cada frase con cómo se dice.",
+      "consigna": {
+        "banner": "Kim cuenta cómo es el día en el hospital. Uní lo que dice con la frase en inglés.",
+        "tip": "Tocá uno de la izquierda y después el que le corresponde a la derecha. Para soltar una cuerda, tocá su extremo."
+      },
+      "escena": {
+        "hablante": "Kim",
+        "receptor": "Sam",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Unir",
+        "rotuloIzq": "KIM DICE",
+        "rotuloDer": "EN INGLÉS",
+        "marcoCuerdas": "mundo-marco-cuerdas",
+        "cartel": "mundo-cartel-oro",
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
+      },
+      "vocab": {
+        "dato": [
+          "cuerda",
+          "cuerdas"
+        ],
+        "referencia": "lo que dice Kim",
+        "receptor": "Sam",
+        "pieza": [
+          "unión",
+          "uniones"
+        ],
+        "sobra": [
+          "cuerda de más",
+          "cuerdas de más"
+        ],
+        "falta": [
+          "cuerda",
+          "cuerdas"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Todas las cuerdas se iluminaron!",
+        "okTexto": "Cada uno quedó unido con lo que le corresponde.",
+        "casiTitulo": "Casi."
+      },
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
+        "Mirá quién hace la cosa (yo, nosotros, ellos) y si dice que NO la hace: en inglés el «no» va con don't."
+      ],
+      "demo": {
+        "error": {
+          "h_nolunch": "nolunch__x",
+          "h_emp": "emp__b",
+          "h_ter": "ter__d",
+          "h_nobed": "nobed__c"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-822",
+      "insertar": {
+        "antesSC": true
+      },
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-815",
+      "cuerdas": {
+        "izquierda": [
+          {
+            "id": "nolunch",
+            "texto": "No tomo las bacterias."
+          },
+          {
+            "id": "emp",
+            "texto": "Empezamos a las ocho."
+          },
+          {
+            "id": "ter",
+            "texto": "Ellos no escuchan."
+          },
+          {
+            "id": "nobed",
+            "texto": "No almuerzo en casa."
+          }
+        ],
+        "derecha": [
+          {
+            "id": "a",
+            "texto": "I don't drink the bacteria."
+          },
+          {
+            "id": "b",
+            "texto": "We start at eight."
+          },
+          {
+            "id": "c",
+            "texto": "They don't listen."
+          },
+          {
+            "id": "d",
+            "texto": "I don't have lunch at home."
+          },
+          {
+            "id": "x",
+            "texto": "I no drink the bacteria."
+          }
+        ]
+      },
+      "campos": [
+        {
+          "id": "nolunch",
+          "etiqueta": "No tomo las bacterias."
+        },
+        {
+          "id": "emp",
+          "etiqueta": "Empezamos a las ocho."
+        },
+        {
+          "id": "ter",
+          "etiqueta": "Ellos no escuchan."
+        },
+        {
+          "id": "nobed",
+          "etiqueta": "No almuerzo en casa."
+        }
+      ],
+      "objetivo": {
+        "nolunch": "I don't drink the bacteria.",
+        "emp": "We start at eight.",
+        "ter": "They don't listen.",
+        "nobed": "I don't have lunch at home."
+      },
+      "piezas": [
+        {
+          "id": "nolunch__a",
+          "texto": "I don't drink the bacteria.",
+          "efecto": {
+            "nolunch": "I don't drink the bacteria."
+          }
+        },
+        {
+          "id": "nolunch__b",
+          "texto": "We start at eight.",
+          "efecto": {
+            "nolunch": "We start at eight."
+          }
+        },
+        {
+          "id": "nolunch__c",
+          "texto": "They don't listen.",
+          "efecto": {
+            "nolunch": "They don't listen."
+          }
+        },
+        {
+          "id": "nolunch__d",
+          "texto": "I don't have lunch at home.",
+          "efecto": {
+            "nolunch": "I don't have lunch at home."
+          }
+        },
+        {
+          "id": "nolunch__x",
+          "texto": "I no drink the bacteria.",
+          "efecto": {
+            "nolunch": "I no drink the bacteria."
+          }
+        },
+        {
+          "id": "emp__a",
+          "texto": "I don't drink the bacteria.",
+          "efecto": {
+            "emp": "I don't drink the bacteria."
+          }
+        },
+        {
+          "id": "emp__b",
+          "texto": "We start at eight.",
+          "efecto": {
+            "emp": "We start at eight."
+          }
+        },
+        {
+          "id": "emp__c",
+          "texto": "They don't listen.",
+          "efecto": {
+            "emp": "They don't listen."
+          }
+        },
+        {
+          "id": "emp__d",
+          "texto": "I don't have lunch at home.",
+          "efecto": {
+            "emp": "I don't have lunch at home."
+          }
+        },
+        {
+          "id": "emp__x",
+          "texto": "I no drink the bacteria.",
+          "efecto": {
+            "emp": "I no drink the bacteria."
+          }
+        },
+        {
+          "id": "ter__a",
+          "texto": "I don't drink the bacteria.",
+          "efecto": {
+            "ter": "I don't drink the bacteria."
+          }
+        },
+        {
+          "id": "ter__b",
+          "texto": "We start at eight.",
+          "efecto": {
+            "ter": "We start at eight."
+          }
+        },
+        {
+          "id": "ter__c",
+          "texto": "They don't listen.",
+          "efecto": {
+            "ter": "They don't listen."
+          }
+        },
+        {
+          "id": "ter__d",
+          "texto": "I don't have lunch at home.",
+          "efecto": {
+            "ter": "I don't have lunch at home."
+          }
+        },
+        {
+          "id": "ter__x",
+          "texto": "I no drink the bacteria.",
+          "efecto": {
+            "ter": "I no drink the bacteria."
+          }
+        },
+        {
+          "id": "nobed__a",
+          "texto": "I don't drink the bacteria.",
+          "efecto": {
+            "nobed": "I don't drink the bacteria."
+          }
+        },
+        {
+          "id": "nobed__b",
+          "texto": "We start at eight.",
+          "efecto": {
+            "nobed": "We start at eight."
+          }
+        },
+        {
+          "id": "nobed__c",
+          "texto": "They don't listen.",
+          "efecto": {
+            "nobed": "They don't listen."
+          }
+        },
+        {
+          "id": "nobed__d",
+          "texto": "I don't have lunch at home.",
+          "efecto": {
+            "nobed": "I don't have lunch at home."
+          }
+        },
+        {
+          "id": "nobed__x",
+          "texto": "I no drink the bacteria.",
+          "efecto": {
+            "nobed": "I no drink the bacteria."
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h_nolunch",
+          "rotulo": "No tomo las bacterias.",
+          "opciones": [
+            "nolunch__a",
+            "nolunch__b",
+            "nolunch__c",
+            "nolunch__d",
+            "nolunch__x"
+          ]
+        },
+        {
+          "id": "h_emp",
+          "rotulo": "Empezamos a las ocho.",
+          "opciones": [
+            "emp__a",
+            "emp__b",
+            "emp__c",
+            "emp__d",
+            "emp__x"
+          ]
+        },
+        {
+          "id": "h_ter",
+          "rotulo": "Ellos no escuchan.",
+          "opciones": [
+            "ter__a",
+            "ter__b",
+            "ter__c",
+            "ter__d",
+            "ter__x"
+          ]
+        },
+        {
+          "id": "h_nobed",
+          "rotulo": "No almuerzo en casa.",
+          "opciones": [
+            "nobed__a",
+            "nobed__b",
+            "nobed__c",
+            "nobed__d",
+            "nobed__x"
+          ]
+        }
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
+    },
+    "feedbackExtra": "Mirá quién hace la cosa (yo, nosotros, ellos) y si dice que NO la hace: en inglés el «no» va con don't."
+  },
+  {
+    "id": "MUNDOS-029",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -4171,8 +8301,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -4504,7 +8634,372 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
   },
   {
-    "id": "MUNDOS-016",
+    "id": "MUNDOS-030",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Uní cada momento con su frase.",
+    "feedback": "¡Todas las cuerdas se iluminaron!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_1,
+    "mundo": {
+      "id": "mundo-clase-cuerdas-sam-l2",
+      "tipo": "cuerdas",
+      "nombre": "Cuerdas - horas (clase)",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L2",
+      "titulo": "Uní cada momento con su frase.",
+      "consigna": {
+        "banner": "Sam cuenta un día en el hospital. Uní cada momento con la frase en inglés que lo dice.",
+        "tip": "Tocá uno de la izquierda y después el que le corresponde a la derecha. Para soltar una cuerda, tocá su extremo."
+      },
+      "escena": {
+        "hablante": "Sam",
+        "receptor": "Kim",
+        "imagen": "a2u01-bacterias-hospital",
+        "tablero": "Unir",
+        "rotuloIzq": "MOMENTO",
+        "rotuloDer": "EN INGLÉS",
+        "marcoCuerdas": "mundo-marco-cuerdas",
+        "cartel": "mundo-cartel-oro",
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
+      },
+      "vocab": {
+        "dato": [
+          "cuerda",
+          "cuerdas"
+        ],
+        "referencia": "lo que dice Sam",
+        "receptor": "Kim",
+        "pieza": [
+          "unión",
+          "uniones"
+        ],
+        "sobra": [
+          "cuerda de más",
+          "cuerdas de más"
+        ],
+        "falta": [
+          "cuerda",
+          "cuerdas"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡Todas las cuerdas se iluminaron!",
+        "okTexto": "Cada uno quedó unido con lo que le corresponde.",
+        "casiTitulo": "Casi."
+      },
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
+        "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
+      ],
+      "demo": {
+        "error": {
+          "h_lev": "lev__b",
+          "h_esc": "esc__a",
+          "h_alm": "alm__c",
+          "h_ter": "ter__z"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-821",
+      "insertar": {
+        "antesSC": true
+      },
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-813",
+      "cuerdas": {
+        "izquierda": [
+          {
+            "id": "lev",
+            "texto": "Me levanto a las siete.",
+            "imagen": "mundo-cu-levanta",
+            "img": _ASSET_DEDUP_64
+          },
+          {
+            "id": "esc",
+            "texto": "Voy al hospital a las ocho.",
+            "imagen": "mundo-cu-entra",
+            "img": _ASSET_DEDUP_65
+          },
+          {
+            "id": "alm",
+            "texto": "Almuerzo a la una.",
+            "imagen": "mundo-cu-almuerza",
+            "img": _ASSET_DEDUP_66
+          },
+          {
+            "id": "ter",
+            "texto": "Vuelvo a casa a las cuatro.",
+            "imagen": "mundo-cu-sale",
+            "img": _ASSET_DEDUP_67
+          }
+        ],
+        "derecha": [
+          {
+            "id": "a",
+            "texto": "I get up at seven."
+          },
+          {
+            "id": "b",
+            "texto": "I go to the hospital at eight."
+          },
+          {
+            "id": "c",
+            "texto": "I have lunch at one."
+          },
+          {
+            "id": "d",
+            "texto": "I go home at four."
+          },
+          {
+            "id": "z",
+            "texto": "I go to bed at nine."
+          }
+        ]
+      },
+      "campos": [
+        {
+          "id": "lev",
+          "etiqueta": "Me levanto a las siete.",
+          "imagen": "mundo-cu-levanta",
+          "img": _ASSET_DEDUP_64
+        },
+        {
+          "id": "esc",
+          "etiqueta": "Voy al hospital a las ocho.",
+          "imagen": "mundo-cu-entra",
+          "img": _ASSET_DEDUP_65
+        },
+        {
+          "id": "alm",
+          "etiqueta": "Almuerzo a la una.",
+          "imagen": "mundo-cu-almuerza",
+          "img": _ASSET_DEDUP_66
+        },
+        {
+          "id": "ter",
+          "etiqueta": "Vuelvo a casa a las cuatro.",
+          "imagen": "mundo-cu-sale",
+          "img": _ASSET_DEDUP_67
+        }
+      ],
+      "objetivo": {
+        "lev": "I get up at seven.",
+        "esc": "I go to the hospital at eight.",
+        "alm": "I have lunch at one.",
+        "ter": "I go home at four."
+      },
+      "piezas": [
+        {
+          "id": "lev__a",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "lev": "I get up at seven."
+          }
+        },
+        {
+          "id": "lev__b",
+          "texto": "I go to the hospital at eight.",
+          "efecto": {
+            "lev": "I go to the hospital at eight."
+          }
+        },
+        {
+          "id": "lev__c",
+          "texto": "I have lunch at one.",
+          "efecto": {
+            "lev": "I have lunch at one."
+          }
+        },
+        {
+          "id": "lev__d",
+          "texto": "I go home at four.",
+          "efecto": {
+            "lev": "I go home at four."
+          }
+        },
+        {
+          "id": "lev__z",
+          "texto": "I go to bed at nine.",
+          "efecto": {
+            "lev": "I go to bed at nine."
+          }
+        },
+        {
+          "id": "esc__a",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "esc": "I get up at seven."
+          }
+        },
+        {
+          "id": "esc__b",
+          "texto": "I go to the hospital at eight.",
+          "efecto": {
+            "esc": "I go to the hospital at eight."
+          }
+        },
+        {
+          "id": "esc__c",
+          "texto": "I have lunch at one.",
+          "efecto": {
+            "esc": "I have lunch at one."
+          }
+        },
+        {
+          "id": "esc__d",
+          "texto": "I go home at four.",
+          "efecto": {
+            "esc": "I go home at four."
+          }
+        },
+        {
+          "id": "esc__z",
+          "texto": "I go to bed at nine.",
+          "efecto": {
+            "esc": "I go to bed at nine."
+          }
+        },
+        {
+          "id": "alm__a",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "alm": "I get up at seven."
+          }
+        },
+        {
+          "id": "alm__b",
+          "texto": "I go to the hospital at eight.",
+          "efecto": {
+            "alm": "I go to the hospital at eight."
+          }
+        },
+        {
+          "id": "alm__c",
+          "texto": "I have lunch at one.",
+          "efecto": {
+            "alm": "I have lunch at one."
+          }
+        },
+        {
+          "id": "alm__d",
+          "texto": "I go home at four.",
+          "efecto": {
+            "alm": "I go home at four."
+          }
+        },
+        {
+          "id": "alm__z",
+          "texto": "I go to bed at nine.",
+          "efecto": {
+            "alm": "I go to bed at nine."
+          }
+        },
+        {
+          "id": "ter__a",
+          "texto": "I get up at seven.",
+          "efecto": {
+            "ter": "I get up at seven."
+          }
+        },
+        {
+          "id": "ter__b",
+          "texto": "I go to the hospital at eight.",
+          "efecto": {
+            "ter": "I go to the hospital at eight."
+          }
+        },
+        {
+          "id": "ter__c",
+          "texto": "I have lunch at one.",
+          "efecto": {
+            "ter": "I have lunch at one."
+          }
+        },
+        {
+          "id": "ter__d",
+          "texto": "I go home at four.",
+          "efecto": {
+            "ter": "I go home at four."
+          }
+        },
+        {
+          "id": "ter__z",
+          "texto": "I go to bed at nine.",
+          "efecto": {
+            "ter": "I go to bed at nine."
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "h_lev",
+          "rotulo": "Me levanto a las siete.",
+          "opciones": [
+            "lev__a",
+            "lev__b",
+            "lev__c",
+            "lev__d",
+            "lev__z"
+          ]
+        },
+        {
+          "id": "h_esc",
+          "rotulo": "Voy al hospital a las ocho.",
+          "opciones": [
+            "esc__a",
+            "esc__b",
+            "esc__c",
+            "esc__d",
+            "esc__z"
+          ]
+        },
+        {
+          "id": "h_alm",
+          "rotulo": "Almuerzo a la una.",
+          "opciones": [
+            "alm__a",
+            "alm__b",
+            "alm__c",
+            "alm__d",
+            "alm__z"
+          ]
+        },
+        {
+          "id": "h_ter",
+          "rotulo": "Vuelvo a casa a las cuatro.",
+          "opciones": [
+            "ter__a",
+            "ter__b",
+            "ter__c",
+            "ter__d",
+            "ter__z"
+          ]
+        }
+      ]
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
+    },
+    "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
+  },
+  {
+    "id": "MUNDOS-031",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -4536,8 +9031,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -4865,7 +9360,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
   },
   {
-    "id": "MUNDOS-017",
+    "id": "MUNDOS-032",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -4876,7 +9371,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada frase con cómo se dice.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-cuerdas-dia-l8",
       "tipo": "cuerdas",
@@ -4897,8 +9392,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -5210,7 +9705,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
   },
   {
-    "id": "MUNDOS-018",
+    "id": "MUNDOS-033",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -5242,8 +9737,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -5299,25 +9794,25 @@ const EXERCISES_M0 = [
             "id": "lev",
             "texto": "Me levanto a las siete.",
             "imagen": "mundo-cu-levanta",
-            "img": _ASSET_DEDUP_36
+            "img": _ASSET_DEDUP_64
           },
           {
             "id": "esc",
             "texto": "Empiezo la escuela a las ocho.",
             "imagen": "mundo-cu-entra",
-            "img": _ASSET_DEDUP_37
+            "img": _ASSET_DEDUP_65
           },
           {
             "id": "alm",
             "texto": "Almuerzo a la una.",
             "imagen": "mundo-cu-almuerza",
-            "img": _ASSET_DEDUP_38
+            "img": _ASSET_DEDUP_66
           },
           {
             "id": "ter",
             "texto": "Termino la escuela a las cuatro.",
             "imagen": "mundo-cu-sale",
-            "img": _ASSET_DEDUP_39
+            "img": _ASSET_DEDUP_67
           }
         ],
         "derecha": [
@@ -5348,25 +9843,25 @@ const EXERCISES_M0 = [
           "id": "lev",
           "etiqueta": "Me levanto a las siete.",
           "imagen": "mundo-cu-levanta",
-          "img": _ASSET_DEDUP_36
+          "img": _ASSET_DEDUP_64
         },
         {
           "id": "esc",
           "etiqueta": "Empiezo la escuela a las ocho.",
           "imagen": "mundo-cu-entra",
-          "img": _ASSET_DEDUP_37
+          "img": _ASSET_DEDUP_65
         },
         {
           "id": "alm",
           "etiqueta": "Almuerzo a la una.",
           "imagen": "mundo-cu-almuerza",
-          "img": _ASSET_DEDUP_38
+          "img": _ASSET_DEDUP_66
         },
         {
           "id": "ter",
           "etiqueta": "Termino la escuela a las cuatro.",
           "imagen": "mundo-cu-sale",
-          "img": _ASSET_DEDUP_39
+          "img": _ASSET_DEDUP_67
         }
       ],
       "objetivo": {
@@ -5571,7 +10066,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé lo que dice la izquierda y buscá la frase en inglés que dice lo mismo, con la misma persona."
   },
   {
-    "id": "MUNDOS-019",
+    "id": "MUNDOS-034",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -5582,7 +10077,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada trabajo con lo que hace.",
     "feedback": "¡Cada trabajo tiene su cuerda!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-cuerdas-oficios-l6",
       "tipo": "cuerdas",
@@ -5602,8 +10097,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "QUÉ HACE",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -5659,25 +10154,25 @@ const EXERCISES_M0 = [
             "id": "nurse",
             "texto": "a nurse",
             "imagen": "mundo-cu-enfermera",
-            "img": _ASSET_DEDUP_40
+            "img": _ASSET_DEDUP_56
           },
           {
             "id": "farmer",
             "texto": "a farmer",
             "imagen": "mundo-cu-granjero",
-            "img": _ASSET_DEDUP_41
+            "img": _ASSET_DEDUP_57
           },
           {
             "id": "teacher",
             "texto": "a teacher",
             "imagen": "mundo-cu-docente",
-            "img": _ASSET_DEDUP_42
+            "img": _ASSET_DEDUP_58
           },
           {
             "id": "driver",
             "texto": "a driver",
             "imagen": "mundo-cu-chofer",
-            "img": _ASSET_DEDUP_43
+            "img": _ASSET_DEDUP_59
           }
         ],
         "derecha": [
@@ -5685,25 +10180,25 @@ const EXERCISES_M0 = [
             "id": "sick",
             "texto": "helps sick people",
             "imagen": "mundo-cu-ayuda",
-            "img": "../pdp-assets/cc0f6adb4e2abd2885c3fecfc3c15a95.jpg"
+            "img": _ASSET_DEDUP_60
           },
           {
             "id": "farm",
             "texto": "works on a farm",
             "imagen": "mundo-cu-granja",
-            "img": "../pdp-assets/895ce34d149cbe6396277fa4d62eecf5.jpg"
+            "img": _ASSET_DEDUP_61
           },
           {
             "id": "kids",
             "texto": "teaches children",
             "imagen": "mundo-cu-ensena",
-            "img": "../pdp-assets/64637647495d4ac0f881770130fb972c.jpg"
+            "img": _ASSET_DEDUP_62
           },
           {
             "id": "bus",
             "texto": "drives a bus",
             "imagen": "mundo-cu-conduce",
-            "img": "../pdp-assets/1e890e05587ae890797d56d315b91099.jpg"
+            "img": _ASSET_DEDUP_63
           }
         ]
       },
@@ -5712,25 +10207,25 @@ const EXERCISES_M0 = [
           "id": "nurse",
           "etiqueta": "a nurse",
           "imagen": "mundo-cu-enfermera",
-          "img": _ASSET_DEDUP_40
+          "img": _ASSET_DEDUP_56
         },
         {
           "id": "farmer",
           "etiqueta": "a farmer",
           "imagen": "mundo-cu-granjero",
-          "img": _ASSET_DEDUP_41
+          "img": _ASSET_DEDUP_57
         },
         {
           "id": "teacher",
           "etiqueta": "a teacher",
           "imagen": "mundo-cu-docente",
-          "img": _ASSET_DEDUP_42
+          "img": _ASSET_DEDUP_58
         },
         {
           "id": "driver",
           "etiqueta": "a driver",
           "imagen": "mundo-cu-chofer",
-          "img": _ASSET_DEDUP_43
+          "img": _ASSET_DEDUP_59
         }
       ],
       "objetivo": {
@@ -5903,7 +10398,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Pensá en lo que dijo Maya de cada persona: dónde trabaja y qué hace. Unís el trabajo con lo que se dice de él."
   },
   {
-    "id": "MUNDOS-020",
+    "id": "MUNDOS-035",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -5914,7 +10409,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada frase con cómo se dice.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_23,
+    "avatar": _ASSET_DEDUP_26,
     "mundo": {
       "id": "mundo-cuerdas-presentacion-l4",
       "tipo": "cuerdas",
@@ -5935,8 +10430,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -6248,7 +10743,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Primero quién sos, después tu día: los datos de la persona (nombre, edad, país) van con I'm; lo que hace o no hace, con un verbo."
   },
   {
-    "id": "MUNDOS-021",
+    "id": "MUNDOS-036",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -6259,7 +10754,7 @@ const EXERCISES_M0 = [
     "question": "Uní cada frase con cómo se dice.",
     "feedback": "¡Todas las cuerdas se iluminaron!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-cuerdas-rutina-l3",
       "tipo": "cuerdas",
@@ -6280,8 +10775,8 @@ const EXERCISES_M0 = [
         "rotuloDer": "EN INGLÉS",
         "marcoCuerdas": "mundo-marco-cuerdas",
         "cartel": "mundo-cartel-oro",
-        "marcoImg": _ASSET_DEDUP_34,
-        "cartelImg": _ASSET_DEDUP_35
+        "marcoImg": _ASSET_DEDUP_54,
+        "cartelImg": _ASSET_DEDUP_55
       },
       "vocab": {
         "dato": [
@@ -6593,7 +11088,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Mirá quién hace la cosa (yo, nosotros, ellos) y si dice que NO la hace: en inglés el «no» va con don't."
   },
   {
-    "id": "MUNDOS-022",
+    "id": "MUNDOS-037",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -6604,7 +11099,7 @@ const EXERCISES_M0 = [
     "question": "Armá la frase de Maya y mirá qué marca el analizador.",
     "feedback": "¡La línea quedó limpia!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-analizador-mama-l5",
       "tipo": "analizador",
@@ -6794,7 +11289,7 @@ const EXERCISES_M0 = [
     "feedbackExtra": "Leé la línea como si la dijera Maya: con una sola persona (mamá, hermano) el verbo lleva una -s, y con las horas exactas va at."
   },
   {
-    "id": "MUNDOS-023",
+    "id": "MUNDOS-038",
     "status": "draft",
     "nivelId": "m0-n1",
     "kind": "mundo",
@@ -6805,7 +11300,7 @@ const EXERCISES_M0 = [
     "question": "Armá la pregunta de Maya y mirá qué marca el analizador.",
     "feedback": "¡La línea quedó limpia!",
     "feedbackWrong": "Mirá las filas marcadas.",
-    "avatar": _ASSET_DEDUP_27,
+    "avatar": _ASSET_DEDUP_29,
     "mundo": {
       "id": "mundo-analizador-pregunta-l7",
       "tipo": "analizador",
@@ -7023,6 +11518,447 @@ const EXERCISES_M0 = [
       "altExplanation": "Cada palabra cae en su lugar de la línea. Si una parte se subraya en ámbar, ahí está el problema: la línea de abajo te dice qué mirar, no cuál es la palabra."
     },
     "feedbackExtra": "Leé la pregunta como si la hiciera Maya: con un hermano (una sola persona) la pregunta empieza con otra palabra, y con las horas exactas va at."
+  },
+  {
+    "id": "MUNDOS-039",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Armá la pregunta de Greta y mirá qué marca el analizador.",
+    "feedback": "¡La línea quedó limpia!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_51,
+    "mundo": {
+      "id": "mundo-clase-analizador-greta-l7",
+      "tipo": "analizador",
+      "nombre": "Analizador (clase)",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L7",
+      "titulo": "Armá la pregunta de Greta y mirá qué marca el analizador.",
+      "consigna": {
+        "banner": "Greta le pregunta a una amiga por su hermano. Armá la pregunta con las palabras: el analizador marca dónde algo no concuerda.",
+        "tip": "Cada palabra cae en su lugar de la línea. Probá y corregí hasta que la línea quede limpia."
+      },
+      "escena": {
+        "hablante": "Greta",
+        "receptor": "el analizador",
+        "imagen": "a2u01-baile-calle",
+        "tablero": "Línea 1",
+        "tableroSub": "La pregunta de Greta",
+        "rotuloArmado": "Lo que pregunta Greta",
+        "rotuloBanco": "Palabras"
+      },
+      "vocab": {
+        "dato": [
+          "parte",
+          "partes"
+        ],
+        "referencia": "lo que pregunta Greta",
+        "receptor": "El analizador",
+        "pieza": [
+          "palabra",
+          "palabras"
+        ],
+        "sobra": [
+          "parte de más",
+          "partes de más"
+        ],
+        "falta": [
+          "parte",
+          "partes"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡La línea quedó limpia!",
+        "okTexto": "Todas las partes de la pregunta concuerdan con lo que pregunta Greta.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "aux",
+          "etiqueta": "Pregunta",
+          "pista": "empieza la pregunta"
+        },
+        {
+          "id": "suj",
+          "etiqueta": "Quién",
+          "pista": "su hermano"
+        },
+        {
+          "id": "verbo",
+          "etiqueta": "Verbo",
+          "pista": "se levanta"
+        },
+        {
+          "id": "hora",
+          "etiqueta": "Hora",
+          "pista": "a las siete"
+        }
+      ],
+      "objetivo": {
+        "aux": "Does",
+        "suj": "your brother",
+        "verbo": "get up",
+        "hora": "at seven"
+      },
+      "piezas": [
+        {
+          "id": "a2",
+          "texto": "Do",
+          "efecto": {
+            "aux": "Do"
+          }
+        },
+        {
+          "id": "s1",
+          "texto": "your brother",
+          "efecto": {
+            "suj": "your brother"
+          }
+        },
+        {
+          "id": "v2",
+          "texto": "gets up",
+          "efecto": {
+            "verbo": "gets up"
+          }
+        },
+        {
+          "id": "h2",
+          "texto": "in seven",
+          "efecto": null,
+          "forma": {
+            "campo": "hora",
+            "valor": "in seven"
+          }
+        },
+        {
+          "id": "a1",
+          "texto": "Does",
+          "efecto": {
+            "aux": "Does"
+          }
+        },
+        {
+          "id": "v1",
+          "texto": "get up",
+          "efecto": {
+            "verbo": "get up"
+          }
+        },
+        {
+          "id": "s2",
+          "texto": "you",
+          "efecto": {
+            "suj": "you"
+          }
+        },
+        {
+          "id": "h1",
+          "texto": "at seven",
+          "efecto": {
+            "hora": "at seven"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "p1"
+        },
+        {
+          "id": "p2"
+        },
+        {
+          "id": "p3"
+        },
+        {
+          "id": "p4"
+        }
+      ],
+      "avisos": [
+        {
+          "campo": "verbo",
+          "si": {
+            "aux": "Does",
+            "verbo": "gets up"
+          },
+          "texto": "con «{aux}» el verbo no lleva -s."
+        },
+        {
+          "campo": "aux",
+          "si": {
+            "suj": "your brother",
+            "aux": "Do"
+          },
+          "texto": "«{aux}» no concuerda con «{suj}»: con una sola persona la pregunta empieza distinto."
+        },
+        {
+          "campo": "aux",
+          "texto": "«{aux}» no concuerda con «{suj}»."
+        },
+        {
+          "campo": "verbo",
+          "texto": "«{verbo}» no es lo que pregunta Greta."
+        },
+        {
+          "campo": "suj",
+          "texto": "«{suj}» no es de quien pregunta Greta."
+        },
+        {
+          "campo": "hora",
+          "si": {
+            "hora": "in seven"
+          },
+          "texto": "«{hora}»: con una hora exacta se usa otra palabra."
+        },
+        {
+          "campo": "hora",
+          "texto": "«{hora}» no es la hora que dice Greta."
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada palabra cae en su lugar de la línea. Si una parte se subraya en ámbar, ahí está el problema: la línea de abajo te dice qué mirar, no cuál es la palabra.",
+        "Leé la pregunta como si la hiciera Greta: con un hermano (una sola persona) la pregunta empieza con otra palabra, y con las horas exactas va at."
+      ],
+      "demo": {
+        "error": {
+          "p1": "a2",
+          "p2": "s1",
+          "p3": "v2",
+          "p4": "h2"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-832",
+      "insertar": {
+        "antesSC": true
+      },
+      "enListado": false,
+      "ambientacion": "cuento",
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-814"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada palabra cae en su lugar de la línea. Si una parte se subraya en ámbar, ahí está el problema: la línea de abajo te dice qué mirar, no cuál es la palabra."
+    },
+    "feedbackExtra": "Leé la pregunta como si la hiciera Greta: con un hermano (una sola persona) la pregunta empieza con otra palabra, y con las horas exactas va at."
+  },
+  {
+    "id": "MUNDOS-040",
+    "status": "draft",
+    "nivelId": "m0-n1",
+    "kind": "mundo",
+    "ordenFijo": true,
+    "stage": "Producción guiada",
+    "skill": "PROD_01",
+    "difficulty": 2,
+    "question": "Armá la frase de Anna y mirá qué marca el analizador.",
+    "feedback": "¡La línea quedó limpia!",
+    "feedbackWrong": "Mirá las filas marcadas.",
+    "avatar": _ASSET_DEDUP_21,
+    "mundo": {
+      "id": "mundo-clase-analizador-mama-l5",
+      "tipo": "analizador",
+      "unidad": "en-a2-u01-back-to-basics",
+      "leccion": "L5",
+      "titulo": "Armá la frase de Anna y mirá qué marca el analizador.",
+      "consigna": {
+        "banner": "Anna cuenta qué hace su mamá. Armá la frase con las palabras: el analizador va marcando dónde algo no concuerda.",
+        "tip": "Cada palabra cae en su lugar de la línea. Probá y corregí hasta que la línea quede limpia."
+      },
+      "escena": {
+        "hablante": "Anna",
+        "receptor": "el analizador",
+        "imagen": "a2u01-clinicas-sala",
+        "tablero": "Línea 1",
+        "tableroSub": "La frase que arma Anna",
+        "rotuloArmado": "Lo que dice Anna",
+        "rotuloBanco": "Palabras"
+      },
+      "vocab": {
+        "dato": [
+          "parte",
+          "partes"
+        ],
+        "referencia": "lo que dice Anna",
+        "receptor": "El analizador",
+        "pieza": [
+          "palabra",
+          "palabras"
+        ],
+        "sobra": [
+          "parte de más",
+          "partes de más"
+        ],
+        "falta": [
+          "parte",
+          "partes"
+        ]
+      },
+      "textos": {
+        "okTitulo": "¡La línea quedó limpia!",
+        "okTexto": "Todas las partes de la frase concuerdan con lo que cuenta Anna.",
+        "casiTitulo": "Casi."
+      },
+      "campos": [
+        {
+          "id": "sujeto",
+          "etiqueta": "Sujeto",
+          "pista": "su mamá"
+        },
+        {
+          "id": "verbo",
+          "etiqueta": "Verbo",
+          "pista": "se levanta"
+        },
+        {
+          "id": "hora",
+          "etiqueta": "Hora",
+          "pista": "a las cinco"
+        }
+      ],
+      "objetivo": {
+        "sujeto": "My mum",
+        "verbo": "gets up",
+        "hora": "at five"
+      },
+      "piezas": [
+        {
+          "id": "v2",
+          "texto": "get up",
+          "efecto": {
+            "verbo": "get up"
+          }
+        },
+        {
+          "id": "s1",
+          "texto": "My mum",
+          "efecto": {
+            "sujeto": "My mum"
+          }
+        },
+        {
+          "id": "h2",
+          "texto": "at six",
+          "efecto": {
+            "hora": "at six"
+          }
+        },
+        {
+          "id": "v1",
+          "texto": "gets up",
+          "efecto": {
+            "verbo": "gets up"
+          }
+        },
+        {
+          "id": "h3",
+          "texto": "in five",
+          "efecto": null,
+          "forma": {
+            "campo": "hora",
+            "valor": "in five"
+          }
+        },
+        {
+          "id": "s2",
+          "texto": "I",
+          "efecto": {
+            "sujeto": "I"
+          }
+        },
+        {
+          "id": "h1",
+          "texto": "at five",
+          "efecto": {
+            "hora": "at five"
+          }
+        }
+      ],
+      "huecos": [
+        {
+          "id": "p1"
+        },
+        {
+          "id": "p2"
+        },
+        {
+          "id": "p3"
+        }
+      ],
+      "avisos": [
+        {
+          "campo": "verbo",
+          "si": {
+            "sujeto": "My mum",
+            "verbo": "get up"
+          },
+          "texto": "el verbo no concuerda con «{sujeto}»: con una sola persona (he o she) el verbo cambia."
+        },
+        {
+          "campo": "verbo",
+          "texto": "«{verbo}» no es lo que cuenta Anna."
+        },
+        {
+          "campo": "sujeto",
+          "texto": "«{sujeto}» no es de quien habla Anna."
+        },
+        {
+          "campo": "hora",
+          "si": {
+            "hora": "in six"
+          },
+          "texto": "«{hora}»: con una hora exacta se usa otra palabra."
+        },
+        {
+          "campo": "hora",
+          "texto": "«{hora}» no es la hora que dice Anna."
+        }
+      ],
+      "reacciones": {
+        "ok": "",
+        "distinto": "",
+        "no-entendio": "",
+        "sobra": ""
+      },
+      "ayudas": [
+        "Cada palabra cae en su lugar de la línea. Si una parte se subraya en ámbar, ahí está el problema: la línea de abajo te dice qué mirar, no cuál es la palabra.",
+        "Leé la línea como si la dijera Anna: con una sola persona (mamá, hermano) el verbo lleva una -s, y con las horas exactas va at."
+      ],
+      "demo": {
+        "error": {
+          "p1": "s1",
+          "p2": "v2",
+          "p3": "h3"
+        }
+      },
+      "ejercicioId": "EN-A2-U01-827",
+      "insertar": {
+        "antesSC": true
+      },
+      "nombre": "Analizador (clase)",
+      "ambientacion": "cuento",
+      "enListado": false,
+      "modoUso": "clase",
+      "modo": "clase",
+      "gemeloDe": "EN-A2-U01-811"
+    },
+    "hint": "Empezá por la primera fila marcada: ¿qué frase la escribió?",
+    "scaffold": {
+      "altExplanation": "Cada palabra cae en su lugar de la línea. Si una parte se subraya en ámbar, ahí está el problema: la línea de abajo te dice qué mirar, no cuál es la palabra."
+    },
+    "feedbackExtra": "Leé la línea como si la dijera Anna: con una sola persona (mamá, hermano) el verbo lleva una -s, y con las horas exactas va at."
   }
 ];
 
