@@ -135,15 +135,15 @@ const _ASSET_DEDUP_131 = "../pdp-assets/ba5f1ff06d1f4def674116815dd157e2.mp3";
 const _ASSET_DEDUP_132 = "../pdp-assets/0f60a6cb9f5764cc13699dc58011889e.mp3";
 const _ASSET_DEDUP_133 = "../pdp-assets/9b72faa9652257c48096f6d0a01c29e9.mp3";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-11-10T09:54:55.980Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-08T19:52:39.514Z
    Proyecto: projects/ingles/en-a2-u02-things-and-school
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-11-10 06:54",
-  "id": "e6c436"
+  "fecha": "2026-12-08 16:52",
+  "id": "b4ff33"
 };
 
 const APP_CONFIG = {
@@ -299,7 +299,7 @@ const TUTOR = {
 const MODULES = [
   {
     "id": "m0",
-    "nombre": "Back to Basics: Things and School",
+    "nombre": "U02 · Things and School",
     "subtitulo": "",
     "alexClose": "",
     "niveles": [
@@ -3764,7 +3764,15 @@ const EXERCISES_M0 = [
         "What is not there? → One small boat.",
         "Where are the ten people? → Opinión libre (nadie lo sabe)."
       ],
-      "modelo": "Dejar que den su teoría antes de seguir; la pantalla siguiente da más pistas y la final dice que nadie sabe. Este texto usa there is / there are y has: es exposición incidental (has got se enseña en L2 y there is / there are en L5) y no se evalúa en L1. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar."
+      "modelo": "Dejar que den su teoría antes de seguir; la pantalla siguiente da más pistas y la final dice que nadie sabe. Este texto usa there is / there are y has: es exposición incidental (has got se enseña en L2 y there is / there are en L5) y no se evalúa en L1. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "ayudaMolde": [
+        "Food and … for … months.",
+        "One small …",
+        "Maybe …"
+      ],
+      "ayudaModelo": [
+        "Food and water for six months."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -3861,7 +3869,16 @@ const EXERCISES_M0 = [
         "Do people know the answer? → No. Nobody knows.",
         "What are some ideas? → A storm, pirates, a sea monster."
       ],
-      "modelo": "Real y simplificado: barco estadounidense; salió de Nueva York el 7 de noviembre de 1872 con más de 1.700 barriles de alcohol; 10 personas a bordo; hallado por el Dei Gratia (las fuentes difieren: 4 o 5 de diciembre); un bote faltaba; la investigación en Gibraltar no encontró pruebas de delito. La historia no dice cuántos barriles tenían pérdidas ni da una causa. Fuentes: Britannica, Smithsonian."
+      "modelo": "Real y simplificado: barco estadounidense; salió de Nueva York el 7 de noviembre de 1872 con más de 1.700 barriles de alcohol; 10 personas a bordo; hallado por el Dei Gratia (las fuentes difieren: 4 o 5 de diciembre); un bote faltaba; la investigación en Gibraltar no encontró pruebas de delito. La historia no dice cuántos barriles tenían pérdidas ni da una causa. Fuentes: Britannica, Smithsonian.",
+      "ayudaMolde": [
+        "Yes, it is. / No, it isn't.",
+        "Nobody …",
+        "A …, … or a …",
+        "I think …"
+      ],
+      "ayudaModelo": [
+        "A storm or pirates."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -6600,7 +6617,16 @@ const EXERCISES_M0 = [
         "How many people are on the ship? → Ten people.",
         "Who travels with the captain? → His wife, his little daughter and seven sailors."
       ],
-      "modelo": "Señalar «The ship has food and water for six months» y «the captain's book». El texto dice «has»; en la lección se dice «has got» o «'s got»: pedir que cuenten qué tiene el barco con esa forma (It's got food and water). Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar «The ship has food and water for six months» y «the captain's book». El texto dice «has»; en la lección se dice «has got» o «'s got»: pedir que cuenten qué tiene el barco con esa forma (It's got food and water). Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "It's got … and …",
+        "Yes, it is. / No, it isn't.",
+        "… people.",
+        "His … and …"
+      ],
+      "ayudaModelo": [
+        "It's got food and water."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -9319,7 +9345,16 @@ const EXERCISES_M0 = [
         "What have you got in your bag for the trip? → I've got … (por ejemplo: I've got a phone and a book.).",
         "Have you got …? → Yes, I have. / No, I haven't."
       ],
-      "modelo": "Que cuenten con I've got qué llevarían y que se pregunten entre ellos con Have you got…? (la forma de la lección), con respuesta corta. Qué pasó con las diez personas puede discutirse en español. Si no quiere hablar de sus cosas, puede armar la mochila de un personaje. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Que cuenten con I've got qué llevarían y que se pregunten entre ellos con Have you got…? (la forma de la lección), con respuesta corta. Qué pasó con las diez personas puede discutirse en español. Si no quiere hablar de sus cosas, puede armar la mochila de un personaje. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "I've got a …",
+        "Have you got a …?",
+        "Yes, I have. / No, I haven't."
+      ],
+      "ayudaModelo": [
+        "I've got a phone and a book.",
+        "Have you got a map?"
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -11786,7 +11821,15 @@ const EXERCISES_M0 = [
         "Can the politicians work? → No. They cannot work near the river.",
         "Does the white powder help? → No, it does not help."
       ],
-      "modelo": "Dejar que den ideas antes de ver la solución de la pantalla 5. Este texto usa there is y palabras de lugar (next to, under, near, on): es exposición incidental; se enseñan en L5 y L6 y no se evalúan en L4. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar."
+      "modelo": "Dejar que den ideas antes de ver la solución de la pantalla 5. Este texto usa there is y palabras de lugar (next to, under, near, on): es exposición incidental; se enseñan en L5 y L6 y no se evalúan en L4. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "ayudaMolde": [
+        "At …",
+        "Yes, they can. / No, they can't.",
+        "Yes, it does. / No, it doesn't."
+      ],
+      "ayudaModelo": [
+        "At Parliament."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -11877,7 +11920,15 @@ const EXERCISES_M0 = [
         "When does the work start? → In 1859.",
         "What happens after? → The smell goes away and cholera appears less often."
       ],
-      "modelo": "Real y simplificado: verano de 1858; el Parlamento trató las cortinas con cloruro de cal (la historia dice «polvo blanco»); el plan de Bazalgette se aprobó en semanas y la obra empezó en 1859 (unos 82 millas de colectores ≈ 132 km). Una fuente dice que el sistema redujo el cólera; otra señala que el agua sucia se descargaba río abajo (movió el problema). La causa del cólera todavía no se conocía bien: por eso el «miedo al olor» movió al gobierno. Fuentes: Historic UK, Stephen Liddell."
+      "modelo": "Real y simplificado: verano de 1858; el Parlamento trató las cortinas con cloruro de cal (la historia dice «polvo blanco»); el plan de Bazalgette se aprobó en semanas y la obra empezó en 1859 (unos 82 millas de colectores ≈ 132 km). Una fuente dice que el sistema redujo el cólera; otra señala que el agua sucia se descargaba río abajo (movió el problema). La causa del cólera todavía no se conocía bien: por eso el «miedo al olor» movió al gobierno. Fuentes: Historic UK, Stephen Liddell.",
+      "ayudaMolde": [
+        "An engineer, …",
+        "In …",
+        "The … goes away."
+      ],
+      "ayudaModelo": [
+        "An engineer, Joseph Bazalgette."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -14283,7 +14334,7 @@ const EXERCISES_M0 = [
       "Sofia",
       "Has",
       "a",
-      "Peru",
+      "Peru?",
       "got"
     ],
     "correctOrder": [
@@ -14640,7 +14691,16 @@ const EXERCISES_M0 = [
         "What does the engineer want? → Big tunnels under the city.",
         "Is there more cholera or less cholera at the end? → There is less cholera."
       ],
-      "modelo": "Señalar «there is less cholera» y «London has no good system for dirty water». Pedir que digan con there is / there isn't qué hay y qué no hay en Londres (No, there isn't a good system): es la forma de la lección. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar «there is less cholera» y «London has no good system for dirty water». Pedir que digan con there is / there isn't qué hay y qué no hay en Londres (No, there isn't a good system): es la forma de la lección. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "It's got a …",
+        "Yes, there is. / No, there isn't.",
+        "He wants … under the …",
+        "There is … cholera."
+      ],
+      "ayudaModelo": [
+        "It's got a terrible smell."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -14921,16 +14981,16 @@ const EXERCISES_M0 = [
         "regla": "Los números para contar cosas.",
         "fichas": [
           {
-            "en": "eleven · twelve · thirteen · fifteen · twenty · thirty",
+            "en": "eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty",
             "rotulo": "DEL 11 AL 30"
           },
           {
-            "en": "twenty-five",
+            "en": "twenty-two · twenty-five",
             "es": "del 21 al 29 va con guion",
             "rotulo": "CON GUION"
           }
         ],
-        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fifteen · twenty · thirty twenty-five = del 21 al 29 va con guion",
+        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty twenty-two · twenty-five = del 21 al 29 va con guion",
         "audio": _ASSET_DEDUP_70
       }
     ],
@@ -14985,16 +15045,16 @@ const EXERCISES_M0 = [
         "regla": "Los números para contar cosas.",
         "fichas": [
           {
-            "en": "eleven · twelve · thirteen · fifteen · twenty · thirty",
+            "en": "eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty",
             "rotulo": "DEL 11 AL 30"
           },
           {
-            "en": "twenty-five",
+            "en": "twenty-two · twenty-five",
             "es": "del 21 al 29 va con guion",
             "rotulo": "CON GUION"
           }
         ],
-        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fifteen · twenty · thirty twenty-five = del 21 al 29 va con guion",
+        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty twenty-two · twenty-five = del 21 al 29 va con guion",
         "audio": _ASSET_DEDUP_70
       }
     ],
@@ -17009,7 +17069,17 @@ const EXERCISES_M0 = [
         "Where are the new tunnels? → Under the city.",
         "Where's the window in your classroom? → It's next to … / behind … (por ejemplo: It's next to the door.)."
       ],
-      "modelo": "Señalar las palabras de lugar del texto (next to the river, on the curtains, under the city, near the river) y pasar al aula con Where's…? y una palabra de lugar, como en la lección. Si no conoce bien el aula de la escuela, puede describir la habitación donde está ahora. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar las palabras de lugar del texto (next to the river, on the curtains, under the city, near the river) y pasar al aula con Where's…? y una palabra de lugar, como en la lección. Si no conoce bien el aula de la escuela, puede describir la habitación donde está ahora. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "Next to the …",
+        "On the …",
+        "Under the …",
+        "It's next to / behind the …"
+      ],
+      "ayudaModelo": [
+        "Next to the river.",
+        "The window is next to the door."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -19632,7 +19702,15 @@ const EXERCISES_M0 = [
         "Can the soldiers read all three? → No. Nobody can read the Egyptian ones.",
         "Why is the Greek important? → Because people can read it, and the three texts say the same thing."
       ],
-      "modelo": "Pensar en voz alta antes de la pantalla 4 (los nombres como pista). Este texto usa can para decir lo que alguien puede hacer (Nobody can read, Champollion can read): no es el can para pedir de esta lección (Can I…?, Can you…?); es exposición incidental y no se evalúa. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar."
+      "modelo": "Pensar en voz alta antes de la pantalla 4 (los nombres como pista). Este texto usa can para decir lo que alguien puede hacer (Nobody can read, Champollion can read): no es el can para pedir de esta lección (Can I…?, Can you…?); es exposición incidental y no se evalúa. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "ayudaMolde": [
+        "… kinds of writing.",
+        "Yes, they can. / No, they can't.",
+        "Because people can …"
+      ],
+      "ayudaModelo": [
+        "Three kinds of writing."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -19741,7 +19819,15 @@ const EXERCISES_M0 = [
         "What are the signs? → Sounds, like letters.",
         "When can he read it? → In 1822."
       ],
-      "modelo": "Real y simplificado: la piedra se halló en 1799 durante la campaña de Napoleón; tiene un mismo decreto en jeroglífico, demótico y griego; Thomas Young avanzó con el demótico y vio nombres; Champollion dio el paso clave en 1822 a partir de Ptolomeo y Cleopatra (obelisco de Philae). La historia no cuenta la polémica entre ambos ni los errores posteriores. Fuentes: Science Focus, MacTutor."
+      "modelo": "Real y simplificado: la piedra se halló en 1799 durante la campaña de Napoleón; tiene un mismo decreto en jeroglífico, demótico y griego; Thomas Young avanzó con el demótico y vio nombres; Champollion dio el paso clave en 1822 a partir de Ptolomeo y Cleopatra (obelisco de Philae). La historia no cuenta la polémica entre ambos ni los errores posteriores. Fuentes: Science Focus, MacTutor.",
+      "ayudaMolde": [
+        "The names … and …",
+        "The signs are …",
+        "In …"
+      ],
+      "ayudaModelo": [
+        "The names Ptolemy and Cleopatra."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -22352,7 +22438,18 @@ const EXERCISES_M0 = [
         "What is in your classroom? → There is … / There are … (por ejemplo: There are twenty chairs.).",
         "Where is it? → It's next to / on / under … (por ejemplo: The board is next to the door.)."
       ],
-      "modelo": "Señalar «There are three kinds of writing on the stone» y «in the British Museum»: así se describe un lugar en la lección (qué hay, cuántos, dónde). Después, que describan su aula. Si necesitan algo para mostrar (un lápiz, una hoja), que lo pidan con Can I have…? o Can I borrow…?, como en la lección 7. Este bloque tiene solo dos lecturas: esta pausa combina detalle y conexión personal. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar «There are three kinds of writing on the stone» y «in the British Museum»: así se describe un lugar en la lección (qué hay, cuántos, dónde). Después, que describan su aula. Si necesitan algo para mostrar (un lápiz, una hoja), que lo pidan con Can I have…? o Can I borrow…?, como en la lección 7. Este bloque tiene solo dos lecturas: esta pausa combina detalle y conexión personal. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "There are … on the …",
+        "Near …",
+        "In the …",
+        "There is … / There are …",
+        "The … is next to / on / under the …"
+      ],
+      "ayudaModelo": [
+        "There are three kinds of writing on the stone.",
+        "The board is next to the door."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -25562,10 +25659,10 @@ const EXERCISES_M0 = [
       ],
       "objetivo": "Transferencia: describir un lugar que no se practicó con las palabras que conoce.",
       "decis": [
-        "Tell me about the playground."
+        "Tell me about the playground. (si hace falta: inventá el patio, con una puerta, dos ventanas y un reloj al lado de la puerta)"
       ],
       "esperas": [
-        "There's a door. There's a clock next to the door."
+        "There's a door. There are two windows. There's a clock next to the door."
       ],
       "variantes": [
         "There is…",
@@ -25604,9 +25701,9 @@ const EXERCISES_M0 = [
       ],
       "objetivo": "Interacción rápida con todo lo de la Unidad.",
       "decis": [
-        "Where's the board?",
+        "Where's the board? (inventado: la pizarra está delante de los pupitres)",
         "Has Tom got a pen? (tarjeta de Tom: tiene una lapicera y una regla)",
-        "Is there a map?"
+        "Is there a map? (inventado: sí, hay un mapa)"
       ],
       "esperas": [
         "The board is in front of the desks. / Yes, he has. / Yes, there is."
