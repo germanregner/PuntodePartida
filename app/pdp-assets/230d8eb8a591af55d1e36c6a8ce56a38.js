@@ -135,15 +135,15 @@ const _ASSET_DEDUP_131 = "../pdp-assets/ba5f1ff06d1f4def674116815dd157e2.mp3";
 const _ASSET_DEDUP_132 = "../pdp-assets/0f60a6cb9f5764cc13699dc58011889e.mp3";
 const _ASSET_DEDUP_133 = "../pdp-assets/9b72faa9652257c48096f6d0a01c29e9.mp3";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-11-10T05:08:00.750Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-08T15:09:27.729Z
    Proyecto: projects/ingles/en-a2-u02-things-and-school
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-11-10 02:08",
-  "id": "1d73d9"
+  "fecha": "2026-12-08 12:09",
+  "id": "a89743"
 };
 
 const APP_CONFIG = {
@@ -299,7 +299,7 @@ const TUTOR = {
 const MODULES = [
   {
     "id": "m0",
-    "nombre": "Back to Basics: Things and School",
+    "nombre": "U02 · Things and School",
     "subtitulo": "",
     "alexClose": "",
     "niveles": [
@@ -14283,7 +14283,7 @@ const EXERCISES_M0 = [
       "Sofia",
       "Has",
       "a",
-      "Peru",
+      "Peru?",
       "got"
     ],
     "correctOrder": [
@@ -14921,16 +14921,16 @@ const EXERCISES_M0 = [
         "regla": "Los números para contar cosas.",
         "fichas": [
           {
-            "en": "eleven · twelve · thirteen · fifteen · twenty · thirty",
+            "en": "eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty",
             "rotulo": "DEL 11 AL 30"
           },
           {
-            "en": "twenty-five",
+            "en": "twenty-two · twenty-five",
             "es": "del 21 al 29 va con guion",
             "rotulo": "CON GUION"
           }
         ],
-        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fifteen · twenty · thirty twenty-five = del 21 al 29 va con guion",
+        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty twenty-two · twenty-five = del 21 al 29 va con guion",
         "audio": _ASSET_DEDUP_70
       }
     ],
@@ -14985,16 +14985,16 @@ const EXERCISES_M0 = [
         "regla": "Los números para contar cosas.",
         "fichas": [
           {
-            "en": "eleven · twelve · thirteen · fifteen · twenty · thirty",
+            "en": "eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty",
             "rotulo": "DEL 11 AL 30"
           },
           {
-            "en": "twenty-five",
+            "en": "twenty-two · twenty-five",
             "es": "del 21 al 29 va con guion",
             "rotulo": "CON GUION"
           }
         ],
-        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fifteen · twenty · thirty twenty-five = del 21 al 29 va con guion",
+        "idea": "Los números para contar cosas. eleven · twelve · thirteen · fourteen · fifteen · seventeen · twenty · thirty twenty-two · twenty-five = del 21 al 29 va con guion",
         "audio": _ASSET_DEDUP_70
       }
     ],
@@ -25562,10 +25562,10 @@ const EXERCISES_M0 = [
       ],
       "objetivo": "Transferencia: describir un lugar que no se practicó con las palabras que conoce.",
       "decis": [
-        "Tell me about the playground."
+        "Tell me about the playground. (si hace falta: inventá el patio, con una puerta, dos ventanas y un reloj al lado de la puerta)"
       ],
       "esperas": [
-        "There's a door. There's a clock next to the door."
+        "There's a door. There are two windows. There's a clock next to the door."
       ],
       "variantes": [
         "There is…",
@@ -25604,9 +25604,9 @@ const EXERCISES_M0 = [
       ],
       "objetivo": "Interacción rápida con todo lo de la Unidad.",
       "decis": [
-        "Where's the board?",
+        "Where's the board? (inventado: la pizarra está delante de los pupitres)",
         "Has Tom got a pen? (tarjeta de Tom: tiene una lapicera y una regla)",
-        "Is there a map?"
+        "Is there a map? (inventado: sí, hay un mapa)"
       ],
       "esperas": [
         "The board is in front of the desks. / Yes, he has. / Yes, there is."

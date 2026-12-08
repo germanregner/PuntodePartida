@@ -69,14 +69,14 @@ const _ASSET_DEDUP_65 = "../pdp-assets/20d9cf077f4d8d50c4ec0df92e4992e5.jpg";
 const _ASSET_DEDUP_66 = "../pdp-assets/22ac1d646fe0aa51ff28ba7ea5a1fb7e.jpg";
 const _ASSET_DEDUP_67 = "../pdp-assets/29e928e917f70c7f8db076196c8a6bbb.jpg";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-07T15:23:59.550Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-08T15:13:54.166Z
    Proyecto: C:\Users\germa\OneDrive\Escritorio\Punto de partida\_trabajo\2026-10-19-mundos\unidad_mundos
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-07 12:23",
+  "fecha": "2026-12-08 12:13",
   "id": "87747a"
 };
 
