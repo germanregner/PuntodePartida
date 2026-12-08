@@ -2,15 +2,15 @@
 
 const _ASSET_DEDUP_0 = "../pdp-assets/09c6ff6fbf91136cff481d96749a6bf7.png";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-11-09T14:19:12.344Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-08T21:51:52.916Z
    Proyecto: projects/ingles/en-lectura-casos-01
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-11-09 11:19",
-  "id": "5dbac8"
+  "fecha": "2026-12-08 18:51",
+  "id": "4ca220"
 };
 
 const APP_CONFIG = {
@@ -100,7 +100,28 @@ const APP_CONFIG = {
   },
   "novedades": {
     "n": [],
-    "m": [],
+    "m": [
+      [
+        "CASO-013",
+        "8d974a964e"
+      ],
+      [
+        "CASO-015",
+        "f76448a2af"
+      ],
+      [
+        "CASO-034",
+        "6d1d2a095f"
+      ],
+      [
+        "CASO-036",
+        "a81c665620"
+      ],
+      [
+        "CASO-037",
+        "e22821a214"
+      ]
+    ],
     "q": 0
   },
   "stickersAudio": {
@@ -968,7 +989,7 @@ const EXERCISES_M0 = [
             "El barco tiene comida y agua para seis meses."
           ],
           [
-            "The things of the sailors are still there.",
+            "The sailors' things are still there.",
             "Las cosas de los marineros siguen ahí."
           ],
           [
@@ -989,8 +1010,8 @@ const EXERCISES_M0 = [
             "La última nota del libro del capitán tiene diez días."
           ],
           [
-            "There are ten people on the ship.",
-            "Hay diez personas en el barco."
+            "The book has ten names.",
+            "El libro tiene diez nombres."
           ],
           [
             "The captain, his wife, his little daughter and seven sailors.",
@@ -1080,8 +1101,8 @@ const EXERCISES_M0 = [
         "img": "../pdp-assets/b430890c928112d23c160aba9e750a08.webp",
         "s": [
           [
-            "Today, nobody knows what happens to the ten people.",
-            "Hoy, nadie sabe qué les pasó a las diez personas."
+            "Today, nobody knows where the ten people are.",
+            "Hoy, nadie sabe dónde están las diez personas."
           ],
           [
             "There are many ideas: a storm, pirates, a sea monster.",
@@ -1972,7 +1993,7 @@ const EXERCISES_M0 = [
     "kind": "profe",
     "forma": "pausa",
     "stage": "Pausa con el profe",
-    "question": "¿Por qué el gobierno por fin actúa? ¿Qué harías vos para limpiar el río?",
+    "question": "¿Qué problema hay? ¿Qué harías vos para limpiar el río?",
     "tutor": "Hablen de la historia con tu profe.",
     "paraProfe": {
       "criterios": [
@@ -2067,7 +2088,7 @@ const EXERCISES_M0 = [
       "criterios": [
         "Who has a plan? → An engineer, Joseph Bazalgette.",
         "When does the work start? → In 1859.",
-        "What happens after? → The smell goes away and cholera appears less often."
+        "What happens after? → The smell goes away and there is less cholera."
       ],
       "modelo": "Real y simplificado: verano de 1858; el Parlamento trató las cortinas con cloruro de cal (la historia dice «polvo blanco»); el plan de Bazalgette se aprobó en semanas y la obra empezó en 1859 (unos 82 millas de colectores ≈ 132 km). Una fuente dice que el sistema redujo el cólera; otra señala que el agua sucia se descargaba río abajo (movió el problema). La causa del cólera todavía no se conocía bien: por eso el «miedo al olor» movió al gobierno. Fuentes: Historic UK, Stephen Liddell."
     },
@@ -2120,8 +2141,8 @@ const EXERCISES_M0 = [
         "img": "../pdp-assets/4b6914c10a55a6d61cb35b9c7c98e6f6.webp",
         "s": [
           [
-            "Many scientists try. An English doctor, Thomas Young, reads the middle text.",
-            "Muchos científicos lo intentan. Un médico inglés, Thomas Young, lee el texto del medio."
+            "Many scientists try. An English doctor, Thomas Young, understands some of the middle text.",
+            "Muchos científicos lo intentan. Un médico inglés, Thomas Young, entiende algo del texto del medio."
           ],
           [
             "He also sees that some signs are names, for example Ptolemy.",
