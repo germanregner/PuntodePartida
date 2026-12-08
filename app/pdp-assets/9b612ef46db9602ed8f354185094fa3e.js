@@ -69,15 +69,15 @@ const _ASSET_DEDUP_65 = "../pdp-assets/20d9cf077f4d8d50c4ec0df92e4992e5.jpg";
 const _ASSET_DEDUP_66 = "../pdp-assets/22ac1d646fe0aa51ff28ba7ea5a1fb7e.jpg";
 const _ASSET_DEDUP_67 = "../pdp-assets/29e928e917f70c7f8db076196c8a6bbb.jpg";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-08T19:51:38.055Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-08T21:53:12.531Z
    Proyecto: C:\Users\germa\OneDrive\Escritorio\Punto de partida\_trabajo\2026-10-19-mundos\unidad_mundos
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-08 16:51",
-  "id": "66fe34"
+  "fecha": "2026-12-08 18:53",
+  "id": "e7a051"
 };
 
 const APP_CONFIG = {
@@ -7639,7 +7639,7 @@ const EXERCISES_M0 = [
       },
       "ayudas": [
         "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
-        "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
+        "Fijate de quién habla: yo (sin -s) o él (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
       ],
       "demo": {
         "error": {
@@ -7917,7 +7917,7 @@ const EXERCISES_M0 = [
     "scaffold": {
       "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
     },
-    "feedbackExtra": "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
+    "feedbackExtra": "Fijate de quién habla: yo (sin -s) o él (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
   },
   {
     "id": "MUNDOS-028",
@@ -11917,7 +11917,7 @@ const EXERCISES_M0 = [
         {
           "campo": "hora",
           "si": {
-            "hora": "in six"
+            "hora": "in five"
           },
           "texto": "«{hora}»: con una hora exacta se usa otra palabra."
         },
