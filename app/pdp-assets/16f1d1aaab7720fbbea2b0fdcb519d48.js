@@ -32,16 +32,16 @@ const _ASSET_DEDUP_28 = "../pdp-assets/465cf5cb04e039991f799124bf08da6d.jpg";
 const _ASSET_DEDUP_29 = "../pdp-assets/91bbe7357f143114b982a3162cccb4a6.jpg";
 const _ASSET_DEDUP_30 = "../pdp-assets/22cbb41a64375fa756832af4f47a7bc8.jpg";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-09T03:49:02.916Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-09T14:14:16.710Z
    Proyecto: C:\Users\germa\OneDrive\Escritorio\Punto de partida\_trabajo\2026-10-19-mundos\unidad_galeria
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-09 00:49",
-  "id": "f77731",
-  "motor": "sha256:5edbaffe225d94b6f748150f8af8154e34613761ed5c6c44f3c298ab441dff26"
+  "fecha": "2026-12-09 11:14",
+  "id": "c9cd47",
+  "motor": "sha256:638b08f31199acbd4f6e23b9c7d65c1cd67d5569a189ee8b7d597c7d46913528"
 };
 
 const APP_CONFIG = {

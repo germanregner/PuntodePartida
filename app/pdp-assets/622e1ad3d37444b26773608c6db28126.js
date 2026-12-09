@@ -124,15 +124,16 @@ const _ASSET_DEDUP_120 = "../pdp-assets/32684d46db4a9e1bccd227e09e28e9c7.jpg";
 const _ASSET_DEDUP_121 = "../pdp-assets/6f2a0ee55714e9aeee8bf3def2191509.png";
 const _ASSET_DEDUP_122 = "../pdp-assets/c054b1ffbef3795614f768e84eb62e20.png";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-08T21:41:47.109Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-09T13:03:39.751Z
    Proyecto: projects/ingles/en-a2-u01-back-to-basics
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-08 18:41",
-  "id": "0027d5"
+  "fecha": "2026-12-09 10:03",
+  "id": "831dfc",
+  "motor": "sha256:638b08f31199acbd4f6e23b9c7d65c1cd67d5569a189ee8b7d597c7d46913528"
 };
 
 const APP_CONFIG = {
@@ -226,7 +227,7 @@ const APP_CONFIG = {
     "n": [
       [
         "EN-A2-U01-401",
-        "a1eda3b1a9"
+        "f01cd25db3"
       ],
       [
         "EN-A2-U01-402",
@@ -406,7 +407,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-444",
-        "3ebf0ac03a"
+        "cb1d6492fa"
       ],
       [
         "EN-A2-U01-449",
@@ -474,7 +475,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-464",
-        "9171215314"
+        "77da20ab58"
       ],
       [
         "EN-A2-U01-467",
@@ -5962,7 +5963,79 @@ const EXERCISES_M0 = [
         "audio": _ASSET_DEDUP_9
       }
     ],
-    "modo": "clase"
+    "modo": "clase",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Repite \"I have twelve years\"",
+          "hacer": "Volvé a la pantalla de comparación y pedile que diga cuál suena como en inglés."
+        },
+        {
+          "si": "Confunde at, in y to",
+          "hacer": "Quedate en la pantalla correspondiente y pedile que lea la frase de la ficha, sin explicar más."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "How old is Sam?",
+              "r": "Twelve."
+            },
+            {
+              "q": "What's your name?",
+              "r": "I'm … / My name is …"
+            }
+          ],
+          "pedile": [
+            "Que lea la ficha en voz alta.",
+            "Que se presente como Sam, con su nombre y su edad."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "How old are you?",
+              "r": "I'm … (su edad)."
+            }
+          ],
+          "pedile": [
+            "Que compare las dos frases y diga cuál suena como en inglés.",
+            "Si dice \"I have…\", pedile que lo diga como Sam."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where are you from?",
+              "r": "I'm from …"
+            },
+            {
+              "q": "Where do you live?",
+              "r": "I live in …"
+            }
+          ],
+          "pedile": [
+            "Que cambie el país y la ciudad de Sam por los suyos."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where do you go to school?",
+              "r": "I go to … School."
+            },
+            {
+              "q": "What grade are you in?",
+              "r": "I'm in … grade."
+            }
+          ],
+          "pedile": [
+            "Que diga las dos frases con sus propios datos."
+          ]
+        }
+      ]
+    }
   },
   {
     "status": "published",
@@ -25059,6 +25132,12 @@ const EXERCISES_M0 = [
           "pedile": [
             "Que elija un trabajo y diga qué hace."
           ]
+        },
+        {
+          "preguntas": [],
+          "pedile": [
+            "Que lea las dos columnas y diga cuál suena como en inglés."
+          ]
         }
       ]
     }
@@ -31940,6 +32019,12 @@ const EXERCISES_M0 = [
           ],
           "pedile": [
             "Que diga una cosa distinta de su sábado."
+          ]
+        },
+        {
+          "preguntas": [],
+          "pedile": [
+            "Que lea las dos columnas y diga cuál suena como en inglés."
           ]
         }
       ]
