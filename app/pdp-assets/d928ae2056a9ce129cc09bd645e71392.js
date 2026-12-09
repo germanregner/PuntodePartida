@@ -135,15 +135,16 @@ const _ASSET_DEDUP_131 = "../pdp-assets/ba5f1ff06d1f4def674116815dd157e2.mp3";
 const _ASSET_DEDUP_132 = "../pdp-assets/0f60a6cb9f5764cc13699dc58011889e.mp3";
 const _ASSET_DEDUP_133 = "../pdp-assets/9b72faa9652257c48096f6d0a01c29e9.mp3";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-08T19:52:39.514Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-09T14:07:31.303Z
    Proyecto: projects/ingles/en-a2-u02-things-and-school
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-08 16:52",
-  "id": "b4ff33"
+  "fecha": "2026-12-09 11:07",
+  "id": "09e422",
+  "motor": "sha256:638b08f31199acbd4f6e23b9c7d65c1cd67d5569a189ee8b7d597c7d46913528"
 };
 
 const APP_CONFIG = {
@@ -3196,6 +3197,28 @@ const MODULES = [
               "evidencia": "ninguna: la predicción no puntúa"
             },
             {
+              "id": "EN-A2-U02-110",
+              "patronesLengua": [
+                "P1"
+              ],
+              "realiza": "P-03",
+              "funcion": "asociación (pares)",
+              "objetivoN1": "apoyo",
+              "evidencia": "acierta el ejercicio (match)",
+              "nota": "traza automática (modo ligero): no es una clasificación revisada"
+            },
+            {
+              "id": "EN-A2-U02-810",
+              "patronesLengua": [
+                "P1"
+              ],
+              "realiza": "P-03",
+              "funcion": "asociación (pares)",
+              "objetivoN1": "apoyo",
+              "evidencia": "acierta el ejercicio (match)",
+              "nota": "traza automática (modo ligero): no es una clasificación revisada"
+            },
+            {
               "id": "EN-A2-U02-416",
               "patronesLengua": [
                 "P2"
@@ -3702,7 +3725,7 @@ const EXERCISES_M0 = [
             "El barco tiene comida y agua para seis meses."
           ],
           [
-            "The things of the sailors are still there.",
+            "The sailors' things are still there.",
             "Las cosas de los marineros siguen ahí."
           ],
           [
@@ -3723,8 +3746,8 @@ const EXERCISES_M0 = [
             "La última nota del libro del capitán tiene diez días."
           ],
           [
-            "There are ten people on the ship.",
-            "Hay diez personas en el barco."
+            "The book has ten names.",
+            "El libro tiene diez nombres."
           ],
           [
             "The captain, his wife, his little daughter and seven sailors.",
@@ -3824,8 +3847,8 @@ const EXERCISES_M0 = [
         "img": _ASSET_DEDUP_7,
         "s": [
           [
-            "Today, nobody knows what happens to the ten people.",
-            "Hoy, nadie sabe qué les pasó a las diez personas."
+            "Today, nobody knows where the ten people are.",
+            "Hoy, nadie sabe dónde están las diez personas."
           ],
           [
             "There are many ideas: a storm, pirates, a sea monster.",
@@ -4108,19 +4131,46 @@ const EXERCISES_M0 = [
     "paraProfe": {
       "errores": [
         {
-          "si": "Elige la opción con teléfono",
-          "hacer": "Preguntale qué cosa oyó después de map."
+          "si": "Dice \"I've got pen\"",
+          "hacer": "Volvé a la pantalla 2: delante de la cosa va a o an."
         },
         {
-          "si": "Elige la opción con carpeta",
-          "hacer": "Preguntale qué dijo primero: ¿map o folder?"
+          "si": "Dice \"I have a book\" sin got",
+          "hacer": "Volvé a la pantalla 1: para lo que tenés va I've got."
         }
       ],
-      "variaciones": [
-        "Decile otras dos cosas que tiene el capitán y que las diga con has got."
-      ],
-      "decis": [
-        "Listen again. Two things: which ones?"
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What have you got?",
+              "r": "I've got a …"
+            },
+            {
+              "q": "And in your bag?",
+              "r": "I've got a …"
+            }
+          ],
+          "pedile": [
+            "Que lea lo que dice el marinero.",
+            "Que diga dos cosas que él tiene."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "A map or an map?",
+              "r": "A map."
+            },
+            {
+              "q": "An eraser or a eraser?",
+              "r": "An eraser."
+            }
+          ],
+          "pedile": [
+            "Que diga una cosa con a y una con an."
+          ]
+        }
       ]
     }
   },
@@ -4334,7 +4384,44 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"I don't got a map\"",
+          "hacer": "Volvé a la pantalla 2: para lo que no tenés va haven't got."
+        },
+        {
+          "si": "Dice \"I no got a map\"",
+          "hacer": "Volvé a la pantalla 1: la negación es haven't got."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What haven't you got?",
+              "r": "I haven't got a …"
+            }
+          ],
+          "pedile": [
+            "Que diga una cosa que no tiene hoy.",
+            "Que lea la ficha en voz alta."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "I haven't got a map. — I don't got a map. Which one?",
+              "r": "I haven't got a map."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál suena como en inglés y por qué."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-004",
@@ -4538,7 +4625,37 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"We has got\"",
+          "hacer": "Con we va have: pedile que lo diga como con I."
+        },
+        {
+          "si": "Dice \"They haven't a map\"",
+          "hacer": "Falta got: pedile que lo diga con haven't got."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What have you and your friend got?",
+              "r": "We've got a …"
+            },
+            {
+              "q": "And the sailors?",
+              "r": "They've got a …"
+            }
+          ],
+          "pedile": [
+            "Que cambie I por we en una frase del marinero.",
+            "Que cambie I por they en otra."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-003",
@@ -4969,7 +5086,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"I don't got\"",
+          "hacer": "Recordale la regla de la pantalla: haven't got."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What have you got today?",
+              "r": "I've got a …"
+            },
+            {
+              "q": "What haven't you got?",
+              "r": "I haven't got a …"
+            }
+          ],
+          "pedile": [
+            "Que diga una frase de lo que tiene y una de lo que no."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-006",
@@ -5494,7 +5636,55 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"I don't got\"",
+          "hacer": "Volvé a la pantalla 2: haven't got."
+        },
+        {
+          "si": "Dice \"I has got\"",
+          "hacer": "Con I va have, no has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What have you got?",
+              "r": "I've got a …"
+            },
+            {
+              "q": "What haven't you got?",
+              "r": "I haven't got a …"
+            },
+            {
+              "q": "What have you and your friends got?",
+              "r": "We've got a …"
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "I've got a book. — I has got a book. Which one?",
+              "r": "I've got a book."
+            },
+            {
+              "q": "I haven't got a map. — I don't got a map. Which one?",
+              "r": "I haven't got a map."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-905",
@@ -6104,7 +6294,7 @@ const EXERCISES_M0 = [
       "temas": [
         "una cosa que tienen los dos",
         "una cosa que no tienen",
-        "una cosa que tiene uno solo de los dos"
+        "una cosa que tenés vos"
       ],
       "ayudaMolde": [
         "We've got a …",
@@ -6476,7 +6666,7 @@ const EXERCISES_M0 = [
             "El barco tiene comida y agua para seis meses."
           ],
           [
-            "The things of the sailors are still there.",
+            "The sailors' things are still there.",
             "Las cosas de los marineros siguen ahí."
           ],
           [
@@ -6497,8 +6687,8 @@ const EXERCISES_M0 = [
             "La última nota del libro del capitán tiene diez días."
           ],
           [
-            "There are ten people on the ship.",
-            "Hay diez personas en el barco."
+            "The book has ten names.",
+            "El libro tiene diez nombres."
           ],
           [
             "The captain, his wife, his little daughter and seven sailors.",
@@ -6570,8 +6760,8 @@ const EXERCISES_M0 = [
         "img": _ASSET_DEDUP_7,
         "s": [
           [
-            "Today, nobody knows what happens to the ten people.",
-            "Hoy, nadie sabe qué les pasó a las diez personas."
+            "Today, nobody knows where the ten people are.",
+            "Hoy, nadie sabe dónde están las diez personas."
           ],
           [
             "There are many ideas: a storm, pirates, a sea monster.",
@@ -6614,14 +6804,14 @@ const EXERCISES_M0 = [
       "criterios": [
         "What has the ship got? → It's got food and water for six months.",
         "Is the small boat still on the ship? → No, it isn't. One small boat is not there.",
-        "How many people are on the ship? → Ten people.",
+        "How many names are in the captain's book? → Ten.",
         "Who travels with the captain? → His wife, his little daughter and seven sailors."
       ],
       "modelo": "Señalar «The ship has food and water for six months» y «the captain's book». El texto dice «has»; en la lección se dice «has got» o «'s got»: pedir que cuenten qué tiene el barco con esa forma (It's got food and water). Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
       "ayudaMolde": [
         "It's got … and …",
         "Yes, it is. / No, it isn't.",
-        "… people.",
+        "… names.",
         "His … and …"
       ],
       "ayudaModelo": [
@@ -6864,7 +7054,66 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"She have got\"",
+          "hacer": "Volvé a la pantalla 2: con she y he va has."
+        },
+        {
+          "si": "Dice \"She's got\" sin entender qué es",
+          "hacer": "Volvé a la pantalla 3: 's es has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "The captain: she or he?",
+              "r": "He."
+            },
+            {
+              "q": "The captain's daughter: she or he?",
+              "r": "She."
+            }
+          ],
+          "pedile": [
+            "Que diga she o he de otra persona de la historia."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "She has got a pen. Or she have got a pen?",
+              "r": "She has got a pen."
+            },
+            {
+              "q": "He has got a map. Or he have got a map?",
+              "r": "He has got a map."
+            }
+          ],
+          "pedile": [
+            "Que diga una frase con has got de la hija del capitán."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "She has got a pen. How else can you say it?",
+              "r": "She's got a pen."
+            },
+            {
+              "q": "He's got a map. What does it mean?",
+              "r": "Él tiene un mapa."
+            }
+          ],
+          "pedile": [
+            "Que diga una frase con la forma corta."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-013",
@@ -7071,7 +7320,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"She doesn't got\"",
+          "hacer": "Volvé a la pantalla 2: con she va hasn't got."
+        },
+        {
+          "si": "Dice \"He haven't got\"",
+          "hacer": "Con he va hasn't, no haven't."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What hasn't the captain got?",
+              "r": "He hasn't got a …"
+            },
+            {
+              "q": "What hasn't his daughter got?",
+              "r": "She hasn't got a …"
+            }
+          ],
+          "pedile": [
+            "Que diga una cosa que no tiene alguien de la historia."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "She has got a pencil. — She have got a pencil. Which one?",
+              "r": "She has got a pencil."
+            },
+            {
+              "q": "He hasn't got a phone. — He doesn't got a phone. Which one?",
+              "r": "He hasn't got a phone."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-014",
@@ -7858,7 +8151,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"She have got\"",
+          "hacer": "Recordale la regla de la pantalla: con he y she va has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "She's got a pencil. What does 's mean?",
+              "r": "has"
+            },
+            {
+              "q": "He hasn't got a phone. What does it mean?",
+              "r": "Él no tiene un teléfono."
+            }
+          ],
+          "pedile": [
+            "Que diga una frase con she y otra con he."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-016",
@@ -8505,7 +8823,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"She have got\"",
+          "hacer": "Volvé a la pantalla 2: con she va has."
+        },
+        {
+          "si": "Dice \"He haven't got\"",
+          "hacer": "Con he va hasn't."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "She has got a pencil. How else can you say it?",
+              "r": "She's got a pencil."
+            },
+            {
+              "q": "He hasn't got a phone. What does it mean?",
+              "r": "Él no tiene un teléfono."
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "She has got a pencil. — She have got a pencil. Which one?",
+              "r": "She has got a pencil."
+            },
+            {
+              "q": "He hasn't got a phone. — He haven't got a phone. Which one?",
+              "r": "He hasn't got a phone."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-907",
@@ -9204,7 +9566,7 @@ const EXERCISES_M0 = [
             "El barco tiene comida y agua para seis meses."
           ],
           [
-            "The things of the sailors are still there.",
+            "The sailors' things are still there.",
             "Las cosas de los marineros siguen ahí."
           ],
           [
@@ -9225,8 +9587,8 @@ const EXERCISES_M0 = [
             "La última nota del libro del capitán tiene diez días."
           ],
           [
-            "There are ten people on the ship.",
-            "Hay diez personas en el barco."
+            "The book has ten names.",
+            "El libro tiene diez nombres."
           ],
           [
             "The captain, his wife, his little daughter and seven sailors.",
@@ -9298,8 +9660,8 @@ const EXERCISES_M0 = [
         "img": _ASSET_DEDUP_7,
         "s": [
           [
-            "Today, nobody knows what happens to the ten people.",
-            "Hoy, nadie sabe qué les pasó a las diez personas."
+            "Today, nobody knows where the ten people are.",
+            "Hoy, nadie sabe dónde están las diez personas."
           ],
           [
             "There are many ideas: a storm, pirates, a sea monster.",
@@ -9340,7 +9702,7 @@ const EXERCISES_M0 = [
     "tutor": "Hablen de la historia con tu profe.",
     "paraProfe": {
       "criterios": [
-        "What is still on the ship? → The things of the sailors.",
+        "What is still on the ship? → The sailors' things.",
         "What is not on the ship? → One small boat.",
         "What have you got in your bag for the trip? → I've got … (por ejemplo: I've got a phone and a book.).",
         "Have you got …? → Yes, I have. / No, I haven't."
@@ -9591,7 +9953,62 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"You have got a map?\" como pregunta",
+          "hacer": "Volvé a la pantalla 1: have pasa al principio."
+        },
+        {
+          "si": "Contesta \"Yes, I've\"",
+          "hacer": "Volvé a la pantalla 2: la respuesta corta termina en have."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "You've got a map. How do you ask?",
+              "r": "Have you got a map?"
+            },
+            {
+              "q": "Have you got a pen?",
+              "r": "Yes, I have. / No, I haven't."
+            }
+          ],
+          "pedile": [
+            "Que le pregunte a su compañero si tiene algo."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Have you got a book? Say yes.",
+              "r": "Yes, I have."
+            },
+            {
+              "q": "Have you got a phone? Say no.",
+              "r": "No, I haven't."
+            }
+          ],
+          "pedile": [
+            "Que conteste dos veces con la respuesta corta."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Yes, I have. — Yes, I've. Which one?",
+              "r": "Yes, I have."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de las dos respuestas suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-024",
@@ -9754,7 +10171,36 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Have he got…?\"",
+          "hacer": "Con he y she la pregunta empieza con has."
+        },
+        {
+          "si": "Contesta \"Yes, he's\"",
+          "hacer": "La respuesta corta termina en has: Yes, he has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Has the captain got a map?",
+              "r": "Yes, he has. / No, he hasn't."
+            },
+            {
+              "q": "Has his daughter got a book?",
+              "r": "Yes, she has. / No, she hasn't."
+            }
+          ],
+          "pedile": [
+            "Que pregunte por alguien de la historia con has."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-025",
@@ -9912,7 +10358,33 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"What you have got?\"",
+          "hacer": "Volvé a la pantalla: have va después de What."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What have you got?",
+              "r": "I've got a …"
+            },
+            {
+              "q": "What have you got in your bag?",
+              "r": "I've got a … and a …"
+            }
+          ],
+          "pedile": [
+            "Que pregunte What have you got? a su compañero.",
+            "Que conteste con dos cosas."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-026",
@@ -10551,7 +11023,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Do you got a map?\"",
+          "hacer": "Recordale la regla: have o has va primero."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "You've got a map. How do you ask?",
+              "r": "Have you got a map?"
+            },
+            {
+              "q": "The captain has got a book. How do you ask?",
+              "r": "Has the captain got a book?"
+            }
+          ],
+          "pedile": [
+            "Que arme una pregunta con have y otra con has."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-028",
@@ -11038,7 +11535,47 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Have the captain got…?\"",
+          "hacer": "Con el capitán (he) la pregunta empieza con has."
+        },
+        {
+          "si": "Contesta \"Yes, he's\"",
+          "hacer": "La respuesta corta termina en has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Have you got a map?",
+              "r": "Yes, I have. / No, I haven't."
+            },
+            {
+              "q": "What have you got?",
+              "r": "I've got a …"
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Has the captain got a book? Yes, he has. — Yes, he's. Which one?",
+              "r": "Yes, he has."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-909",
@@ -11813,7 +12350,7 @@ const EXERCISES_M0 = [
     "kind": "profe",
     "forma": "pausa",
     "stage": "Pausa con el profe",
-    "question": "¿Por qué el gobierno por fin actúa? ¿Qué harías vos para limpiar el río?",
+    "question": "¿Qué problema hay? ¿Qué harías vos para limpiar el río?",
     "tutor": "Hablen de la historia con tu profe.",
     "paraProfe": {
       "criterios": [
@@ -11821,7 +12358,7 @@ const EXERCISES_M0 = [
         "Can the politicians work? → No. They cannot work near the river.",
         "Does the white powder help? → No, it does not help."
       ],
-      "modelo": "Dejar que den ideas antes de ver la solución de la pantalla 5. Este texto usa there is y palabras de lugar (next to, under, near, on): es exposición incidental; se enseñan en L5 y L6 y no se evalúan en L4. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "modelo": "Dejar que den ideas antes de ver la solución de la pantalla 5. El texto completo usa there is y palabras de lugar (next to, near, on, under; algunas aparecen en las pantallas siguientes): es exposición incidental; se enseñan en L5 y L6 y no se evalúan en L4. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
       "ayudaMolde": [
         "At …",
         "Yes, they can. / No, they can't.",
@@ -11918,11 +12455,11 @@ const EXERCISES_M0 = [
       "criterios": [
         "Who has a plan? → An engineer, Joseph Bazalgette.",
         "When does the work start? → In 1859.",
-        "What happens after? → The smell goes away and cholera appears less often."
+        "What happens after? → The smell goes away and there is less cholera."
       ],
       "modelo": "Real y simplificado: verano de 1858; el Parlamento trató las cortinas con cloruro de cal (la historia dice «polvo blanco»); el plan de Bazalgette se aprobó en semanas y la obra empezó en 1859 (unos 82 millas de colectores ≈ 132 km). Una fuente dice que el sistema redujo el cólera; otra señala que el agua sucia se descargaba río abajo (movió el problema). La causa del cólera todavía no se conocía bien: por eso el «miedo al olor» movió al gobierno. Fuentes: Historic UK, Stephen Liddell.",
       "ayudaMolde": [
-        "An engineer, …",
+        "… has a plan.",
         "In …",
         "The … goes away."
       ],
@@ -12124,7 +12661,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"He haven't got\"",
+          "hacer": "Volvé a la pantalla 2: con he va hasn't."
+        },
+        {
+          "si": "Dice \"I don't got\"",
+          "hacer": "Con I va haven't got."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Tom: have or has?",
+              "r": "Has."
+            },
+            {
+              "q": "We: have or has?",
+              "r": "Have."
+            }
+          ],
+          "pedile": [
+            "Que diga have o has con tres personas."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "I haven't got a plan. — I don't got a plan. Which one?",
+              "r": "I haven't got a plan."
+            },
+            {
+              "q": "He hasn't got a plan. — He haven't got a plan. Which one?",
+              "r": "He hasn't got a plan."
+            }
+          ],
+          "pedile": [
+            "Que diga una frase negativa con I y una con he."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-035",
@@ -12286,7 +12867,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Contesta \"Yes, I've\" o \"Yes, he's\"",
+          "hacer": "La respuesta corta termina en have o has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Have you got a plan?",
+              "r": "Yes, I have. / No, I haven't."
+            },
+            {
+              "q": "Has she got a plan?",
+              "r": "Yes, she has. / No, she hasn't."
+            }
+          ],
+          "pedile": [
+            "Que pregunte con have y con has, y que conteste con la respuesta corta."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-036",
@@ -12448,7 +13054,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Elige has con you o we",
+          "hacer": "Preguntale quién tiene: con I, you, we y they va have."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Who has got a plan? Tom or we?",
+              "r": "Tom: has. We: have."
+            },
+            {
+              "q": "Is it a question or a no?",
+              "r": "Depende: pregunta = have/has primero; no = haven't/hasn't."
+            }
+          ],
+          "pedile": [
+            "Que explique con sus palabras cómo elige la forma."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-037",
@@ -12638,7 +13269,7 @@ const EXERCISES_M0 = [
         "espera": "Yes, I have. / Yes, he has. / I've got a …",
         "otras": [
           {
-            "decis": "Have the politicians got a plan? (en la historia, no)",
+            "decis": "Have the politicians got a plan? (inventá: no)",
             "espera": "No, they haven't."
           }
         ]
@@ -13101,7 +13732,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"She have got\"",
+          "hacer": "Preguntale quién tiene: con she va has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "She: have or has?",
+              "r": "Has."
+            },
+            {
+              "q": "They: have or has?",
+              "r": "Have."
+            }
+          ],
+          "pedile": [
+            "Que se pregunte quién tiene antes de armar una frase."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-039",
@@ -13663,7 +14319,62 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"We hasn't got\"",
+          "hacer": "Con we va have: haven't got."
+        },
+        {
+          "si": "Dice \"Have the engineer got…?\"",
+          "hacer": "Con he o she la pregunta empieza con has."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Quién tiene decide la forma. We: have or has?",
+              "r": "Have."
+            },
+            {
+              "q": "He: have or has?",
+              "r": "Has."
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "We haven't got a plan. — We hasn't got a plan. Which one?",
+              "r": "We haven't got a plan."
+            },
+            {
+              "q": "Has the engineer got a plan? Yes, he has. — Yes, he's. Which one?",
+              "r": "Yes, he has."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "What can you say now?",
+              "r": "Qué tiene alguien, si no lo tiene y si lo tiene (pregunta)."
+            }
+          ],
+          "pedile": [
+            "Que diga una frase con cada una de las tres cosas."
+          ]
+        }
+      ]
+    }
   },
   {
     "status": "published",
@@ -14502,18 +15213,23 @@ const EXERCISES_M0 = [
     "paraProfe": {
       "criterios": [
         "Contesta las tres con frase completa o respuesta corta, según la pregunta.",
-        "Solo: sin que lo ayudes. Con ayuda: si le diste una pista. Todavía no: si no pudo."
+        "Solo: sin que lo ayudes. Con ayuda: si le diste una pista. Todavía no: si no pudo.",
+        "Vale la respuesta verdadera, afirmativa o negativa; con el amigo o la amiga, he o she según corresponda."
       ],
       "objetivo": "Interacción rápida con lo de las lecciones 1 a 4.",
       "decis": [
-        "Pen?",
-        "Phone?",
-        "Your best friend: bag?"
+        "Have you got a pen?",
+        "Have you got a phone?",
+        "Has your best friend got a bag?"
       ],
       "esperas": [
-        "I've got a pen. / No, I haven't. / She's got a bag."
+        "Yes, I have. / No, I haven't. / Yes, she has."
       ],
-      "variantes": [],
+      "variantes": [
+        "No, she hasn't.",
+        "Yes, he has. / No, he hasn't.",
+        "I've got a pen."
+      ],
       "temas": [
         "preguntas cortas sobre vos y sobre un amigo o amiga"
       ],
@@ -14841,7 +15557,36 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There are a window\"",
+          "hacer": "Con una sola cosa va there is."
+        },
+        {
+          "si": "Dice \"Have a window\"",
+          "hacer": "Para decir que hay algo va there is, no have."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Is there a window?",
+              "r": "Yes, there is. / No, there isn't."
+            },
+            {
+              "q": "What is there in the room?",
+              "r": "There's a …"
+            }
+          ],
+          "pedile": [
+            "Que mire el cuarto y diga una cosa que hay con there is."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-060",
@@ -15059,7 +15804,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There is two tunnels\"",
+          "hacer": "Volvé a la pantalla 1: varias cosas, there are."
+        },
+        {
+          "si": "Escribe o dice 25 sin guion",
+          "hacer": "Volvé a la pantalla 2: del 21 al 29 va con guion."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "How many windows are there?",
+              "r": "There are …"
+            },
+            {
+              "q": "How many tunnels?",
+              "r": "There are two tunnels."
+            }
+          ],
+          "pedile": [
+            "Que cuente algo del cuarto con there are."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Twelve or twenty?",
+              "r": "Que repita el que le digas."
+            },
+            {
+              "q": "How do you say 25?",
+              "r": "Twenty-five."
+            }
+          ],
+          "pedile": [
+            "Que lea en voz alta tres números de la ficha."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-054",
@@ -15352,7 +16141,47 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There aren't tunnels\"",
+          "hacer": "Volvé a la pantalla 2: en la negación va any."
+        },
+        {
+          "si": "Dice \"There isn't any tunnels\"",
+          "hacer": "Con varias cosas va there aren't any."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "There isn't a clock. What does it mean?",
+              "r": "No hay un reloj."
+            },
+            {
+              "q": "There aren't any tunnels. What does it mean?",
+              "r": "No hay túneles."
+            }
+          ],
+          "pedile": [
+            "Que diga algo que no hay en el cuarto."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "There aren't any tunnels. — There aren't tunnels. Which one?",
+              "r": "There aren't any tunnels."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál suena como en inglés y por qué."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-055",
@@ -16141,7 +16970,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There is two tunnels\"",
+          "hacer": "Recordale: contá las cosas, si son varias there are."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "One map: there is or there are?",
+              "r": "There is."
+            },
+            {
+              "q": "Two tunnels: there is or there are?",
+              "r": "There are."
+            }
+          ],
+          "pedile": [
+            "Que cuente las cosas antes de decir la frase."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-058",
@@ -16512,7 +17366,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There is two tunnels\"",
+          "hacer": "Volvé a la pantalla 2: dos cosas, there are."
+        },
+        {
+          "si": "Dice \"There aren't a good system\"",
+          "hacer": "Con una sola cosa va there isn't."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "There's a window. How many things?",
+              "r": "Una."
+            },
+            {
+              "q": "There are twelve politicians. How many?",
+              "r": "Varias."
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "There are two tunnels. — There is two tunnels. Which one?",
+              "r": "There are two tunnels."
+            },
+            {
+              "q": "There isn't a good system. — There aren't a good system. Which one?",
+              "r": "There isn't a good system."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "status": "published",
@@ -17296,7 +18194,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"The map is in the table\"",
+          "hacer": "Volvé a la pantalla 1: sobre la mesa es on."
+        },
+        {
+          "si": "Se olvida de la palabra de lugar",
+          "hacer": "Preguntale dónde está, con una palabra de la ficha."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Where is the map?",
+              "r": "It's on the table."
+            },
+            {
+              "q": "Where is the pen?",
+              "r": "It's in the bag. / It's under …"
+            }
+          ],
+          "pedile": [
+            "Que ponga una cosa en, sobre o debajo de algo y diga dónde está."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where is the window?",
+              "r": "It's next to the stone."
+            },
+            {
+              "q": "Where is the bag?",
+              "r": "It's behind / in front of / between …"
+            }
+          ],
+          "pedile": [
+            "Que diga dónde está una cosa con otra palabra de lugar."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-065",
@@ -17562,7 +18504,62 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Where the map is?\"",
+          "hacer": "Volvé a la pantalla 2: Where va antes de is."
+        },
+        {
+          "si": "Dice \"Is there two tunnels?\"",
+          "hacer": "Con varias cosas va Are there."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Where's the map?",
+              "r": "It's on the table."
+            },
+            {
+              "q": "Where is the pen?",
+              "r": "It's in the bag."
+            }
+          ],
+          "pedile": [
+            "Que pregunte dónde está algo y su compañero conteste."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where's the map? — Where the map is? Which one?",
+              "r": "Where's the map?"
+            }
+          ],
+          "pedile": [
+            "Que diga cuál suena como en inglés."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Is there a river?",
+              "r": "Yes, there is. / No, there isn't."
+            },
+            {
+              "q": "Are there two tunnels?",
+              "r": "Yes, there are. / No, there aren't."
+            }
+          ],
+          "pedile": [
+            "Que pregunte con Is there o Are there."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-066",
@@ -18000,7 +18997,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Se olvida de la palabra de lugar",
+          "hacer": "Recordale que dónde está se dice con una palabra de lugar."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Where is Parliament?",
+              "r": "It's next to the river."
+            },
+            {
+              "q": "Where is the map?",
+              "r": "On / in / under the …"
+            }
+          ],
+          "pedile": [
+            "Que diga dónde está una cosa con una palabra de lugar."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-068",
@@ -18623,7 +19645,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Where the map is?\"",
+          "hacer": "Volvé a la pantalla 2: Where va antes de is."
+        },
+        {
+          "si": "Dice \"Is there two tunnels?\"",
+          "hacer": "Con varias cosas va Are there."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "The map is on the table. Where is the map?",
+              "r": "On the table."
+            },
+            {
+              "q": "Where's the map?",
+              "r": "Que conteste."
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where's the map? — Where the map is? Which one?",
+              "r": "Where's the map?"
+            },
+            {
+              "q": "Are there two tunnels? — Is there two tunnels? Which one?",
+              "r": "Are there two tunnels?"
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-912",
@@ -19649,8 +20715,8 @@ const EXERCISES_M0 = [
         "img": _ASSET_DEDUP_94,
         "s": [
           [
-            "Many scientists try. An English doctor, Thomas Young, reads the middle text.",
-            "Muchos científicos lo intentan. Un médico inglés, Thomas Young, lee el texto del medio."
+            "Many scientists try. An English doctor, Thomas Young, understands some of the middle text.",
+            "Muchos científicos lo intentan. Un médico inglés, Thomas Young, entiende algo del texto del medio."
           ],
           [
             "He also sees that some signs are names, for example Ptolemy.",
@@ -19969,7 +21035,36 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Can I to have\"",
+          "hacer": "Después de Can I el verbo va solo."
+        },
+        {
+          "si": "Se olvida de please",
+          "hacer": "Preguntale cómo se pide con amabilidad."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can I have a pen, please?",
+              "r": "Sure. / Here you are."
+            },
+            {
+              "q": "Can I borrow your book, please?",
+              "r": "Sure. / Sorry, no."
+            }
+          ],
+          "pedile": [
+            "Que le pida algo a su compañero con Can I have o Can I borrow."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-076",
@@ -20177,7 +21272,47 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Can I to see\"",
+          "hacer": "Volvé a la pantalla 2: después de Can I el verbo va solo."
+        },
+        {
+          "si": "Dice \"Can I seeing\"",
+          "hacer": "El verbo va solo, sin -ing."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can I open the window?",
+              "r": "Sure."
+            },
+            {
+              "q": "Can I see the stone?",
+              "r": "Sure. / Sorry, you can't."
+            }
+          ],
+          "pedile": [
+            "Que pida permiso para hacer dos cosas con Can I."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Can I see the stone? — Can I to see the stone? Which one?",
+              "r": "Can I see the stone?"
+            }
+          ],
+          "pedile": [
+            "Que diga cuál suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-079",
@@ -20395,7 +21530,47 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Contesta \"Sorry, you can't\" a un Can you",
+          "hacer": "Volvé a la pantalla 2: si le piden a vos, decís I can't."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can you help me?",
+              "r": "Sure. / Sorry, I can't."
+            },
+            {
+              "q": "Can you open the window?",
+              "r": "Sure. / Sorry, I can't."
+            }
+          ],
+          "pedile": [
+            "Que le pida algo a otra persona con Can you."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Can you help me? — Sorry, I can't. Who can't?",
+              "r": "Yo (el que contesta)."
+            },
+            {
+              "q": "Can I see the stone? — Sorry, you can't. Who can't?",
+              "r": "Vos (el que pidió)."
+            }
+          ],
+          "pedile": [
+            "Que diga quién no puede en cada caso."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-077",
@@ -20579,7 +21754,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Can I to see\"",
+          "hacer": "Después de Can I el verbo va solo."
+        },
+        {
+          "si": "Se olvida de please",
+          "hacer": "Preguntale cómo se pide con amabilidad."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can I see your ID card, please?",
+              "r": "Sure. / Here you are."
+            }
+          ],
+          "pedile": [
+            "Que le pida a su compañero que le muestre algo con Can I see."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-082",
@@ -21134,7 +22334,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Confunde Can I y Can you",
+          "hacer": "Preguntale: ¿quién va a hacer la acción, yo o vos?"
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can I see the stone, please?",
+              "r": "Pide algo para mí."
+            },
+            {
+              "q": "Can you help me, please?",
+              "r": "Le pide algo a otro."
+            }
+          ],
+          "pedile": [
+            "Que arme un pedido con Can I y otro con Can you."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-081",
@@ -21404,7 +22629,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Can I to open\"",
+          "hacer": "Volvé a la pantalla 2: el verbo va solo."
+        },
+        {
+          "si": "Confunde Can I y Can you",
+          "hacer": "Preguntale quién hace la acción."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can I have a copy, please?",
+              "r": "Sure."
+            },
+            {
+              "q": "Can you help me, please?",
+              "r": "Sure. / Sorry, I can't."
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras qué aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Can I open the window? — Can I to open the window? Which one?",
+              "r": "Can I open the window?"
+            },
+            {
+              "q": "Sorry, I can't. — Sorry, you can't help. Which one?",
+              "r": "Sorry, I can't."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-913",
@@ -22293,8 +23562,8 @@ const EXERCISES_M0 = [
         "img": _ASSET_DEDUP_94,
         "s": [
           [
-            "Many scientists try. An English doctor, Thomas Young, reads the middle text.",
-            "Muchos científicos lo intentan. Un médico inglés, Thomas Young, lee el texto del medio."
+            "Many scientists try. An English doctor, Thomas Young, understands some of the middle text.",
+            "Muchos científicos lo intentan. Un médico inglés, Thomas Young, entiende algo del texto del medio."
           ],
           [
             "He also sees that some signs are names, for example Ptolemy.",
@@ -22672,7 +23941,62 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There is two windows\"",
+          "hacer": "Volvé a la pantalla 3: varias cosas, there are."
+        },
+        {
+          "si": "Dice \"There are a stone\"",
+          "hacer": "Con una sola cosa va there is."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What is there in the room?",
+              "r": "There's a … / There are …"
+            },
+            {
+              "q": "What isn't there?",
+              "r": "There isn't a … / There aren't any …"
+            }
+          ],
+          "pedile": [
+            "Que describa el lugar de la piedra: qué hay, cuántos y qué no hay."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where is the window?",
+              "r": "It's next to the stone."
+            }
+          ],
+          "pedile": [
+            "Que diga dónde está una cosa con una palabra de lugar."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "There are two windows. — There is two windows. Which one?",
+              "r": "There are two windows."
+            },
+            {
+              "q": "There's a stone. — There are a stone. Which one?",
+              "r": "There's a stone."
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        }
+      ]
+    }
   },
   {
     "status": "published",
@@ -22736,6 +24060,107 @@ const EXERCISES_M0 = [
     "experienciaProfe": "PRF-PRO-03",
     "image": _ASSET_DEDUP_77,
     "imageAlt": "Un aula vacía: pizarra, reloj, dos ventanas y pupitres con sus sillas."
+  },
+  {
+    "id": "EN-A2-U02-110",
+    "status": "draft",
+    "nivelId": "m0-n8",
+    "kind": "match",
+    "stage": "Asociación",
+    "skill": "ASOC_01",
+    "difficulty": 1,
+    "question": "Uní cada frase con lo que quiere decir.",
+    "left": [
+      "There are eight desks.",
+      "The clock is next to the door.",
+      "There isn't a computer.",
+      "There's a board and a clock."
+    ],
+    "right": [
+      "No hay una computadora.",
+      "Hay una pizarra y un reloj.",
+      "Hay ocho pupitres.",
+      "El reloj está al lado de la puerta."
+    ],
+    "pairs": {
+      "0": 2,
+      "1": 3,
+      "2": 0,
+      "3": 1
+    },
+    "feedback": "¡Bien relacionado! Ya reconocés cómo se describe un aula.",
+    "feedbackWrong": "Algún par no coincide: fijate qué dice cada frase.",
+    "hint": "Buscá la palabra clave de cada una.",
+    "feedbackExtra": "There are eight desks = Hay ocho pupitres · next to = al lado de · There isn't = No hay · There's a board and a clock = Hay una pizarra y un reloj",
+    "scaffold": {
+      "altExplanation": "Cada frase dice algo distinto del aula: cuántas cosas hay, dónde está una, qué no hay y qué hay. Buscá esa palabra en cada una."
+    },
+    "modo": "personal",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Une la frase con no hay",
+          "hacer": "Preguntale cómo se dice que no hay algo."
+        }
+      ],
+      "variaciones": [
+        "Que diga cada frase en voz alta cuando la une."
+      ],
+      "decis": [
+        "Which one says there is no computer?"
+      ]
+    }
+  },
+  {
+    "id": "EN-A2-U02-810",
+    "status": "draft",
+    "nivelId": "m0-n8",
+    "kind": "match",
+    "stage": "Asociación",
+    "skill": "ASOC_01",
+    "difficulty": 1,
+    "question": "Uní cada frase con lo que quiere decir.",
+    "left": [
+      "There are three stones.",
+      "The stone is next to the door.",
+      "There isn't a guard in the room.",
+      "There's a map and a clock."
+    ],
+    "right": [
+      "No hay un guardia en la sala.",
+      "Hay un mapa y un reloj.",
+      "Hay tres piedras.",
+      "La piedra está al lado de la puerta."
+    ],
+    "pairs": {
+      "0": 2,
+      "1": 3,
+      "2": 0,
+      "3": 1
+    },
+    "feedback": "¡Bien relacionado! Ya reconocés cómo se describe una sala.",
+    "feedbackWrong": "Algún par no coincide: fijate qué dice cada frase.",
+    "hint": "Buscá la palabra clave de cada una.",
+    "feedbackExtra": "There are three stones = Hay tres piedras · next to = al lado de · There isn't = No hay · There's a map and a clock = Hay un mapa y un reloj",
+    "scaffold": {
+      "altExplanation": "Cada frase dice algo distinto de la sala: cuántas cosas hay, dónde está una, qué no hay y qué hay. Buscá esa palabra en cada una."
+    },
+    "modo": "clase",
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Une la frase con no hay",
+          "hacer": "Preguntale cómo se dice que no hay algo."
+        }
+      ],
+      "variaciones": [
+        "Que lea cada frase en voz alta cuando la une."
+      ],
+      "decis": [
+        "Which one says there is no guard?"
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-416",
@@ -22866,7 +24291,51 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Champollion have got\"",
+          "hacer": "Con he (Champollion) va has got."
+        },
+        {
+          "si": "Dice \"Young haven't got\"",
+          "hacer": "Con he va hasn't got."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What is there in the museum?",
+              "r": "There is a …"
+            },
+            {
+              "q": "Where is the stone?",
+              "r": "It's in front of / next to …"
+            }
+          ],
+          "pedile": [
+            "Que diga las tres palabras nuevas con una frase."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "What has Champollion got?",
+              "r": "He has got a copy and a pen."
+            },
+            {
+              "q": "What hasn't Young got?",
+              "r": "He hasn't got a copy."
+            }
+          ],
+          "pedile": [
+            "Que diga qué tiene o no tiene alguien con has got y hasn't got."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-087",
@@ -23034,7 +24503,36 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"Can I to see\"",
+          "hacer": "Después de Can I el verbo va solo."
+        },
+        {
+          "si": "Confunde Can I y Can you",
+          "hacer": "Preguntale quién hace la acción."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "Can I see your ID card, please?",
+              "r": "Sure. / Here you are."
+            },
+            {
+              "q": "Can you help me, please?",
+              "r": "Sure. / Sorry, I can't."
+            }
+          ],
+          "pedile": [
+            "Que pida algo con Can I y que le pida algo a otro con Can you."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-088",
@@ -23506,7 +25004,32 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There is two\"",
+          "hacer": "Recordale: contá las cosas, si son varias there are."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What is there? How many?",
+              "r": "There's a … / There are …"
+            },
+            {
+              "q": "Where is it?",
+              "r": "It's next to / on / in …"
+            }
+          ],
+          "pedile": [
+            "Que describa un lugar: qué hay, cuántos y dónde está."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-091",
@@ -24086,7 +25609,62 @@ const EXERCISES_M0 = [
       }
     ],
     "modo": "clase",
-    "ambientacion": "cuento"
+    "ambientacion": "cuento",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Dice \"There is two tunnels\"",
+          "hacer": "Con varias cosas va there are."
+        },
+        {
+          "si": "Dice \"Where the map is?\"",
+          "hacer": "Where va antes de is."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "What has she got?",
+              "r": "She's got a …"
+            },
+            {
+              "q": "What is there? Where is it?",
+              "r": "There are … / It's on …"
+            }
+          ],
+          "pedile": [
+            "Que diga con sus palabras las cuatro cosas que aprendió."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "She has got a pencil. — She have got a pencil. Which one?",
+              "r": "She has got a pencil."
+            },
+            {
+              "q": "Can I see the stone? — Can I to see the stone? Which one?",
+              "r": "Can I see the stone?"
+            }
+          ],
+          "pedile": [
+            "Que diga cuál de cada par suena como en inglés."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "What can you do now?",
+              "r": "Decir qué tiene alguien, qué hay y dónde está, y pedir algo."
+            }
+          ],
+          "pedile": [
+            "Que diga una frase de cada una."
+          ]
+        }
+      ]
+    }
   },
   {
     "id": "EN-A2-U02-903",
@@ -25697,7 +27275,8 @@ const EXERCISES_M0 = [
     "paraProfe": {
       "criterios": [
         "Contesta las tres con la forma correcta.",
-        "Solo: sin que lo ayudes. Con ayuda: si le diste una pista. Todavía no: si no pudo."
+        "Solo: sin que lo ayudes. Con ayuda: si le diste una pista. Todavía no: si no pudo.",
+        "Antes de preguntar, contale en español el dato que figura entre paréntesis."
       ],
       "objetivo": "Interacción rápida con todo lo de la Unidad.",
       "decis": [
