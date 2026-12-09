@@ -124,15 +124,16 @@ const _ASSET_DEDUP_120 = "../pdp-assets/32684d46db4a9e1bccd227e09e28e9c7.jpg";
 const _ASSET_DEDUP_121 = "../pdp-assets/6f2a0ee55714e9aeee8bf3def2191509.png";
 const _ASSET_DEDUP_122 = "../pdp-assets/c054b1ffbef3795614f768e84eb62e20.png";
 
-/* DATA ZONE generado por Pipeline v0 — 2026-12-08T15:02:59.486Z
+/* DATA ZONE generado por Pipeline v0 — 2026-12-09T03:42:04.015Z
    Proyecto: projects/ingles/en-a2-u01-back-to-basics
    Motor fuente: template-standard-v3.html
    NO EDITAR — artefacto generado. Toda modificación vuelve a la Unidad
    (Principio de generación, DOCTRINA_CONGELADA.md §4). */
 
 const PDP_BUILD = {
-  "fecha": "2026-12-08 12:02",
-  "id": "2d0a4e"
+  "fecha": "2026-12-09 00:42",
+  "id": "7c9bc7",
+  "motor": "sha256:5edbaffe225d94b6f748150f8af8154e34613761ed5c6c44f3c298ab441dff26"
 };
 
 const APP_CONFIG = {
@@ -226,7 +227,7 @@ const APP_CONFIG = {
     "n": [
       [
         "EN-A2-U01-401",
-        "a1eda3b1a9"
+        "f01cd25db3"
       ],
       [
         "EN-A2-U01-402",
@@ -258,7 +259,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-407",
-        "7ee7f9764d"
+        "0759896209"
       ],
       [
         "EN-A2-U01-408",
@@ -294,7 +295,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-416",
-        "f3856d3525"
+        "36fb79b6d3"
       ],
       [
         "EN-A2-U01-417",
@@ -310,11 +311,11 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-421",
-        "daac966483"
+        "3ab4ca0daa"
       ],
       [
         "EN-A2-U01-422",
-        "601480272b"
+        "178aa6f583"
       ],
       [
         "EN-A2-U01-822",
@@ -378,7 +379,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-436",
-        "9d575746f9"
+        "6e8e565f2a"
       ],
       [
         "EN-A2-U01-440",
@@ -390,7 +391,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-827",
-        "0ce2545a16"
+        "143c82e8d7"
       ],
       [
         "EN-A2-U01-441",
@@ -402,7 +403,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-443",
-        "3e6058925f"
+        "cbe9e45ab3"
       ],
       [
         "EN-A2-U01-444",
@@ -438,7 +439,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-455",
-        "dd7befcd20"
+        "326932bd25"
       ],
       [
         "EN-A2-U01-457",
@@ -474,7 +475,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-464",
-        "526d294d9e"
+        "9171215314"
       ],
       [
         "EN-A2-U01-467",
@@ -494,7 +495,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-834",
-        "1ea3de9792"
+        "bde174561c"
       ],
       [
         "EN-A2-U01-833",
@@ -507,12 +508,20 @@ const APP_CONFIG = {
     ],
     "m": [
       [
+        "EN-A2-U01-R102",
+        "eb2db3d566"
+      ],
+      [
+        "EN-A2-U01-R104",
+        "5fd3d8e57d"
+      ],
+      [
         "EN-A2-U01-001",
         "18ecec2e4a"
       ],
       [
         "EN-A2-U01-P01",
-        "a67ba687f8"
+        "326b88901e"
       ],
       [
         "EN-A2-U01-P02",
@@ -528,7 +537,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-P03",
-        "dc7cc0a11b"
+        "208f5e7384"
       ],
       [
         "EN-A2-U01-004",
@@ -541,6 +550,10 @@ const APP_CONFIG = {
       [
         "EN-A2-U01-006",
         "cb638d267a"
+      ],
+      [
+        "EN-A2-U01-R203",
+        "769ab8a178"
       ],
       [
         "EN-A2-U01-007",
@@ -591,6 +604,10 @@ const APP_CONFIG = {
         "e05ea2e81c"
       ],
       [
+        "EN-A2-U01-R303",
+        "cc14f7383c"
+      ],
+      [
         "EN-A2-U01-016",
         "36991a77a3"
       ],
@@ -639,6 +656,14 @@ const APP_CONFIG = {
         "f8846d46a2"
       ],
       [
+        "EN-A2-U01-R402",
+        "2cf8a89621"
+      ],
+      [
+        "EN-A2-U01-R404",
+        "f16fb3d642"
+      ],
+      [
         "EN-A2-U01-026",
         "8ff5b49ba2"
       ],
@@ -664,11 +689,19 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-P12",
-        "01cc281447"
+        "5e195603e7"
+      ],
+      [
+        "EN-A2-U01-032",
+        "b1bec0dff5"
       ],
       [
         "EN-A2-U01-033",
         "6b6c76af2d"
+      ],
+      [
+        "EN-A2-U01-R503",
+        "0098c9f65d"
       ],
       [
         "EN-A2-U01-035",
@@ -681,6 +714,14 @@ const APP_CONFIG = {
       [
         "EN-A2-U01-723",
         "b3b787b301"
+      ],
+      [
+        "EN-A2-U01-037",
+        "c89ecfd529"
+      ],
+      [
+        "EN-A2-U01-038",
+        "b48879d625"
       ],
       [
         "EN-A2-U01-807",
@@ -705,6 +746,10 @@ const APP_CONFIG = {
       [
         "EN-A2-U01-777",
         "ae3b15d3e9"
+      ],
+      [
+        "EN-A2-U01-R603",
+        "9d94f8dd74"
       ],
       [
         "EN-A2-U01-044",
@@ -732,7 +777,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-P18",
-        "12b445332b"
+        "6dcf195cce"
       ],
       [
         "EN-A2-U01-052",
@@ -749,6 +794,14 @@ const APP_CONFIG = {
       [
         "EN-A2-U01-901",
         "291afe38d3"
+      ],
+      [
+        "EN-A2-U01-R702",
+        "67cc9702fa"
+      ],
+      [
+        "EN-A2-U01-R704",
+        "bc7eeccc68"
       ],
       [
         "EN-A2-U01-054",
@@ -783,6 +836,10 @@ const APP_CONFIG = {
         "a73ab01e04"
       ],
       [
+        "EN-A2-U01-P21",
+        "88e1e8a97b"
+      ],
+      [
         "EN-A2-U01-062",
         "9970270d1d"
       ],
@@ -793,6 +850,10 @@ const APP_CONFIG = {
       [
         "EN-A2-U01-910",
         "9e53319e11"
+      ],
+      [
+        "EN-A2-U01-R803",
+        "3c2953e471"
       ],
       [
         "EN-A2-U01-064",
@@ -816,7 +877,7 @@ const APP_CONFIG = {
       ],
       [
         "EN-A2-U01-P24",
-        "80f7d0944c"
+        "180c84c354"
       ],
       [
         "EN-A2-U01-073",
@@ -825,6 +886,10 @@ const APP_CONFIG = {
       [
         "EN-A2-U01-984",
         "b657da0023"
+      ],
+      [
+        "EN-A2-U01-P36",
+        "36eb80cbaf"
       ]
     ],
     "q": 16
@@ -5481,7 +5546,15 @@ const EXERCISES_M0 = [
         "What does Marshall need? → One more test. He needs a person.",
         "Who can be the person? → Opinión libre. (La solución viene en la siguiente pantalla: dejarlo adivinar.)"
       ],
-      "modelo": "Solo para el profe: el alumno todavía no leyó la solución. Que proponga ideas antes de seguir. Este texto usa tercera persona (thinks, sees, does not agree): es exposición incidental, no un objetivo de L1 ni se evalúa. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (preguntas del texto, negación, tercera persona: se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar."
+      "modelo": "Solo para el profe: el alumno todavía no leyó la solución. Que proponga ideas antes de seguir. Este texto usa tercera persona (thinks, sees, does not agree): es exposición incidental, no un objetivo de L1 ni se evalúa. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (preguntas del texto, negación, tercera persona: se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "ayudaMolde": [
+        "A …",
+        "Maybe …"
+      ],
+      "ayudaModelo": [
+        "One more test.",
+        "Maybe a doctor."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -5595,7 +5668,15 @@ const EXERCISES_M0 = [
         "What happens after five days? → He feels sick every morning and he throws up.",
         "Do the other doctors listen at the end? → Yes, slowly. In 2005 he wins the Nobel Prize."
       ],
-      "modelo": "Real y simplificado: Marshall tomó el cultivo en julio de 1984; tuvo gastritis (no una úlcera) y después tomó antibióticos. Ganó el Nobel con Robin Warren en 2005. Fuentes: Nobel, Wikipedia, Academia Australiana de Ciencias. NO es un experimento para imitar: es peligroso."
+      "modelo": "Real y simplificado: Marshall tomó el cultivo en julio de 1984; tuvo gastritis (no una úlcera) y después tomó antibióticos. Ganó el Nobel con Robin Warren en 2005. Fuentes: Nobel, Wikipedia, Academia Australiana de Ciencias. NO es un experimento para imitar: es peligroso.",
+      "ayudaMolde": [
+        "A glass of …",
+        "He feels sick every …",
+        "Yes, … / No, …"
+      ],
+      "ayudaModelo": [
+        "A glass of liquid with the bacteria."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -5882,7 +5963,79 @@ const EXERCISES_M0 = [
         "audio": _ASSET_DEDUP_9
       }
     ],
-    "modo": "clase"
+    "modo": "clase",
+    "paraProfe": {
+      "errores": [
+        {
+          "si": "Repite \"I have twelve years\"",
+          "hacer": "Volvé a la pantalla de comparación y pedile que diga cuál suena como en inglés."
+        },
+        {
+          "si": "Confunde at, in y to",
+          "hacer": "Quedate en la pantalla correspondiente y pedile que lea la frase de la ficha, sin explicar más."
+        }
+      ],
+      "pantallas": [
+        {
+          "preguntas": [
+            {
+              "q": "How old is Sam?",
+              "r": "Twelve."
+            },
+            {
+              "q": "What's your name?",
+              "r": "I'm … / My name is …"
+            }
+          ],
+          "pedile": [
+            "Que lea la ficha en voz alta.",
+            "Que se presente como Sam, con su nombre y su edad."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "How old are you?",
+              "r": "I'm … (su edad)."
+            }
+          ],
+          "pedile": [
+            "Que compare las dos frases y diga cuál suena como en inglés.",
+            "Si dice \"I have…\", pedile que lo diga como Sam."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where are you from?",
+              "r": "I'm from …"
+            },
+            {
+              "q": "Where do you live?",
+              "r": "I live in …"
+            }
+          ],
+          "pedile": [
+            "Que cambie el país y la ciudad de Sam por los suyos."
+          ]
+        },
+        {
+          "preguntas": [
+            {
+              "q": "Where do you go to school?",
+              "r": "I go to … School."
+            },
+            {
+              "q": "What grade are you in?",
+              "r": "I'm in … grade."
+            }
+          ],
+          "pedile": [
+            "Que diga las dos frases con sus propios datos."
+          ]
+        }
+      ]
+    }
   },
   {
     "status": "published",
@@ -5938,7 +6091,7 @@ const EXERCISES_M0 = [
       "errores": [
         {
           "si": "Dice \"I have twelve years\"",
-          "hacer": "Anotalo sin corregir. Pedile que diga la frase como Maya: \"I'm twelve\"."
+          "hacer": "Anotalo sin corregir. Pedile que la diga con I'm: \"I'm twelve\"."
         },
         {
           "si": "Se queda sin palabras",
@@ -8138,7 +8291,7 @@ const EXERCISES_M0 = [
       ],
       "temas": [
         "tus datos: nombre, edad, de dónde sos, dónde vivís",
-        "después, como Sam: 12 años, Australia, Perth, escuela San Martín"
+        "después, como Sam: 12 años, Australia, Perth, escuela Hill"
       ],
       "ayudaMolde": [
         "My name is …",
@@ -9576,7 +9729,15 @@ const EXERCISES_M0 = [
         "When does he feel sick? → Every morning.",
         "When do Marshall and Warren win the Nobel Prize? → In 2005."
       ],
-      "modelo": "Señalar en el texto las expresiones de tiempo (In July 1984, for five days, every morning, in 2005) y pedir que cuenten cuándo pasa cada cosa. Alcanzan las frases cortas; todavía no se les pide producirlas. Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar en el texto las expresiones de tiempo (In July 1984, for five days, every morning, in 2005) y pedir que cuenten cuándo pasa cada cosa. Alcanzan las frases cortas; todavía no se les pide producirlas. Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "In …",
+        "For … days.",
+        "Every …"
+      ],
+      "ayudaModelo": [
+        "In July 1984."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -9760,8 +9921,11 @@ const EXERCISES_M0 = [
         "block": "idea",
         "voz": "Mirá la mañana de Sam en el hospital.",
         "title": "La mañana de Sam",
-        "idea": "Para decir a qué hora hacés algo usás at.",
+        "idea": "Para decir a qué hora hacés algo usás at. Sam y Kim (inventados) son hijos de médicos: por eso pasan parte del día en el hospital.",
         "regla": "Para decir a qué hora hacés algo usás **at**.",
+        "notas": [
+          "Sam y Kim (inventados) son hijos de médicos: por eso pasan parte del día en el hospital."
+        ],
         "media": {
           "tipo": "hero",
           "img": _ASSET_DEDUP_10
@@ -13521,7 +13685,16 @@ const EXERCISES_M0 = [
         "What do you do every morning? → Frases cortas con I (por ejemplo: I get up at seven.).",
         "What don't you do in the morning? → I don't … (por ejemplo: I don't have breakfast.)."
       ],
-      "modelo": "Que cuenten su mañana con los moldes que ya usan (I get up…, I don't…). La opinión sobre la idea de Marshall puede ser en español. Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Que cuenten su mañana con moldes (I get up…, I don't…). «I don't» es un adelanto de esta lección: dárselo como molde. La opinión sobre la idea de Marshall puede ser en español. Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "A glass of …",
+        "I … every morning.",
+        "I don't …"
+      ],
+      "ayudaModelo": [
+        "I get up at seven.",
+        "I don't have breakfast."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -13649,10 +13822,10 @@ const EXERCISES_M0 = [
         "block": "idea",
         "voz": "Mirá un día de Kim en el hospital.",
         "title": "El día de Kim",
-        "idea": "Así cuenta Kim un día en el hospital. start = empezar · have lunch = almorzar · finish = terminar.",
+        "idea": "Así cuenta Kim un día en el hospital. start = empezar · have lunch = almorzar · finish = terminar · have dinner = cenar.",
         "regla": "Así cuenta Kim un día en el hospital.",
         "notas": [
-          "**start** = empezar · **have lunch** = almorzar · **finish** = terminar."
+          "**start** = empezar · **have lunch** = almorzar · **finish** = terminar · **have dinner** = cenar."
         ],
         "media": {
           "tipo": "hero",
@@ -14395,7 +14568,7 @@ const EXERCISES_M0 = [
           }
         ]
       },
-      "altExplanation": "Go es un verbo de acción: para negarlo hace falta una palabra de ayuda antes, no un no suelto."
+      "altExplanation": "Drink es un verbo de acción: para negarlo hace falta una palabra de ayuda antes, no un no suelto."
     },
     "modo": "clase",
     "ambientacion": "cuento",
@@ -14496,7 +14669,7 @@ const EXERCISES_M0 = [
       5
     ],
     "feedback": "¡Bien! Así dice Sam dónde almuerza.",
-    "feedbackWrong": "Revisá el orden: quién, qué hace y a qué hora.",
+    "feedbackWrong": "Revisá el orden: quién, qué hace y dónde.",
     "hint": "Empezá por quien habla.",
     "feedbackExtra": "I have lunch at the hospital. Primero quién, después qué hace y al final dónde.",
     "scaffold": {
@@ -16867,7 +17040,15 @@ const EXERCISES_M0 = [
         "What is the big difference? → The doctors also work with dead bodies.",
         "What is the problem? → More mothers die in the first clinic."
       ],
-      "modelo": "Dejar que formulen hipótesis; la pantalla 4 muestra la de Semmelweis. Este texto usa tercera persona (has, makes, goes): es exposición incidental; se enseña formalmente en L5 y no se evalúa en L4. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (preguntas del texto, negación, tercera persona: se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar."
+      "modelo": "Dejar que formulen hipótesis; la pantalla 4 muestra la de Semmelweis. Este texto usa tercera persona (has, makes, goes): es exposición incidental; se enseña formalmente en L5 y no se evalúa en L4. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (preguntas del texto, negación, tercera persona: se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "ayudaMolde": [
+        "In the … clinic.",
+        "The doctors also work with …",
+        "Maybe …"
+      ],
+      "ayudaModelo": [
+        "In the first clinic."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -16976,7 +17157,16 @@ const EXERCISES_M0 = [
         "What happens to the number of deaths? → It goes down a lot.",
         "Do the other doctors believe him? → Not at first."
       ],
-      "modelo": "Real y simplificado: Hospital General de Viena, mayo de 1847; la primera clínica tenía 2–3 veces más mortalidad que la segunda; abril de 1847 ≈ 18,3 %, junio ≈ 2,2 % (las cifras varían según la fuente); se aceptó después de su muerte. La historia no cuenta cómo terminó su vida. Fuentes: Science History Institute, Museum of Health Care, Wikipedia. Precisión histórica: en mayo de 1847 la regla era lavarse con una solución de cal clorada entre el trabajo en la sala de autopsias y el examen de las madres; después se extendió a cada examen."
+      "modelo": "Real y simplificado: Hospital General de Viena, mayo de 1847; la primera clínica tenía 2–3 veces más mortalidad que la segunda; abril de 1847 ≈ 18,3 %, junio ≈ 2,2 % (las cifras varían según la fuente); se aceptó después de su muerte. La historia no cuenta cómo terminó su vida. Fuentes: Science History Institute, Museum of Health Care, Wikipedia. Precisión histórica: en mayo de 1847 la regla era lavarse con una solución de cal clorada entre el trabajo en la sala de autopsias y el examen de las madres; después se extendió a cada examen.",
+      "ayudaMolde": [
+        "Wash your …",
+        "Only about … of every 100.",
+        "No, … / Later, …",
+        "I … my …"
+      ],
+      "ayudaModelo": [
+        "Wash your hands."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -19530,8 +19720,8 @@ const EXERCISES_M0 = [
     "tutor": "Usá los datos de Anna y hablá como si fueras ella.",
     "paraProfe": {
       "criterios": [
-        "Habla en primera persona como Sofia.",
-        "Usa los datos de Sofia, no los suyos.",
+        "Habla en primera persona como Anna.",
+        "Usa los datos de Anna, no los suyos.",
         "Registrá cada dato como solo, con pista o no."
       ],
       "objetivo": "Presentarse como otra persona y contar su mañana (variación de identidad, combinando lecciones 1 a 3).",
@@ -19553,7 +19743,7 @@ const EXERCISES_M0 = [
         "como Anna (inventada): 13 años, Austria, se levanta 6:45, no almuerza en el hospital"
       ],
       "ayudaMolde": [
-        "I'm Sofia. I'm …",
+        "I'm Anna. I'm …",
         "I get up at …",
         "I don't …"
       ],
@@ -19572,7 +19762,7 @@ const EXERCISES_M0 = [
         }
       ],
       "variaciones": [
-        "Que lo diga como Tom, con sus datos de la explicación."
+        "Que lo diga como otra persona inventada."
       ],
       "registra": "Una marca para el momento: solo / con ayuda / todavía no."
     },
@@ -19587,7 +19777,7 @@ const EXERCISES_M0 = [
     "role": "skill_check",
     "skill": "PROD_01",
     "difficulty": 3,
-    "question": "Escribí a qué hora empezás la escuela: 8:15.",
+    "question": "Escribí a qué hora empezás la escuela: las ocho y cuarto (con quarter).",
     "answer": "I start school at quarter past eight.",
     "acceptVariants": [
       "I start school at quarter past eight",
@@ -21563,7 +21753,16 @@ const EXERCISES_M0 = [
         "What does he make in May 1847? → A new rule.",
         "What does everyone wash before examining the mothers? → Their hands."
       ],
-      "modelo": "Señalar los verbos con -s de Semmelweis, he o it (sees, looks, has, makes, washes, works) y pedir que cuenten qué hace él. No explicar la regla: la explica la lección. Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar los verbos con -s de Semmelweis, he o it (sees, looks, has, makes, washes, works) y pedir que cuenten qué hace él. No explicar la regla: la explica la lección. Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "He sees a …",
+        "He looks for the …",
+        "He makes a new …",
+        "Their …"
+      ],
+      "ayudaModelo": [
+        "He sees a terrible problem."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -22069,7 +22268,7 @@ const EXERCISES_M0 = [
         "Que diga a qué hora desayuna alguien de su casa, con he o she."
       ],
       "decis": [
-        "Listen again. How does she have breakfast? Say it with me."
+        "Listen again. What time does she have breakfast? Say it with me."
       ]
     }
   },
@@ -22556,9 +22755,9 @@ const EXERCISES_M0 = [
     "vozEntrada": "watches",
     "audio": "../pdp-assets/6eaa4a34d92353f249f8040e9f87aa69.mp3",
     "options": [
-      "Suena como una «z».",
       "Suma una sílaba más.",
-      "Suena como una «s»."
+      "Suena como una «s».",
+      "Suena como una «z»."
     ],
     "correct": 0,
     "feedback": "¡Eso! Watches suena con una sílaba más al final.",
@@ -22621,7 +22820,7 @@ const EXERCISES_M0 = [
     "paraProfe": {
       "errores": [
         {
-          "si": "Pone plays con works",
+          "si": "Pone has con starts",
           "hacer": "Que diga las dos y apoye la mano en la garganta: /z/ vibra."
         }
       ],
@@ -23587,7 +23786,7 @@ const EXERCISES_M0 = [
         {
           "campo": "hora",
           "si": {
-            "hora": "in six"
+            "hora": "in five"
           },
           "texto": "«{hora}»: con una hora exacta se usa otra palabra."
         },
@@ -23922,7 +24121,7 @@ const EXERCISES_M0 = [
     "hint": "Empezá por quién es.",
     "feedbackExtra": "My brother Peter has dinner at seven. Quién (my brother Peter) + qué hace (has dinner) + at + la hora.",
     "scaffold": {
-      "altExplanation": "Primero va quién cuenta el día, después lo que hace y al final la hora con at."
+      "altExplanation": "Primero va quién lo hace, después lo que hace y al final la hora con at."
     },
     "modo": "clase",
     "ambientacion": "cuento",
@@ -24543,10 +24742,19 @@ const EXERCISES_M0 = [
       "criterios": [
         "Who works in the first clinic? → Doctors and students.",
         "Who works in the second clinic? → Midwives.",
-        "Where does someone in your family work? → My … works in/at … (por ejemplo: My mum works in a school.).",
+        "Where does someone in your family work? → My … works in/at … (por ejemplo: My mum works at a school.).",
         "What does he or she do? → El trabajo o una tarea (por ejemplo: She is a teacher. / She teaches children.)."
       ],
-      "modelo": "Que digan en qué trabaja alguien de su familia y qué hace, con los moldes de la lección. La opinión puede ser en español. «Midwives» = parteras (ya tiene su significado al toque). Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no quiere hablar de su familia, puede hablar de una persona conocida, un personaje o un trabajo imaginario. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Que digan en qué trabaja alguien de su familia y qué hace, con los moldes de la lección. La opinión puede ser en español. «Midwives» = parteras (ya tiene su significado al toque). Las preguntas con «does» son de comprensión: el alumno no tiene que producirlas todavía. Si no quiere hablar de su familia, puede hablar de una persona conocida, un personaje o un trabajo imaginario. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "… and … work in the first clinic.",
+        "My … works in/on/at …",
+        "He/She is a/an …"
+      ],
+      "ayudaModelo": [
+        "My mum works at a school.",
+        "She is a teacher."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -27558,7 +27766,7 @@ const EXERCISES_M0 = [
     "tutor": "Usá los datos de Otto: quién es, en qué trabaja, dónde y a qué hora se levanta.",
     "paraProfe": {
       "criterios": [
-        "Presenta a Pedro en tercera persona.",
+        "Presenta a Otto en tercera persona.",
         "Junta el trabajo (lección 6) con la rutina (lección 5).",
         "Registrá cada dato como solo, con pista o no."
       ],
@@ -28384,7 +28592,15 @@ const EXERCISES_M0 = [
         "What do the city leaders do? → They build a stage and bring musicians.",
         "What happens then? → More people start to dance."
       ],
-      "modelo": "Dejar que den su teoría antes de la siguiente pantalla (ahí aparecen las teorías de los historiadores). Texto de la lección 7. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (preguntas del texto, negación, tercera persona: se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar."
+      "modelo": "Dejar que den su teoría antes de la siguiente pantalla (ahí aparecen las teorías de los historiadores). Texto de la lección 7. Reglas de las lecturas: leer no es una prueba de velocidad; se espera comprensión del sentido, no dominio de estructuras que todavía no se enseñaron (preguntas del texto, negación, tercera persona: se comprenden, no se producen); esperá a que todos lleguen a la misma pantalla antes de conversar; si alguien se bloquea o faltó a una lectura anterior, modelá la oración o recuperá solo el contexto y seguí, sin penalizar.",
+      "ayudaMolde": [
+        "Yes, she can. / No, she can't …",
+        "They build a … and bring …",
+        "More people start to …"
+      ],
+      "ayudaModelo": [
+        "No, she can't stop."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -28477,7 +28693,16 @@ const EXERCISES_M0 = [
         "What do experts think today? → Some think the cause is stress and fear.",
         "Does anybody know for sure? → No. Nobody knows for sure."
       ],
-      "modelo": "Real y simplificado: las crónicas son escasas. El número de bailarines va de unos 50 a unos 400 según la fuente y no hay cifra segura de muertos, por eso la historia no dice cuántos murieron. La causa no está resuelta: «estrés y miedo» (histeria colectiva) es la explicación más citada hoy; la «comida en mal estado» es una teoría antigua muy discutida. Fuentes: Wikipedia, Public Domain Review."
+      "modelo": "Real y simplificado: las crónicas son escasas. El número de bailarines va de unos 50 a unos 400 según la fuente y no hay cifra segura de muertos, por eso la historia no dice cuántos murieron. La causa no está resuelta: «estrés y miedo» (histeria colectiva) es la explicación más citada hoy; la «comida en mal estado» es una teoría antigua muy discutida. Fuentes: Wikipedia, Public Domain Review.",
+      "ayudaMolde": [
+        "Maybe … people.",
+        "Some think the cause is …",
+        "Nobody …",
+        "I think it is …"
+      ],
+      "ayudaModelo": [
+        "Maybe four hundred people."
+      ]
     },
     "feedback": "Gracias por contar tu idea.",
     "modo": "clase"
@@ -28951,7 +29176,7 @@ const EXERCISES_M0 = [
     "hint": "Escuchá la última respuesta.",
     "feedbackExtra": "Does your brother dance? Yes, he does. = ¿Tu hermano baila? Sí. Con he, la respuesta corta usa does.",
     "scaffold": {
-      "altExplanation": "La pregunta sobre el hermano empieza con does; la respuesta corta repite esa misma palabra, en negativo."
+      "altExplanation": "La pregunta sobre el hermano empieza con does; la respuesta corta usa esa misma palabra."
     },
     "modo": "clase",
     "ambientacion": "cuento",
@@ -30783,11 +31008,12 @@ const EXERCISES_M0 = [
       "criterios": [
         "Pregunta por otra persona con does.",
         "Después de does, el verbo va sin -s.",
-        "Registrá cada pregunta como sola, con pista o no."
+        "Registrá cada pregunta como sola, con pista o no.",
+        "Elegí a esa persona vos: puede ser real o inventada (por ejemplo, un hijo)."
       ],
       "objetivo": "Preguntar por la rutina de otra persona (variación de persona en la pregunta).",
       "decis": [
-        "Ask me about my son's day."
+        "Ask me about someone in my family."
       ],
       "seguir": [
         "Contestale con datos de verdad: \"He gets up at seven.\""
@@ -31600,7 +31826,17 @@ const EXERCISES_M0 = [
         "What do you do every day? → I get up at … / I go to school at … (por ejemplo).",
         "What does someone in your family do? → My … gets up at … / He/She goes to work at … (por ejemplo)."
       ],
-      "modelo": "Señalar los verbos en tercera persona de la historia (goes, starts, dances) y pasar a la rutina de ellos y de alguien de su familia. Combina lo de la Unidad: yo + otra persona. Este bloque tiene solo dos lecturas: esta pausa combina detalle y conexión personal. Si no quiere hablar de su familia, puede hablar de una persona conocida, un personaje o un trabajo imaginario. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir."
+      "modelo": "Señalar los verbos en tercera persona de la historia (goes, starts, dances) y pasar a la rutina de ellos y de alguien de su familia. Combina lo de la Unidad: yo + otra persona. Este bloque tiene solo dos lecturas: esta pausa combina detalle y conexión personal. Si no quiere hablar de su familia, puede hablar de una persona conocida, un personaje o un trabajo imaginario. Si no responde: repetí la pregunta, señalá la oración del texto, ofrecé el comienzo de la respuesta y aceptá una respuesta más corta antes de dar el modelo. Si sigue sin responder después del modelo, confirmá el sentido con una opción simple (¿A o B?) y seguí sin insistir.",
+      "ayudaMolde": [
+        "She goes into the … and starts to …",
+        "The doctors don't know …",
+        "I get up at …",
+        "My … gets up at …"
+      ],
+      "ayudaModelo": [
+        "I get up at seven.",
+        "My mum gets up at six."
+      ]
     },
     "feedback": "Gracias por contar tu idea."
   },
@@ -31703,8 +31939,8 @@ const EXERCISES_M0 = [
         "block": "idea",
         "voz": "El sábado es distinto.",
         "title": "El sábado es distinto",
-        "idea": "El sábado es distinto. On Saturday I get up at nine. I don't go to school. Con he y she: Greta doesn't go to school. Saturday = sábado.",
-        "regla": "El sábado es distinto.",
+        "idea": "El sábado es distinto. Con he y she se niega con doesn't. On Saturday I get up at nine. I don't go to school. Greta doesn't go to school. Saturday = sábado.",
+        "regla": "El sábado es distinto. Con **he** y **she** se niega con **doesn't**.",
         "fichas": [
           {
             "en": "On Saturday I get up at nine.",
@@ -31712,11 +31948,14 @@ const EXERCISES_M0 = [
           },
           {
             "en": "I don't go to school.",
-            "rotulo": "EN INGLÉS"
+            "rotulo": "CON I"
+          },
+          {
+            "en": "Greta doesn't go to school.",
+            "rotulo": "CON HE / SHE"
           }
         ],
         "notas": [
-          "Con he y she: Greta doesn't go to school.",
           "Saturday = sábado."
         ],
         "media": {
@@ -31724,6 +31963,25 @@ const EXERCISES_M0 = [
           "img": _ASSET_DEDUP_120
         },
         "audio": _ASSET_DEDUP_119
+      },
+      {
+        "proposito": "ensenanza",
+        "block": "compare",
+        "voz": "Fijate cómo se niega con he y she.",
+        "correcto": {
+          "titulo": "✓ Así sí",
+          "items": [
+            "Greta doesn't go to school."
+          ]
+        },
+        "incorrecto": {
+          "titulo": "✗ Así no",
+          "items": [
+            "Greta don't go to school.",
+            "Greta doesn't goes to school."
+          ]
+        },
+        "audio": "../pdp-assets/e2e45e6f73c5d6065f3e7d04c1d59a22.mp3"
       }
     ],
     "modo": "clase",
@@ -32807,7 +33065,7 @@ const EXERCISES_M0 = [
     "scaffold": {
       "altExplanation": "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra."
     },
-    "feedbackExtra": "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase.",
+    "feedbackExtra": "Fijate de quién habla: yo (sin -s) o él (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase.",
     "mundo": {
       "id": "mundo-clase-cuerdas-greta-l8",
       "tipo": "cuerdas",
@@ -32868,7 +33126,7 @@ const EXERCISES_M0 = [
       },
       "ayudas": [
         "Cada uno tiene una sola cuerda. Si una quedó en ámbar, esa unión no coincide: soltala tocando su extremo y probá con otra.",
-        "Fijate de quién habla: yo (sin -s) o ella (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
+        "Fijate de quién habla: yo (sin -s) o él (get + s). Y si dice un día en especial, como el sábado, esa palabra va en la frase."
       ],
       "demo": {
         "error": {
@@ -34035,7 +34293,7 @@ const EXERCISES_M0 = [
     "tutor": "Usá los datos de Hans y hablá de él.",
     "paraProfe": {
       "criterios": [
-        "Cuenta el sábado de Tom en tercera persona.",
+        "Cuenta el sábado de Hans en tercera persona.",
         "Usa la -s y doesn't.",
         "Registrá cada dato como solo, con pista o no."
       ],
@@ -34058,7 +34316,7 @@ const EXERCISES_M0 = [
         "Hans (inventado): sábado, se levanta 9, desayuna 10, no va a la escuela"
       ],
       "ayudaMolde": [
-        "On Saturday Tom …",
+        "On Saturday Hans …",
         "He has … at …",
         "He doesn't …"
       ],
@@ -34073,7 +34331,7 @@ const EXERCISES_M0 = [
         },
         {
           "si": "Vuelve a su propio sábado",
-          "hacer": "Señalale los temas de Tom."
+          "hacer": "Señalale los temas de Hans."
         }
       ],
       "variaciones": [
@@ -35138,11 +35396,12 @@ const EXERCISES_M0 = [
       "criterios": [
         "Hace dos preguntas con does.",
         "El verbo va sin -s después de does.",
-        "Solo / con ayuda / todavía no."
+        "Solo / con ayuda / todavía no.",
+        "Elegí a esa persona vos: puede ser real o inventada (por ejemplo, una hermana)."
       ],
       "objetivo": "Preguntar por otra persona (lección 7), combinado con trabajos (lección 6).",
       "decis": [
-        "Ask me about my sister."
+        "Ask me about someone in my family."
       ],
       "esperas": [
         "What time does your sister get up?",
