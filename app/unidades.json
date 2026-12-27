@@ -55,6 +55,17 @@
       "total": 205,
       "icono": "pdp-assets/e1a38d81ce3c7f246d2cbd0fd851bdd5.png",
       "para": "director"
+    },
+    {
+      "id": "matematica",
+      "pagina": "ensayo/matematica.html",
+      "titulo": "Matemática",
+      "materia": "Matemática",
+      "descripcion": "Matemática: 216 temas, de la primera suma al CBC, con cuatro pieles (prueba).",
+      "claveApp": "pdp_Matemática",
+      "total": 1982,
+      "icono": "pdp-assets/1dc9b037c568068609add82a3d85fea5.webp",
+      "para": "director"
     }
   ]
 }
