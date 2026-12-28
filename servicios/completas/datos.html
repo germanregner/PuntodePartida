@@ -1,0 +1,1245 @@
+<!DOCTYPE html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Formación en datos y procesos. Datos inventados</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+/* Concepto: cuaderno de laboratorio. Fondo frío, tinta azul-verdosa, un solo acento turquesa.
+   Móvil primero: encabezado fijo con avance, cinco pestañas abajo, todo se usa con el pulgar. */
+:root{
+  --bg:#F2F5F6; --surface:#FFFFFF; --ink:#12262B; --muted:#52666B; --line:#D3DDE0;
+  --accent:#0E7C86; --accent-ink:#FFFFFF; --accent-soft:#DCEFF1;
+  --ok:#1B7F4B; --ok-soft:#DFF3E8; --bad:#B3341F; --bad-soft:#FBE5E0; --code:#E8EFF1;
+  --f-display:'Space Grotesk',system-ui,sans-serif; --f-body:'Inter',system-ui,sans-serif; --f-mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D191C; --surface:#152529; --ink:#E5EEF0; --muted:#9BB0B5; --line:#284046;
+    --accent:#4CC3CD; --accent-ink:#06262A; --accent-soft:#17373C;
+    --ok:#5FD08F; --ok-soft:#14342A; --bad:#FF907A; --bad-soft:#3A201B; --code:#102126; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D191C; --surface:#152529; --ink:#E5EEF0; --muted:#9BB0B5; --line:#284046;
+  --accent:#4CC3CD; --accent-ink:#06262A; --accent-soft:#17373C;
+  --ok:#5FD08F; --ok-soft:#14342A; --bad:#FF907A; --bad-soft:#3A201B; --code:#102126; color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  padding-block:0 84px;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.wrap{max-width:720px;margin:0 auto}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;line-height:1.2}
+p{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Encabezado */
+.top{position:static;z-index:20;background:var(--bg);padding:12px 0 10px;border-bottom:1px solid var(--line)}
+.top h1{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.top .sub{color:var(--muted);font-size:12.5px;margin-top:1px}
+.prog{display:flex;gap:14px;margin-top:9px}
+.prog>div{flex:1;min-width:0}
+.prog .lab{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);letter-spacing:.02em;text-transform:uppercase;margin-bottom:4px}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .3s}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+/* Pestañas inferiores */
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--surface);border-top:1px solid var(--line);
+  display:flex;padding:6px max(6px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px));gap:4px}
+.tabs button{flex:1;min-width:0;min-height:48px;border:0;background:transparent;border-radius:10px;font-weight:600;font-size:12.5px;color:var(--muted);cursor:pointer;padding:0 2px}
+.tabs button[aria-selected="true"]{background:var(--accent-soft);color:var(--accent)}
+
+/* Bloques comunes */
+section.v{padding-top:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.nota{background:var(--accent-soft);border-radius:12px;padding:12px 14px;font-size:14px}
+.nota b{font-family:var(--f-display)}
+.eyebrow{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.gap{display:flex;flex-direction:column;gap:12px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:600;cursor:pointer;font-size:14px}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn[disabled]{opacity:.5;cursor:default}
+.tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px;background:var(--code);color:var(--muted)}
+.fila{display:flex;gap:8px;flex-wrap:wrap}
+.pie{color:var(--muted);font-size:12.5px;margin-top:22px}
+
+/* Malla */
+.ciclo{margin-top:22px}
+.ciclo h2{font-size:17px;font-weight:700}
+.ciclo .dur{color:var(--muted);font-size:13px;margin:2px 0 10px}
+details.mat{background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-top:8px}
+details.mat summary{list-style:none;cursor:pointer;display:flex;gap:12px;align-items:center;padding:12px 14px;min-height:56px}
+details.mat summary::-webkit-details-marker{display:none}
+.num{flex:0 0 30px;height:30px;border-radius:8px;background:var(--code);display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:14px}
+details.mat.hecha .num{background:var(--ok);color:#fff}
+.mat .tit{font-weight:600;line-height:1.3;min-width:0}
+.mat .tem{color:var(--muted);font-size:13px;font-weight:400}
+.mat .cuerpo{padding:2px 16px 14px 56px;display:flex;flex-direction:column;gap:8px;font-size:14px;margin:0}
+.mat .cuerpo dt{font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.mat .cuerpo dd{margin:0}
+.chk{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600;cursor:pointer}
+.chk input{width:22px;height:22px;accent-color:var(--accent);flex:0 0 auto}
+
+/* Oficio */
+.paso{display:flex;gap:12px;align-items:flex-start}
+.paso .n{flex:0 0 28px;height:28px;border-radius:8px;background:var(--code);display:grid;place-items:center;font-family:var(--f-display);font-weight:700;font-size:13px}
+.paso h3{font-size:15.5px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.paso p{font-size:14px;margin-top:3px}
+.quien{font-family:var(--f-body);font-size:11px;font-weight:600;letter-spacing:.03em;padding:2px 8px;border-radius:999px}
+.quien.persona{background:var(--accent-soft);color:var(--accent)}
+.quien.ia{background:var(--code);color:var(--muted)}
+.quien.mixto{background:var(--ok-soft);color:var(--ok)}
+.det{border-top:1px solid var(--line)}
+.det summary{cursor:pointer;font-weight:600;font-family:var(--f-display);min-height:48px;display:flex;align-items:center;font-size:15.5px}
+.det > :not(summary){font-size:14px;margin-top:6px}
+.det > :last-child{margin-bottom:12px}
+.det code{font-family:var(--f-mono);font-size:13px;background:var(--code);padding:1px 5px;border-radius:5px}
+.det pre{font-family:var(--f-mono);font-size:12.5px;background:var(--code);padding:10px 12px;border-radius:8px;overflow-x:auto;white-space:pre;line-height:1.5}
+.lista{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+
+/* Glosario */
+.buscar{width:100%;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 14px;font:inherit}
+.cats{display:flex;gap:6px;overflow-x:auto;padding:10px 0 4px;scrollbar-width:none}
+.cats button{flex:0 0 auto;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600;cursor:pointer}
+.cats button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:8px}
+.term h3{font-size:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.term p{font-size:14px;margin-top:4px}
+.term .ej{color:var(--muted);font-size:13.5px}
+.vacio{color:var(--muted);text-align:center;padding:28px 0}
+
+/* Hoy */
+.hoy h2{font-size:19px}
+.rep{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.rep .q{font-family:var(--f-display);font-size:18px;font-weight:700;margin:4px 0 10px}
+.rep .resp{font-size:14.5px;margin-bottom:10px}
+.rep .resp .ej{color:var(--muted);font-size:13.5px;margin-top:4px}
+.puntos{display:flex;gap:6px}
+.puntos i{width:22px;height:6px;border-radius:3px;background:var(--line)}
+.puntos i.on{background:var(--accent)}
+
+/* Práctica */
+.sub-nav{display:flex;gap:6px;flex-wrap:wrap;padding-bottom:2px}
+.conx{display:flex;gap:6px;flex-wrap:wrap}
+.conx button{flex:1 1 30%;min-height:52px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600;cursor:pointer;line-height:1.3;color:var(--ink)}
+.conx button small{display:block;font-weight:400;color:var(--muted);font-size:11.5px}
+.conx button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.conx button[aria-pressed="true"] small{color:var(--accent-ink)}
+.conx button[disabled]{opacity:.5;cursor:default}
+.sub-nav button{flex:1 0 auto;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:600;font-size:13px;cursor:pointer;white-space:nowrap}
+.sub-nav button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.esq{font-family:var(--f-mono);font-size:12.5px;line-height:1.7;overflow-x:auto}
+.esq div{white-space:nowrap}
+.esq b{font-weight:500;color:var(--accent)}
+.nav{display:flex;gap:6px;flex-wrap:wrap;padding:2px 0 6px}
+.nav button[data-e="0"]{padding:0 14px}
+.tbls{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:8px}
+.tbl{min-width:0;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--surface)}
+.tbl h3{font-family:var(--f-mono);font-size:14px;font-weight:600;color:var(--accent);margin-bottom:2px}
+.tbl p{font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.tbl .cols{font-family:var(--f-mono);font-size:12.5px;line-height:1.7;overflow-x:auto}
+.tbl .cols div{white-space:nowrap}
+.tbl .cols i{color:var(--muted);font-style:normal}
+.ejemplos{display:grid;gap:8px;margin-top:10px}
+.ejemplos button{display:block;width:100%;text-align:left;min-height:48px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.ejemplos code{display:block;font-family:var(--f-mono);font-size:13px;color:var(--accent)}
+.ejemplos span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.sug{display:flex;gap:6px;flex-wrap:wrap;padding:0 0 8px;min-height:48px;align-content:flex-start}
+.sug button{min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--accent);background:var(--surface);font-family:var(--f-mono);font-size:13px;color:var(--ink);cursor:pointer}
+.sug button small{font-family:var(--f-body);font-size:11px;color:var(--muted);margin-left:6px}
+.nav button{flex:0 0 auto;min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-weight:700;font-family:var(--f-display);cursor:pointer}
+.nav button[aria-current="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.nav button.ok{background:var(--ok-soft);color:var(--ok);border-color:var(--ok)}
+.consigna{font-size:16px;font-weight:500}
+.pedido{font-size:14px;color:var(--muted);margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips .tag{font-family:var(--f-mono)}
+.ayuda{font-size:14px;border-left:3px solid var(--accent);padding:4px 0 4px 12px}
+.porque{border-top:1px solid var(--line);padding-top:8px;font-size:14px}
+.porque summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+.porque p{padding:2px 0 6px}
+pre.sol{margin:0;font-family:var(--f-mono);font-size:13px;background:var(--code);border-radius:8px;padding:10px 12px;overflow-x:auto;white-space:pre-wrap;word-break:break-word}
+textarea#ed,textarea#ed2{width:100%;min-height:104px;resize:vertical;font-family:var(--f-mono);font-size:15px;line-height:1.5;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:10px 12px}
+.atajos{display:flex;gap:6px;overflow-x:auto;padding:8px 0;scrollbar-width:none}
+.resumen{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:44px;justify-content:center}
+.resumen::-webkit-details-marker,.ayudabox>summary::-webkit-details-marker{display:none}
+.resumen b{font-family:var(--f-display);font-size:16px}
+.resumen small,.ayudabox>summary small{font-size:12px;color:var(--muted);font-weight:400}
+.resumen::after,.ayudabox>summary::after{content:"+";position:absolute;right:16px;font-size:20px;color:var(--accent)}
+#barra #sug,#barra #atajos{display:contents}
+/* Modo escribir: con el teclado abierto, consigna arriba, cuadro al medio, atajos y botones pegados al teclado */
+body.kb #trabajo{position:fixed;left:0;right:0;top:var(--vt,0px);height:var(--vh,100%);z-index:35;background:var(--bg);padding:8px 16px;gap:6px;overflow:hidden;box-sizing:border-box}
+body.kb #ejcard{flex:0 1 auto;min-height:0;overflow:auto;padding:10px 14px}
+body.kb #editor{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+body.kb textarea#ed{flex:1 1 auto;min-height:48px;resize:none}
+body.kb #editor .eyebrow{display:none}
+body.kb #barra{padding:6px 0}
+body.kb #acciones{flex-wrap:nowrap}
+body.kb #acciones .btn{min-height:44px;padding:0 14px}
+#barra .sug button{border-color:var(--accent);background:var(--surface)}
+#ejcard{scroll-margin-top:8px}
+details.card,details.libre{position:relative}
+#res{scroll-margin-top:16px}
+.tabs{transition:transform .2s ease}
+body.ocu .tabs,body.tecl .tabs{transform:translateY(110%)}
+@media (prefers-reduced-motion:reduce){.tabs{transition:none}}
+.chipsfila{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px}
+.chipsfila .chips{margin:0;flex:1;min-width:0}
+.ayudabtn{flex:0 0 auto;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--accent);background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:13px;cursor:pointer;box-shadow:0 0 14px color-mix(in srgb,var(--accent) 40%,transparent)}
+.ayudabtn[aria-expanded="true"]{background:var(--accent);color:var(--surface)}
+.ayudabtn span{display:inline-grid;place-items:center;width:18px;height:18px;margin-right:4px;border-radius:50%;border:1.5px solid currentColor;font-size:12px;line-height:1}
+.ayudabox{position:relative;border:1px dashed var(--line);border-radius:12px;padding:0 14px 10px;background:transparent}
+.ayudabox>summary{list-style:none;cursor:pointer;min-height:48px;display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--muted)}
+.ayudabox[open]{border-style:solid;background:var(--surface)}
+details[open]>.resumen::after,.ayudabox[open]>summary::after{content:"–"}
+#serie button.on{border-color:var(--accent,#4dc7d0);font-weight:600}
+.atajos button{flex:0 0 auto;min-height:40px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--code);font-family:var(--f-mono);font-size:13px;cursor:pointer}
+.veredicto{border-radius:10px;padding:10px 12px;font-size:14px}
+.veredicto.ok{background:var(--ok-soft);color:var(--ok)}
+.veredicto.mal{background:var(--bad-soft);color:var(--bad)}
+.veredicto.info{background:var(--accent-soft)}
+.veredicto b{display:block;font-family:var(--f-display);font-size:15px}
+.tabla{overflow:auto;max-width:100%;border:1px solid var(--line);border-radius:10px;background:var(--surface);max-height:340px}
+table{border-collapse:collapse;font-size:13px;width:100%}
+th,td{padding:6px 10px;text-align:left;white-space:nowrap;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--code);font-family:var(--f-mono);font-weight:500}
+td{font-variant-numeric:tabular-nums}
+.graf{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.g-fila{display:grid;grid-template-columns:minmax(52px,28%) 1fr auto;gap:10px;align-items:center;font-size:13px}
+.g-et{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.g-barra{height:14px;border-radius:4px;background:var(--code);overflow:hidden}
+.g-barra i{display:block;height:100%;background:var(--accent);border-radius:4px}
+.g-val{font-variant-numeric:tabular-nums;font-weight:600}
+.ops{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.op{text-align:left;min-height:52px;padding:10px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);font-size:14px;cursor:pointer;line-height:1.4}
+.op.ok{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.op.mal{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.pq{display:flex;gap:12px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px;cursor:pointer;min-height:52px}
+.pq input{width:22px;height:22px;margin-top:1px;accent-color:var(--accent);flex:0 0 auto}
+.pq.ok{background:var(--ok-soft);border-color:var(--ok)}
+.pq.mal{background:var(--bad-soft);border-color:var(--bad)}
+.pq .why{display:block;font-size:13px;margin-top:3px;color:var(--muted)}
+.pq.ok .why{color:var(--ok)}.pq.mal .why{color:var(--bad)}
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <h1>Formación en Procesos de Salud</h1>
+    <p class="sub">Cada tema se explica desde una tarea de trabajo real. Datos inventados.</p>
+    <div class="prog">
+      <div><div class="lab"><span>Materias</span><span id="pm">0 / 16</span></div><div class="bar"><i id="bm"></i></div></div>
+      <div><div class="lab"><span>Práctica</span><span id="pe">0 / 18</span></div><div class="bar"><i id="be"></i></div></div>
+    </div>
+  </header>
+
+  <!-- HOY -->
+  <section class="v hoy" id="v-hoy">
+    <div class="gap">
+      <div class="card gap">
+        <div>
+          <p class="eyebrow">Sesión de hoy · unos 15 minutos</p>
+          <h2 style="margin-top:4px">1. Repaso</h2>
+        </div>
+        <div id="repaso"></div>
+      </div>
+      <div class="card gap">
+        <h2>2. Tu próximo pedido</h2>
+        <div id="proximo"></div>
+      </div>
+      <div class="nota" id="reg">Conectando con el registro…</div>
+    </div>
+  </section>
+
+  <!-- MALLA -->
+  <section class="v" id="v-malla" hidden>
+    <div class="nota"><b>Cómo se usa.</b> Abrí una materia: vas a ver la tarea de trabajo que la necesita, por qué hace falta y qué hace una IA frente a lo que te queda a vos. Marcala cuando tengas hecha la pieza de portafolio. <b>Camas</b> es el módulo 0: su circuito y sus datos inventados son el primer caso de práctica.</div>
+    <div id="malla"></div>
+    <p class="pie">Duración estimada: 12 a 15 meses con 5 o 6 horas por semana. Es una estimación, no un dato medido. Esta malla no es una carrera acreditada: da un portafolio y un vocabulario sólido.</p>
+  </section>
+
+  <!-- OFICIO -->
+  <section class="v" id="v-oficio" hidden>
+    <div class="gap">
+      <div class="nota"><b>El eje de la formación.</b> Para cada tema: qué tarea de trabajo lo necesita y por qué no alcanza con pedirle el resultado a una IA. Lo que sigue es un esquema general de cómo suele funcionar el trabajo en un área de sistemas o de procesos. Cada institución se organiza distinto.</div>
+
+      <div class="card gap">
+        <h2 style="font-size:18px">Una tarea real, de punta a punta</h2>
+        <div class="paso"><span class="n">1</span><div><h3>Llega el pedido <span class="quien persona">Persona</span></h3><p>La jefatura de un servicio dice: «Necesito saber por qué se demoran las altas de noche». Casi nunca llega bien formulado.</p></div></div>
+        <div class="paso"><span class="n">2</span><div><h3>Entender qué piden de verdad <span class="quien persona">Persona</span></h3><p>¿Demora desde cuándo hasta cuándo? ¿Qué período? ¿Qué se excluye? ¿Para qué lo van a usar? Dos personas pueden pedir lo mismo y necesitar cosas distintas.</p></div></div>
+        <div class="paso"><span class="n">3</span><div><h3>Conseguir los datos <span class="quien persona">Persona</span></h3><p>Pedir a Sistemas una exportación o un acceso de solo lectura, con autorización y cuidando la privacidad. Una IA no tiene ni debe tener acceso libre a datos de pacientes.</p></div></div>
+        <div class="paso"><span class="n">4</span><div><h3>Armar la consulta o la planilla <span class="quien ia">La IA ayuda mucho</span></h3><p>Acá una IA acelera: escribe la consulta, las fórmulas o el gráfico en segundos.</p></div></div>
+        <div class="paso"><span class="n">5</span><div><h3>Validar <span class="quien persona">Persona</span></h3><p>¿El total coincide con lo que dice el sistema? ¿Hay duplicados, fechas al revés, casos faltantes? Una consulta puede correr sin error y responder otra pregunta. Quien presenta el número responde por él.</p></div></div>
+        <div class="paso"><span class="n">6</span><div><h3>Interpretar y comunicar <span class="quien persona">Persona</span></h3><p>Qué significa, qué decisión sugiere, a quién se lo decís, con qué palabras y en qué reunión.</p></div></div>
+        <div class="paso"><span class="n">7</span><div><h3>Seguimiento <span class="quien mixto">Mixto</span></h3><p>¿Mejoró después del cambio? Se repite todos los meses. Lo repetitivo se automatiza con ayuda de la IA, pero alguien revisa que siga siendo correcto.</p></div></div>
+      </div>
+
+      <div class="card gap">
+        <h2 style="font-size:18px">Por qué no lo hace una IA sola</h2>
+        <ul class="lista">
+          <li><b>No sabe qué estás preguntando en realidad.</b> Eso se averigua hablando con la gente.</li>
+          <li><b>No debería acceder sola a datos de pacientes.</b> Hay permisos, normas y responsables.</li>
+          <li><b>Puede equivocarse con seguridad.</b> Alguien tiene que revisar y responder por el resultado.</li>
+          <li><b>No conoce tu contexto.</b> Cómo se carga el dato, qué pasa a la noche, qué piensa el gremio.</li>
+          <li><b>Las decisiones son de personas.</b> Y los cambios se logran convenciendo, no calculando.</li>
+        </ul>
+        <p style="font-size:14px">Lo que sí hace la IA: escribe consultas y scripts, limpia planillas, grafica y redacta borradores. Eso te libera tiempo para lo que solo hace una persona. Por eso el valor está en saber <b>preguntar, validar, decidir y comunicar</b>.</p>
+      </div>
+
+      <div class="card gap">
+        <h2 style="font-size:18px">Cómo se reparte el trabajo en un área de sistemas</h2>
+        <p style="font-size:14px;color:var(--muted)">Esquema general. Cada institución se organiza distinto.</p>
+        <ul class="lista">
+          <li><b>Mesa de ayuda y soporte.</b> Resuelve lo del día a día: un usuario bloqueado, una impresora, un programa que no abre.</li>
+          <li><b>Infraestructura y bases de datos.</b> Servidores, redes, copias de seguridad y permisos.</li>
+          <li><b>Desarrollo e integraciones.</b> Programas a medida y conexiones entre sistemas.</li>
+          <li><b>Análisis de datos y tableros.</b> Informes e indicadores.</li>
+          <li><b>Referentes funcionales.</b> Gente que conoce un servicio (internación, laboratorio) y hace de puente con Sistemas.</li>
+        </ul>
+        <p style="font-size:14px"><b>Dónde encajás vos:</b> en el puente entre los servicios y Sistemas. Formulás bien los pedidos, validás los resultados y proponés mejoras. No hace falta que seas sistemista.</p>
+        <p style="font-size:14px"><b>Cómo llegan las tareas:</b> en general, una mezcla de rutina (informes, pedidos de los servicios, incidentes) y proyectos con plazo. Suelen registrarse en un sistema de pedidos con prioridad.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRÁCTICA -->
+  <section class="v" id="v-practica" hidden>
+    <div class="gap">
+      <div class="sub-nav" id="sub" role="group" aria-label="Tipo de práctica">
+        <button data-s="sql" aria-pressed="true">SQL</button>
+        <button data-s="casos" aria-pressed="false">Detectá el error</button>
+        <button data-s="pedidos" aria-pressed="false">Entender el pedido</button>
+        <button data-s="dos" aria-pressed="false">Dos sistemas</button>
+      </div>
+      <div id="motor" class="veredicto info">Cargando el motor SQL…</div>
+
+      <!-- SQL -->
+      <div id="p-sql" class="gap">
+        <details class="card" id="intro">
+          <summary class="resumen"><span class="eyebrow">Módulo 0 · Camas</span><b>SQL con datos del circuito de alta</b><small>Cómo se trabaja y las tablas · tocá para abrir</small></summary>
+          <div style="height:10px"></div>
+          <p style="font-size:14px">La tabla <b>altas</b> tiene 3 meses de altas inventadas (septiembre a noviembre de 2026): una fila por alta, con lo que tardó cada etapa. La idea es responder preguntas de gestión con una consulta.</p>
+          <p style="font-size:14px;margin-top:8px"><b>Cómo se trabaja acá:</b> cada ejercicio es un pedido de tu jefe. Conviene usar la pista y la solución solo después de intentarlo.</p>
+          <p style="font-size:14px;margin-top:8px"><b>Qué es una tabla:</b> una planilla como las de Excel, con filas y columnas. Estas dos viven dentro de la página y se ven al consultarlas. Las dos tablas son <b>altas</b> y <b>sectores</b>.</p>
+          <p style="font-size:14px;margin-top:8px"><b>La frase básica:</b> <code style="font-family:var(--f-mono)">SELECT</code> dice qué columnas querés ver y <code style="font-family:var(--f-mono)">FROM</code> dice de qué tabla. Ejemplo: <code style="font-family:var(--f-mono)">SELECT turno FROM altas</code>.</p>
+          <details open style="margin-top:10px"><summary style="cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center">Las tablas y sus columnas</summary>
+            <div class="tbls" id="esq"></div>
+          </details>
+        </details>
+        <div>
+          <p class="eyebrow" style="margin-bottom:6px">Ejercicios</p>
+          <div class="atajos" id="serie" role="group" aria-label="Serie de ejercicios"></div>
+          <div class="nav" id="nav"></div>
+        </div>
+        <div id="trabajoBox"><div id="trabajo" class="gap">
+        <div class="card gap" id="ejcard"></div>
+        <div id="editor">
+          <label for="ed" class="eyebrow">Tu consulta</label>
+          <textarea id="ed" aria-label="Tu consulta" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" placeholder="SELECT * FROM altas LIMIT 5;"></textarea>
+          <div class="atajos" id="barra"><div class="sug" id="sug" aria-live="polite"></div><div id="atajos"></div></div>
+          <div class="fila" id="acciones">
+            <button class="btn pri" id="run" disabled>Ejecutar</button>
+            <button class="btn" id="clr">Limpiar</button>
+            <button class="btn" id="rst">Restablecer datos</button>
+          </div>
+        </div>
+        </div></div>
+        <div id="res" class="gap"></div>      </div>
+
+      <!-- Detectá el error -->
+      <div id="p-casos" class="gap" hidden>
+        <div class="nota"><b>Detectá el error.</b> Un colega te pasa una consulta que corre sin errores. Tu trabajo es decidir si el resultado se puede informar. Esto es validar: lo que una IA no hace por vos.</div>
+        <div class="nav" id="nav-c"></div>
+        <div class="card gap" id="caso"></div>
+      </div>
+
+      <!-- Entender el pedido -->
+      <div id="p-pedidos" class="gap" hidden>
+        <div class="nota"><b>Entender el pedido.</b> Antes de tocar datos, hay que saber qué te están pidiendo. Marcá las preguntas que harías y revisá.</div>
+        <div class="nav" id="nav-p"></div>
+        <div class="card gap" id="pedido"></div>
+      </div>
+
+      <!-- Dos sistemas -->
+      <div id="p-dos" class="gap" hidden>
+        <div class="card">
+          <p class="eyebrow">Módulo 0 · Dos motores, dos números</p>
+          <h2 style="font-size:18px;margin:4px 0 6px">Los números no coinciden</h2>
+          <p class="pedido" style="margin-bottom:6px"><b>Tu jefa dice:</b> «Admisión informa 60 altas en octubre y Facturación 55. ¿Cuál está mal?»</p>
+          <p style="font-size:14px">Son dos sistemas inventados, cada uno con su propio motor. <b>No se pueden cruzar con una sola consulta.</b> Primero mirás cada uno por separado. Después exportás los datos de uno y los cargás en tu propia planilla de análisis, para compararlos.</p>
+          <p style="font-size:14px;margin-top:8px"><b>Antes de ejecutar, mirá a qué conexión apunta la consulta.</b> En el trabajo es un error clásico.</p>
+        </div>
+        <div><p class="eyebrow" style="margin-bottom:6px">Conexión</p><div class="conx" id="conx"></div></div>
+        <div class="nota" id="cxinfo"></div>
+        <div>
+          <label for="ed2" class="eyebrow">Tu consulta en esta conexión</label>
+          <textarea id="ed2" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" placeholder="SELECT COUNT(*) FROM altas_adm"></textarea>
+          <div class="fila" style="margin-top:8px"><button class="btn pri" id="run2" disabled>Ejecutar</button><button class="btn" id="clr2">Limpiar</button></div>
+        </div>
+        <div id="res2" class="gap"></div>
+        <div class="card gap" id="dosconcl"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GLOSARIO -->
+  <section class="v" id="v-glosario" hidden>
+    <label for="q" class="eyebrow">Buscar un término</label>
+    <input id="q" class="buscar" type="search" placeholder="Por ejemplo: SIPOC, JOIN, mediana" autocomplete="off">
+    <div class="cats" id="cats"></div>
+    <div id="terms"></div>
+  </section>
+</div>
+
+<nav class="tabs" role="tablist" aria-label="Secciones">
+  <button role="tab" data-t="practica" aria-selected="true">Práctica</button>
+  <button role="tab" data-t="hoy" aria-selected="false">Hoy</button>
+  <button role="tab" data-t="malla" aria-selected="false">Malla</button>
+  <button role="tab" data-t="oficio" aria-selected="false">Oficio</button>
+  <button role="tab" data-t="glosario" aria-selected="false">Glosario</button>
+</nav>
+
+<script>
+/* ---------- Contenido ---------- */
+const MALLA=[
+ {t:'Ciclo 0 · Fundamentos',d:'Unos 2 meses',m:[
+  {n:1,t:'Procesos y calidad',s:'SIPOC, diagrama de flujo, BPMN, indicadores',ej:'Camas: el circuito de alta, dibujado y medido',ent:'Mapa SIPOC y flujo del circuito de alta',d:'Celular'},
+  {n:2,t:'Excel y datos',s:'Tablas, fórmulas de fecha, Power Query',ej:'Exportación de tiempos de la demo de Camas',ent:'Hoja que limpia y resume la exportación',d:'PC'},
+  {n:3,t:'SQL I',s:'SELECT, filtros, agrupar, restar horas',ej:'Camas y consultorio ambulatorio',ent:'Nueve consultas resueltas (la práctica de esta página)',d:'Celular'}]},
+ {t:'Ciclo 1 · Datos',d:'Unos 3 meses',m:[
+  {n:4,t:'SQL II',s:'JOIN, subconsultas, funciones de ventana',ej:'Laboratorio: muestra, proceso, resultado',ent:'Consultas del laboratorio con varias tablas',d:'Celular'},
+  {n:5,t:'Estadística para procesos',s:'Mediana, percentiles, variabilidad, cartas de control',ej:'Esperas de diálisis y de laboratorio',ent:'Informe de esperas con mediana y percentil 90',d:'Celular'},
+  {n:6,t:'Visualización y Power BI',s:'Tableros que se entienden',ej:'Esperas por consultorio y franja horaria',ent:'Tablero de esperas',d:'PC'},
+  {n:7,t:'Diseño de bases y calidad de datos',s:'Tablas, claves, datos faltantes',ej:'Armar la base inventada del laboratorio',ent:'Modelo de tablas del laboratorio',d:'Celular'}]},
+ {t:'Ciclo 2 · El mundo de la salud',d:'Unos 3 meses',m:[
+  {n:8,t:'Sistemas de salud',s:'Historia clínica, HL7, FHIR, DICOM, interoperabilidad',ej:'Recorrido del paciente ambulatorio',ent:'Mapa del recorrido con los sistemas que intervienen',d:'Celular'},
+  {n:9,t:'Normativa y privacidad',s:'Protección de datos, historia clínica, anonimización',ej:'Cómo se anonimizan las maquetas',ent:'Ficha de anonimización',d:'Celular'},
+  {n:10,t:'Calidad en salud',s:'Indicadores, acreditación, seguridad del paciente, auditoría',ej:'Geriátrico: rondas y registros',ent:'Lista de indicadores y auditoría de rondas',d:'Celular'},
+  {n:11,t:'Nociones de TI',s:'Redes, permisos, ODBC, exportaciones',ej:'Qué es una conexión ODBC y para qué sirve',ent:'Glosario de TI con ejemplos propios',d:'Celular'}]},
+ {t:'Ciclo 3 · Mejora y gestión',d:'Unos 3 meses',m:[
+  {n:12,t:'Mejora de procesos',s:'Lean, PDCA, causa raíz, colas y capacidad',ej:'Diálisis: ocupación de sillones y turnos',ent:'Análisis de capacidad de un centro de diálisis',d:'Celular'},
+  {n:13,t:'Gestión del cambio',s:'Gremios, resistencias, piloto, comunicación',ej:'Una herramienta nueva que cuesta adoptar, tratada como caso',ent:'Caso con plan de piloto',d:'Celular'},
+  {n:14,t:'Automatización básica',s:'Python o PowerShell',ej:'De la exportación al informe, sin hacerlo a mano',ent:'Script que arma un informe desde una exportación',d:'PC'},
+  {n:15,t:'Casos de negocio',s:'Costo-beneficio y presentación a dirección',ej:'Cuánto vale reducir una espera',ent:'Presentación corta de un caso',d:'Celular'}]},
+ {t:'Ciclo 4 · Integración',d:'Unos 2 meses',m:[
+  {n:16,t:'Proyecto final',s:'Portafolio completo y una pieza nueva de punta a punta',ej:'Una institución a elección',ent:'Portafolio terminado y defensa ante un jurado',d:'Celular y PC'}]}
+];
+const EXTRA={
+ 1:{tl:"La jefatura pide: «Quiero entender por qué se demoran las camas después del alta».",pq:"Sin un mapa no sabés dónde medir ni a quién preguntar. Cada servicio ve solo su tramo.",ia:"La IA dibuja un diagrama prolijo, pero no sabe qué pasa de verdad entre servicios. Eso lo relevás vos hablando con la gente."},
+ 2:{tl:"Te mandan una exportación de 5.000 filas con datos sucios y piden un resumen para el comité del viernes.",pq:"Es el formato en que llegan casi todos los datos y en el que se presentan.",ia:"La IA arma fórmulas y pasos de Power Query en segundos. Vos decidís qué filas están mal (duplicados, fechas al revés) y verificás que el resumen cierre."},
+ 3:{tl:"«¿Cuánto tarda el chequeo de noche comparado con el de mañana?»",pq:"Para pedir bien los datos, entender lo que devuelve una consulta y notar cuando está mal.",ia:"La IA escribe la consulta. Si no sabés leerla, no podés saber si responde tu pregunta o una parecida: una consulta que corre sin error puede dar un número equivocado."},
+ 4:{tl:"Cruzar muestras, resultados y rechazos del laboratorio para ver dónde se pierde tiempo.",pq:"Los datos reales están repartidos en varias tablas, y un cruce mal hecho duplica filas.",ia:"La IA propone el cruce. Vos verificás que la cantidad de filas tenga sentido."},
+ 5:{tl:"El jefe dice «en promedio esperan 20 minutos» y los pacientes se quejan.",pq:"El promedio esconde los casos malos. Hay que mirar la mediana y el percentil 90.",ia:"La IA calcula todo. Elegir qué medida cuenta la verdad del proceso, y notar cuándo la muestra es chica, es criterio tuyo."},
+ 6:{tl:"Dirección quiere ver cada lunes las esperas por consultorio.",pq:"Un tablero que no habilita una decisión no se mira.",ia:"La IA arma los gráficos. Vos definís qué se muestra, con qué meta y qué decisión permite."},
+ 7:{tl:"Antes de medir hay que decidir qué hora se registra en cada paso del proceso.",pq:"Si el dato no se registra bien en origen, ningún análisis lo arregla.",ia:"La IA sugiere tablas. Solo vos sabés cómo se carga en la realidad: turnos, papel, quién se olvida."},
+ 8:{tl:"Querés medir el recorrido del paciente y los datos están en tres sistemas distintos.",pq:"Para pedirle algo a Sistemas tenés que hablar su vocabulario.",ia:"La IA explica los estándares. No conoce los sistemas de tu institución ni sus límites."},
+ 9:{tl:"Quieren un tablero con datos de pacientes y alguien pregunta quién puede verlo.",pq:"Un dato de salud mal usado es un problema legal y de confianza.",ia:"La IA puede equivocarse con una norma y no responde por el resultado. La responsabilidad es de la persona y de la institución. Verificá siempre con el área legal."},
+ 10:{tl:"Auditar si se cumplen las rondas en un geriátrico.",pq:"Es el idioma de la acreditación y del control.",ia:"La IA arma la lista de verificación. Quién audita, con qué independencia y qué se hace con un hallazgo lo decide el equipo."},
+ 11:{tl:"Pedirle a Sistemas un acceso de solo lectura a una base.",pq:"Saber qué pedir, cómo pedirlo y por qué el pedido es seguro.",ia:"La IA te explica los términos. Los permisos los da la institución y no se saltean."},
+ 12:{tl:"La sala de diálisis tiene lista de espera y, en algunos turnos, sillones vacíos.",pq:"Mejorar es probar un cambio chico y medir. Sin método se cambia por intuición.",ia:"La IA simula escenarios. Probar el cambio con personas reales y ajustarlo es trabajo de campo."},
+ 13:{tl:"Querés implementar algo y los equipos o el gremio se oponen.",pq:"Muchos cambios se traban por las personas más que por la tecnología.",ia:"La IA redacta comunicados. La confianza se construye cara a cara."},
+ 14:{tl:"Cada mes alguien arma el mismo informe durante dos días.",pq:"Automatizar libera tiempo, pero hay que revisar qué se automatiza.",ia:"La IA escribe el script. Vos verificás que haga lo que dice y lo mantenés cuando cambia el origen de datos."},
+ 15:{tl:"Pedir presupuesto para algo que reduce una espera.",pq:"Dirección decide con números de costo y beneficio.",ia:"La IA arma la planilla. Los supuestos (cuánto vale un minuto, cuánto cuesta una cama vacía) los defendés vos."},
+ 16:{tl:"Defender ante un jurado una pieza hecha de punta a punta.",pq:"Prueba que podés conducir un proyecto y no solo seguir instrucciones.",ia:"La IA acompaña. Vos explicás y respondés por cada decisión."}
+};
+MALLA.forEach(c=>c.m.forEach(m=>Object.assign(m,EXTRA[m.n])));
+
+const CATS=['Procesos','SQL','Datos','Sistemas','Salud','Gestión'];
+const GLOS=[
+ ['Servidor','Sistemas','La computadora donde corre un sistema, por ejemplo el motor de una base de datos. Puede ser física, en un rack, o virtual. No es lo mismo que el motor.','El servidor donde viven los datos de un sistema de turnos.'],
+ ['Motor de base de datos','Sistemas','El programa, instalado en un servidor, que guarda los datos y responde las consultas. Decide el dialecto SQL.','SQL Server, PostgreSQL y SQLite son motores.'],
+ ['Cliente (de base de datos)','Sistemas','El programa de tu computadora donde escribís consultas y mirás resultados. No guarda ni calcula datos.','SSMS, DBeaver, Excel y el cuadro «Tu consulta» de esta página.'],
+ ['Driver','Sistemas','Programa instalado en tu PC que traduce lo que manda el cliente al idioma de un motor. Cada tipo de motor necesita el suyo.','Con el driver de PostgreSQL, una planilla puede leer una base PostgreSQL.'],
+ ['IP','Sistemas','El número de una computadora en la red. Es lo que se le da a soporte para que encuentre un equipo.','192.0.2.25'],
+ ['DNS','Sistemas','La agenda de la red: traduce un nombre en la IP correspondiente. Lo mantiene Sistemas.','servidor-turnos se traduce a 192.0.2.25.'],
+ ['DSN','Sistemas','El contacto guardado para entrar a una base de datos: dice qué driver o motor, en qué servidor y con qué usuario. Está guardado en tu PC.','Un contacto llamado «turnos» en el administrador de orígenes de datos ODBC.'],
+ ['Aplicación (sistema)','Sistemas','Programa con pantallas hecho para un trabajo, como admisión o turnos. Por dentro le pide datos al motor, así que también es un cliente. No es lo mismo que el motor.','El sistema de turnos que usa la recepción.'],
+ ['Usuario de base de datos','Sistemas','Cuenta con nombre y contraseña para entrar al motor, con permisos limitados. Conviene el mínimo permiso necesario.','Un usuario de solo lectura para consultar sin poder modificar.'],
+ ['Switch','Sistemas','Aparato físico con cables que conecta equipos de una misma red local y manda cada mensaje al equipo correcto. Parecido a una regleta, pero de datos.','El switch de tu piso conecta tu PC, otras PC y la impresora.'],
+ ['Router','Sistemas','Aparato que conecta redes distintas y decide por dónde va cada mensaje. El de tu casa junta router, switch, wifi y firewall en una caja.','Une la red de tu piso con la de los servidores.'],
+ ['Segmento (VLAN)','Sistemas','Zona separada dentro de la red interna. Se usa para ordenar y para seguridad, y las zonas se comunican solo a través del router y el firewall.','Administrativa, asistencial, cámaras, wifi de visitas.'],
+ ['Firewall','Sistemas','El guardia de una puerta de la red, con una lista de reglas: quién puede ir adónde y por qué puerto. Puede estar hacia Internet o entre segmentos.','Admisión puede hablar con el servidor de admisión y nada más.'],
+ ['Puerto','Sistemas','Puerta numerada de un servidor. Un motor escucha en un puerto, y el firewall tiene que dejarlo abierto para que lleguen los clientes.','SQL Server escucha habitualmente en el 1433.'],
+ ['Regla de firewall','Sistemas','Una línea de la lista del firewall: de dónde viene el mensaje, adónde va, por qué puerto, y si se permite o se bloquea. Se leen de arriba abajo y la primera que coincide manda.','Permitir: PC de admisión hacia servidor de admisión, puerto del motor. Bloquear: todo lo demás.'],
+ ['SLA','Gestión','Acuerdo de nivel de servicio: lo que el proveedor promete, como horarios de atención y tiempo de respuesta ante una caída.','Responder un corte del sistema de imágenes en menos de 2 horas.'],
+ ['Cliente del proceso','Procesos','Quien recibe el resultado de un proceso y espera algo de él. Puede ser interno, como el área siguiente de la cadena, o externo, como el paciente.','En el alta: el paciente, y la limpieza que recibe la cama para prepararla.'],
+ ['Dialecto SQL','Sistemas','Cada motor habla el SQL con detalles propios. Lo básico es igual, pero cambian cosas como cómo se limitan filas o se escribe la fecha de hoy.','Ver 5 filas: LIMIT 5 en SQLite, TOP 5 en SQL Server.'],
+ ['SIPOC','Procesos','Tabla de una página que resume un proceso: Proveedores, Entradas, Proceso, Salidas y Clientes (sus siglas en inglés).','En Camas: el cliente del alta es la cama lista para el próximo ingreso.'],
+ ['BPMN','Procesos','Notación estándar para dibujar procesos con símbolos comunes, de modo que cualquiera pueda leer el diagrama.','Un círculo marca el inicio del alta, un rectángulo cada tarea y un rombo cada decisión.'],
+ ['Indicador','Procesos','Número que se calcula siempre igual y permite comparar en el tiempo y decidir.','Minutos promedio entre el alta y la cama lista.'],
+ ['Tiempo de ciclo','Procesos','Tiempo total desde que empieza un proceso hasta que termina.','Alta, limpieza, chequeo y cama disponible.'],
+ ['Tiempo de espera','Procesos','Parte del ciclo en la que nadie trabaja sobre el pedido: está esperando.','La cama limpia que espera a que Calidad la chequee.'],
+ ['Cuello de botella','Procesos','Etapa que limita el flujo de todo el proceso: si ahí se frena, se frena todo.','Si de noche espera más el chequeo, ahí está el cuello de botella.'],
+ ['Traspaso','Procesos','Momento en que una tarea pasa de un servicio a otro. Es donde más se pierde tiempo.','Limpieza termina y avisa a Calidad.'],
+ ['SELECT','SQL','Instrucción que elige qué columnas querés ver.','SELECT turno, espera_min FROM altas;'],
+ ['FROM','SQL','Indica de qué tabla se toman los datos.','FROM altas'],
+ ['WHERE','SQL','Filtra las filas antes de agrupar o calcular.','WHERE turno = \'Noche\''],
+ ['LIMIT','SQL','Corta el resultado en una cantidad de filas.','LIMIT 5 muestra las primeras cinco.'],
+ ['strftime','SQL','Función de SQLite que saca una parte de una fecha. Lleva dos datos: qué parte querés entre comillas simples (\'%m\' es el mes con dos dígitos, \'%Y\' el año) y la columna de fecha.','strftime(\'%m\', dia) devuelve 03 para 2026-03-14. En SQL Server se usa MONTH(dia).'],
+ ['COUNT','SQL','Cuenta filas. COUNT(*) cuenta todas; COUNT(columna) cuenta solo las que tienen dato.','COUNT(espera_min) ignora las altas sin espera registrada.'],
+ ['AVG','SQL','Calcula el promedio de una columna numérica. Ignora los valores vacíos.','AVG(limpieza_min)'],
+ ['GROUP BY','SQL','Agrupa filas que comparten un valor y permite calcular por grupo.','Promedio de espera por turno.'],
+ ['HAVING','SQL','Filtra los grupos ya calculados. WHERE filtra filas, HAVING filtra grupos.','Turnos cuyo promedio supera 25 minutos.'],
+ ['ORDER BY','SQL','Ordena el resultado. DESC es de mayor a menor.','ORDER BY espera_prom DESC'],
+ ['JOIN','SQL','Une dos tablas a través de una columna en común. Si la segunda tiene varias filas por clave, repite filas de la primera.','Unir las altas con una tabla de sectores.'],
+ ['Consulta (query)','SQL','Pedido que le hacés a la base de datos para que devuelva datos.','Cualquier SELECT es una consulta.'],
+ ['Función de agregación','SQL','Función que toma muchas filas y devuelve un solo valor: AVG (promedio), MAX (máximo), MIN (mínimo), SUM (suma), COUNT (cuenta). Con GROUP BY se calcula una vez por grupo.','SELECT turno, MAX(espera_min) FROM altas GROUP BY turno.'],
+ ['Diccionario de datos','Datos','Documento que explica cada tabla y cada columna de un sistema: qué guarda, de qué tipo es y qué significa. Sirve porque los nombres reales suelen ser crípticos.','Saber que una columna abreviada es la fecha de alta y no la de ingreso.'],
+ ['Tabla, fila y columna','Datos','Una tabla guarda datos como una hoja de cálculo: cada fila es un registro y cada columna un dato.','En altas, una fila es un alta y turno es una columna.'],
+ ['Base de datos','Datos','Conjunto organizado de tablas donde un sistema guarda su información.','La que usa el sistema de internaciones.'],
+ ['ODBC y DSN','Datos','ODBC es un estándar para que un programa hable con distintas bases. Un DSN es el nombre guardado de una conexión.','Excel puede leer una base mediante un DSN.'],
+ ['Exportación (CSV)','Datos','Archivo de texto con una fila por registro y columnas separadas por coma o punto y coma.','Las marcas de hora de un sistema, exportadas a CSV.'],
+ ['Dato vacío (NULL)','Datos','Casilla sin valor: no es cero ni texto vacío, es un dato que falta.','Un alta cuya espera nadie registró.'],
+ ['Mediana','Datos','Valor del medio al ordenar los datos. Se afecta menos que el promedio por casos extremos.','Un alta que tardó 10 horas sube el promedio, no la mediana.'],
+ ['Percentil 90','Datos','Valor por debajo del cual está el 90 % de los casos. Muestra qué pasa en los casos malos.','El 90 % de las esperas fue de 60 minutos o menos.'],
+ ['Variabilidad','Datos','Cuánto se dispersan los valores. Un promedio bueno puede esconder días muy malos.','Esperas que van de 5 a 120 minutos.'],
+ ['Anonimización','Salud','Quitar o alterar datos para que no se pueda identificar a una persona.','Habitaciones y torres inventadas en las maquetas.'],
+ ['Trazabilidad','Salud','Poder reconstruir quién hizo qué y cuándo con un paciente, una muestra o un dato.','El registro de cada paso del alta.'],
+ ['HCE','Salud','Historia clínica electrónica: el registro digital de la atención de cada paciente.','Donde el médico indica el alta.'],
+ ['HL7 y FHIR','Salud','Estándares para que los sistemas de salud intercambien información. FHIR es el más moderno y se basa en servicios web.','Un laboratorio envía un resultado a la historia clínica.'],
+ ['DICOM','Salud','Estándar para guardar y transmitir imágenes médicas.','Las imágenes de diagnóstico que abren los visores.'],
+ ['PDCA','Gestión','Ciclo de mejora: Planificar, Hacer, Verificar y Actuar. Se repite.','Probar un cambio en una torre, medir y decidir.'],
+ ['Piloto','Gestión','Prueba chica y acotada de un cambio antes de extenderlo.','Un solo servicio durante dos semanas.']
+];
+
+const COLS=[['id','entero','número de alta'],['torre','texto','Norte, Sur, Este o Oeste'],['piso','entero','5 a 8'],['turno','texto','Mañana, Tarde o Noche'],['dia','texto','fecha AAAA-MM-DD'],['hora_alta','texto','fecha y hora AAAA-MM-DD HH:MM'],['limpieza_min','entero','minutos de limpieza'],['espera_min','entero','minutos hasta el chequeo (a veces vacío)'],['chequeo_min','entero','minutos de chequeo'],['resultado','texto','OK u Observada']];
+
+const EJ=[
+ {t:'Mirar la tabla',c:'Mostrá las primeras 5 altas de la tabla altas.',v:['SELECT','FROM','LIMIT'],p:'SELECT elige columnas y el asterisco (*) significa todas. FROM dice de qué tabla. LIMIT 5 corta en cinco filas.',s:'SELECT * FROM altas LIMIT 5;',a:'Una tabla es como una hoja de Excel: cada fila es un alta y cada columna un dato. Con SELECT pedís qué ver y con FROM de dónde.'},
+ {t:'Contar',c:'¿Cuántas altas hay registradas en total?',v:['COUNT'],p:'COUNT(*) cuenta filas.',s:'SELECT COUNT(*) FROM altas;',a:'Contar es la primera pregunta de cualquier análisis: ¿de cuántos casos estamos hablando?'},
+ {t:'Filtrar',c:'¿Cuántas altas hubo en el turno Noche?',v:['WHERE'],p:'WHERE filtra filas. Los textos van entre comillas simples, por ejemplo turno = \'Noche\'.',s:'SELECT COUNT(*) FROM altas WHERE turno = \'Noche\';',a:'WHERE recorta los datos a lo que te interesa antes de calcular nada.'},
+ {t:'Promediar',c:'¿Cuál es el promedio de limpieza_min? Redondealo a 1 decimal.',v:['AVG','ROUND'],p:'ROUND(AVG(limpieza_min), 1): ROUND recibe el número y cuántos decimales.',s:'SELECT ROUND(AVG(limpieza_min), 1) FROM altas;',a:'Un promedio resume cientos de filas en un número. Más adelante veremos por qué conviene mirar también la mediana.'},
+ {t:'Agrupar',c:'Mostrá el promedio de espera_min por turno (1 decimal), de mayor a menor.',v:['GROUP BY','ORDER BY'],p:'GROUP BY turno arma un grupo por turno. ORDER BY con DESC ordena de mayor a menor. Podés ponerle nombre a una columna con AS.',s:'SELECT turno, ROUND(AVG(espera_min), 1) AS espera_prom FROM altas GROUP BY turno ORDER BY espera_prom DESC;',a:'Esta consulta ya es un hallazgo de gestión: muestra en qué turno se acumula la espera.'},
+ {t:'Calcular',c:'El ciclo total de un alta es limpieza_min + espera_min + chequeo_min. Mostrá el ciclo promedio por torre (1 decimal), de mayor a menor.',v:['AS','GROUP BY'],p:'Podés sumar columnas dentro de AVG: AVG(limpieza_min + espera_min + chequeo_min).',s:'SELECT torre, ROUND(AVG(limpieza_min + espera_min + chequeo_min), 1) AS ciclo FROM altas GROUP BY torre ORDER BY ciclo DESC;',a:'Así se construye un indicador: sumás las etapas y lo comparás entre grupos. Las altas sin espera registrada quedan fuera de ese promedio.'},
+ {t:'Filtrar grupos',c:'Mostrá solo los turnos con espera promedio mayor a 25 minutos: el turno y el promedio con 1 decimal.',v:['HAVING'],p:'WHERE filtra filas antes de agrupar. HAVING filtra grupos después de calcular el promedio.',s:'SELECT turno, ROUND(AVG(espera_min), 1) AS espera_prom FROM altas GROUP BY turno HAVING AVG(espera_min) > 25;',a:'Para marcar con alerta lo que supera una meta, HAVING es la herramienta.'},
+ {t:'Fechas',c:'¿Cuántas altas hubo por mes? Mostrá el mes con dos dígitos y la cantidad, ordenado por mes.',v:['strftime'],p:'strftime(\'%m\', dia) devuelve el mes de una fecha como texto de dos dígitos.',s:'SELECT strftime(\'%m\', dia) AS mes, COUNT(*) AS altas FROM altas GROUP BY mes ORDER BY mes;',a:'Casi todo análisis de procesos es por período: día, semana, mes. Las fechas son una columna más.'},
+ {t:'Porcentaje',c:'¿Qué porcentaje de las altas resultó Observada? Redondealo a 1 decimal.',v:['SUM','COUNT'],p:'En SQLite una comparación da 1 si es verdadera y 0 si no, así que SUM(resultado = \'Observada\') cuenta las observadas. Multiplicá por 100.0 y dividí por COUNT(*).',s:'SELECT ROUND(100.0 * SUM(resultado = \'Observada\') / COUNT(*), 1) FROM altas;',a:'Un porcentaje de no conformidad es un indicador de calidad clásico.'}
+];
+const EXJ=[
+ {tl:"«¿Me mostrás cómo vienen los datos?»",ia:"Antes de analizar hay que mirar los datos crudos. La IA no sabe si vienen sucios."},
+ {tl:"«¿De cuántos casos estamos hablando?»",ia:"Un total que no coincide con el del sistema es la primera señal de un problema de datos. La IA no lo nota si no sabe cuánto debería dar."},
+ {tl:"«¿Cuántas altas de noche tuvimos?»",ia:"Si escribís Noche con otra mayúscula o con tilde de más, puede dar cero sin avisar. Hay que notarlo."},
+ {tl:"«¿Cuánto tarda en promedio la limpieza?»",ia:"La IA da el número. Vos decidís si el promedio alcanza o si conviene mirar también la mediana."},
+ {tl:"«¿En qué turno se acumula más espera?»",ia:"Es el tipo de hallazgo que mueve una decisión. Elegir agrupar por turno es una decisión tuya."},
+ {tl:"«¿Qué torre tarda más en dejar la cama lista?»",ia:"Definir qué suma como ciclo es una decisión de criterio, no de tecnología."},
+ {tl:"«Avisame qué turnos pasan la meta».",ia:"La meta la fija la jefatura. Saber que HAVING filtra grupos evita presentar un número equivocado."},
+ {tl:"«¿Cómo evolucionó mes a mes?»",ia:"Hay que revisar que los meses estén completos. Un mes parcial engaña."},
+ {tl:"«¿Qué porcentaje salió con observaciones?»",ia:"Un porcentaje sin su cantidad puede confundir. Saber qué se cuenta en el denominador es clave."}
+];
+EJ.forEach((e,i)=>Object.assign(e,EXJ[i]));
+/* Serie B: mismos temas, otros pedidos, para repetir la práctica con otra cara */
+const EJB=[
+ {t:'Elegir columnas',tl:'«Mostrame solo la torre y el turno de unas pocas altas».',c:'Mostrá solo las columnas torre y turno de las primeras 5 altas.',v:['SELECT','FROM','LIMIT'],p:'Después de SELECT van los nombres de las columnas separados por coma, y sin coma antes de FROM. LIMIT 5 corta en cinco filas.',s:'SELECT torre, turno FROM altas LIMIT 5;',a:'Pedir solo las columnas que necesitás es más rápido y evita mostrar datos de más.',ia:'Con el asterisco la IA trae todo. Elegir qué columnas se muestran es una decisión tuya, sobre todo si hay datos sensibles.'},
+ {t:'Contar con dato',tl:'«¿En cuántas altas pudimos medir la espera?»',c:'¿En cuántas altas está registrada la espera (espera_min tiene dato)?',v:['COUNT'],p:'COUNT(*) cuenta todas las filas. COUNT(columna) cuenta solo las filas donde esa columna tiene dato.',s:'SELECT COUNT(espera_min) FROM altas;',a:'La diferencia entre COUNT(*) y COUNT(columna) te dice cuántos registros faltan.',ia:'Una IA puede contar todas las filas sin avisarte que algunas no tienen el dato. Esa diferencia es un hallazgo de calidad.'},
+ {t:'Filtrar con dos condiciones',tl:'«¿Cuántas altas de la torre Este salieron con observaciones?»',c:'¿Cuántas altas de la torre Este tuvieron resultado Observada?',v:['WHERE','AND'],p:'Con AND se piden las dos condiciones a la vez. Cada condición lleva su columna: torre = \'Este\' AND resultado = \'Observada\'.',s:'SELECT COUNT(*) FROM altas WHERE torre = \'Este\' AND resultado = \'Observada\';',a:'AND achica el resultado: solo quedan las filas que cumplen las dos cosas.',ia:'Si la IA escribe Este con otra mayúscula, da cero sin error. Quien conoce los datos nota que algo no cierra.'},
+ {t:'Promedio con 2 decimales',tl:'«¿Cuánto dura en promedio el chequeo?»',c:'¿Cuál es el promedio de chequeo_min? Redondealo a 2 decimales.',v:['AVG','ROUND'],p:'ROUND(AVG(chequeo_min), 2): el número de decimales va después de la coma, afuera de AVG.',s:'SELECT ROUND(AVG(chequeo_min), 2) FROM altas;',a:'Cuántos decimales mostrar también es una decisión: para minutos suele alcanzar con uno.',ia:'La IA redondea como se le ocurra. Decidir cuántos decimales tienen sentido para el informe es criterio tuyo.'},
+ {t:'Agrupar por piso',tl:'«¿En qué piso se tarda más en limpiar?»',c:'Mostrá el promedio de limpieza_min por piso (1 decimal), de mayor a menor.',v:['GROUP BY','ORDER BY'],p:'GROUP BY piso arma un grupo por piso. Con AS le ponés nombre al promedio y ORDER BY con DESC ordena de mayor a menor.',s:'SELECT piso, ROUND(AVG(limpieza_min), 1) AS limpieza_prom FROM altas GROUP BY piso ORDER BY limpieza_prom DESC;',a:'Agrupar por otra columna cambia la pregunta: ahora mirás por piso en vez de por turno.',ia:'Elegir por qué agrupar es elegir qué pregunta se responde. Eso no lo decide la herramienta.'},
+ {t:'Sumar etapas',tl:'«¿Cuánto demora, entre espera y chequeo, cada turno?»',c:'La demora de un alta es espera_min + chequeo_min. Mostrá la demora promedio por turno (1 decimal), de mayor a menor.',v:['AS','GROUP BY'],p:'Podés sumar columnas dentro de AVG: AVG(espera_min + chequeo_min).',s:'SELECT turno, ROUND(AVG(espera_min + chequeo_min), 1) AS demora FROM altas GROUP BY turno ORDER BY demora DESC;',a:'Definir qué etapas suman en un indicador es una decisión de proceso. Las altas sin espera quedan fuera del promedio.',ia:'La IA suma lo que le digas. Decidir qué etapas entran en la demora es criterio de proceso.'},
+ {t:'Torres con más de 70',tl:'«Decime qué torres pasan de 70 altas».',c:'Mostrá solo las torres con más de 70 altas: la torre y la cantidad.',v:['HAVING','COUNT'],p:'HAVING filtra grupos ya calculados. Hay que repetir la función: HAVING COUNT(*) > 70.',s:'SELECT torre, COUNT(*) AS altas FROM altas GROUP BY torre HAVING COUNT(*) > 70;',a:'Mayor que 70 deja afuera la torre que tiene justo 70. Elegir entre mayor y mayor o igual cambia el resultado.',ia:'El umbral lo fija la jefatura. Notar si es mayor o mayor o igual evita un informe equivocado.'},
+ {t:'Año y mes juntos',tl:'«¿Cómo vienen las altas mes a mes, con el año?»',c:'Mostrá el año y el mes juntos, por ejemplo 2026-10, y la cantidad de altas, ordenado por mes.',v:['strftime'],p:'En el formato se pueden combinar partes: \'%Y-%m\' da año, guion y mes.',s:'SELECT strftime(\'%Y-%m\', dia) AS mes, COUNT(*) AS altas FROM altas GROUP BY mes ORDER BY mes;',a:'Con el año adelante, el mismo mes de dos años distintos no se mezcla.',ia:'Si los datos abarcan más de un año y agrupás solo por mes, la IA mezcla períodos sin avisar.'},
+ {t:'Porcentaje de un turno',tl:'«¿Qué porcentaje de las altas de noche salió con observaciones?»',c:'¿Qué porcentaje de las altas del turno Noche resultó Observada? Redondealo a 1 decimal.',v:['SUM','COUNT','WHERE'],p:'Es el mismo cálculo del porcentaje de antes, pero con un WHERE turno = \'Noche\' después del FROM. El WHERE achica el total, y eso es lo que se pide.',s:'SELECT ROUND(100.0 * SUM(resultado = \'Observada\') / COUNT(*), 1) FROM altas WHERE turno = \'Noche\';',a:'Acá el WHERE sí corresponde: el total del porcentaje es solo el de la noche.',ia:'Qué se cuenta en el denominador define el número. Un porcentaje de la noche no es un porcentaje del total.'}
+];
+
+const CASOS=[
+ {t:'Cero altas de noche',pedido:'«¿Cuántas altas hubo en el turno Noche?»',sql:"SELECT COUNT(*) FROM altas WHERE turno = 'noche';",
+  ops:['No hubo altas de noche.',"El texto 'noche' no coincide con 'Noche': esta comparación distingue mayúsculas.",'Falta un GROUP BY.','La tabla altas está vacía.'],ok:1,
+  exp:"Con un cero había que desconfiar: de noche hay altas todos los días. SQLite compara texto distinguiendo mayúsculas y minúsculas, así que 'noche' y 'Noche' son valores distintos. Un cero inesperado es una señal para revisar la consulta antes de informar.",
+  fix:"SELECT COUNT(*) FROM altas WHERE turno = 'Noche';"},
+ {t:'El promedio que tranquiliza',pedido:'«¿Cuánto espera un alta hasta que Calidad la chequea? Quiero decirle al director que estamos bien.»',sql:'SELECT ROUND(AVG(espera_min), 1) FROM altas;',
+  ops:['La consulta tiene un error de sintaxis.','La consulta está bien, pero el promedio general esconde que de noche se espera mucho más. Conviene abrirlo por turno.','Hay que usar SUM en vez de AVG.','Faltan decimales.'],ok:1,
+  exp:'El número es correcto, pero responde una pregunta distinta a la que importa. Un promedio general mezcla turnos con realidades muy distintas: de mañana se espera cerca de 15 minutos y de noche cerca de 45. Antes de decir «estamos bien», abrí por turno y mirá también los casos más largos.',
+  fix:'SELECT turno, ROUND(AVG(espera_min), 1) AS espera_prom FROM altas GROUP BY turno ORDER BY espera_prom DESC;'},
+ {t:'560 altas',pedido:'«¿Cuántas altas hubo en total? Sumale el sector de cada torre.»',sql:'SELECT COUNT(*) FROM altas a JOIN sectores s ON s.torre = a.torre;',
+  ops:['Hubo 560 altas.','Cada torre tiene dos sectores en la tabla sectores, así que el cruce repite cada alta dos veces.','COUNT no se puede usar junto con un JOIN.','Falta un ORDER BY.'],ok:1,
+  exp:'Un cruce entre tablas multiplica filas cuando la segunda tabla tiene más de una fila por clave. El total debía coincidir con el de la tabla altas (280). Si el total cambia después de un JOIN, algo se está duplicando.',
+  fix:'SELECT COUNT(DISTINCT a.id) FROM altas a JOIN sectores s ON s.torre = a.torre;'},
+ {t:'El 10 redondo',pedido:'«¿Qué porcentaje de las altas salió con observaciones?»',sql:"SELECT 100 * SUM(resultado = 'Observada') / COUNT(*) FROM altas;",
+  ops:['Está bien: es exactamente 10.','La división entre enteros descarta los decimales: conviene multiplicar por 100.0.','SUM no sirve con texto.','Falta un GROUP BY.'],ok:1,
+  exp:'Dividir enteros trunca el resultado: 10,4 se muestra como 10. En un indicador de calidad, esa diferencia puede cambiar una conclusión. Con 100.0 el cálculo se hace con decimales.',
+  fix:"SELECT ROUND(100.0 * SUM(resultado = 'Observada') / COUNT(*), 1) FROM altas;"},
+ {t:'Los que no tienen dato',pedido:'«¿A cuántas altas les medimos la espera?»',sql:'SELECT COUNT(*) FROM altas;',
+  ops:['A las 280: todas tienen dato.','COUNT(*) cuenta filas, no datos: hay altas sin espera registrada. Para eso se usa COUNT(espera_min).','Hay que usar AVG.','Hay que filtrar por turno.'],ok:1,
+  exp:'COUNT(*) cuenta todas las filas, estén completas o no. COUNT(espera_min) cuenta solo las que tienen el dato. Esa diferencia es información de calidad: cuántos registros faltan y sobre cuántos casos se calcula un promedio.',
+  fix:'SELECT COUNT(espera_min) FROM altas;'}
+];
+
+const PEDIDOS=[
+ {t:'Las altas de noche',pedido:'«Necesito saber cuánto tardan las altas de noche.»',o:[
+  {t:'¿Desde qué momento hasta qué momento cuenta «tardan»?',ok:1,w:'Sin definir el inicio y el fin, dos personas miden cosas distintas.'},
+  {t:'¿Qué período te interesa y qué noches incluimos?',ok:1,w:'El período y el recorte cambian el resultado.'},
+  {t:'¿Para qué lo vas a usar: informe, reclamo o decisión de personal?',ok:1,w:'El uso define cuánta precisión hace falta.'},
+  {t:'¿Querés el promedio o también los casos más largos?',ok:1,w:'El promedio esconde los casos malos.'},
+  {t:'¿Qué enfermero tardó más?',ok:0,w:'Medimos servicios y etapas, no personas. Y no hace falta para responder.'},
+  {t:'¿Qué sistema operativo usa el servidor?',ok:0,w:'No ayuda a entender el pedido.'}]},
+ {t:'Las quejas por espera',pedido:'«Los pacientes se quejan de la espera en consultorios.»',o:[
+  {t:'¿Espera de qué: por el turno, en sala o por un estudio?',ok:1,w:'«Espera» puede ser tres cosas distintas, con causas distintas.'},
+  {t:'¿En qué consultorios y horarios se quejan más?',ok:1,w:'Acota dónde mirar primero.'},
+  {t:'¿Cuánto es una espera aceptable? ¿Hay una meta?',ok:1,w:'Sin una vara, un número no dice si es bueno o malo.'},
+  {t:'¿Están registradas la hora de llegada y la de atención?',ok:1,w:'Si el dato no existe, hay que resolver eso antes de medir.'},
+  {t:'¿Qué médico es el más lento?',ok:0,w:'Se miden servicios y etapas, no personas.'},
+  {t:'¿Me pasás las historias clínicas de quienes se quejaron?',ok:0,w:'Para medir esperas no hacen falta datos clínicos. Pedirlos sin necesidad es un problema de privacidad.'}]},
+ {t:'El tablero de calidad',pedido:'«Dirección quiere un tablero de calidad.»',o:[
+  {t:'¿Qué decisión tienen que tomar con el tablero?',ok:1,w:'Un tablero sin decisión detrás no se mira.'},
+  {t:'¿Quién lo mira y con qué frecuencia?',ok:1,w:'Define el nivel de detalle y cada cuánto se actualiza.'},
+  {t:'¿Qué indicadores miden hoy y de dónde salen los datos?',ok:1,w:'Evita duplicar lo que ya existe y revela qué datos hay.'},
+  {t:'¿Qué es lo que hoy no se ve y debería verse?',ok:1,w:'Ahí suele estar el problema real.'},
+  {t:'¿Lo hacemos directamente en Power BI?',ok:0,w:'Elegir la herramienta antes de entender el pedido es empezar al revés.'},
+  {t:'Pongamos 30 indicadores para que quede completo.',ok:0,w:'Más indicadores no es mejor: se pierde el foco.'}]},
+ {t:'El informe mensual',pedido:'«Hay que automatizar el informe mensual.»',o:[
+  {t:'¿Quién lo arma hoy y cuánto tarda?',ok:1,w:'Mide cuánto se gana al automatizar.'},
+  {t:'¿De dónde salen los datos y cómo se obtienen?',ok:1,w:'Sin acceso a los datos no hay automatización posible.'},
+  {t:'¿Quién valida el informe antes de que salga?',ok:1,w:'Automatizar no elimina la revisión: hay que saber quién la hace.'},
+  {t:'¿Qué decisión se toma con él?',ok:1,w:'Puede que parte del informe no se use y convenga sacarlo.'},
+  {t:'¿Me das tu usuario y clave del sistema para probar?',ok:0,w:'Las claves no se comparten ni se piden. El acceso se solicita formalmente a Sistemas.'},
+  {t:'Hagámoslo en Python.',ok:0,w:'Primero se entiende qué se automatiza. La herramienta viene después.'}]}
+];
+
+/* Orden sugerido de pedidos para la sesión de hoy */
+const SEQ=[['ej',1],['ej',2],['ej',3],['pe',1],['ej',4],['ej',5],['ca',1],['ej',6],['ej',7],['pe',2],['ca',2],['ej',8],['ej',9],['ca',3],['pe',3],['ca',4],['pe',4],['ca',5],['do',1]];
+const TOTAL_PRACTICA=EJ.length+CASOS.length+PEDIDOS.length+1;
+
+/* ---------- Estado: se guarda en el registro del artefacto si existe, y siempre en este dispositivo ---------- */
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let matOk=new Set(), ejOk=new Set(), ejOkB=new Set(), casosOk=new Set(), pedOk=new Set(), dosOk=new Set(), repaso={}, hoyRep={d:'',n:0};
+let serie='A';
+const SER=()=>serie==='A'?EJ:EJB, OKS=()=>serie==='A'?ejOk:ejOkB;
+const LS='fpm_estado_v2';
+function serial(){return {mat:[...matOk],ej:[...ejOk],ejb:[...ejOkB],casos:[...casosOk],pedidos:[...pedOk],dos:[...dosOk],repaso,hoy:hoyRep}}
+function aplica(d){
+  ejOkB=new Set(d.ejb||[]);
+  matOk=new Set(d.mat||[]); ejOk=new Set(d.ej||[]); casosOk=new Set(d.casos||[]); pedOk=new Set(d.pedidos||[]); dosOk=new Set(d.dos||[]);
+  repaso=d.repaso||{}; hoyRep=d.hoy||{d:'',n:0};
+}
+function guardaLocal(){try{localStorage.setItem(LS,JSON.stringify(serial()))}catch(e){}}
+function cargaLocal(){
+  try{
+    const d=JSON.parse(localStorage.getItem(LS)||'null');
+    if(d){aplica(d);return}
+    const m=JSON.parse(localStorage.getItem('fpm_mat')||'[]'), e=JSON.parse(localStorage.getItem('fpm_ej')||'[]');
+    if(m.length||e.length)aplica({mat:m,ej:e});
+  }catch(e){}
+}
+let DBX=null, remotoListo=false, tmr=null, cola=Promise.resolve();
+function guarda(){
+  guardaLocal();
+  if(!DBX||!remotoListo)return;
+  clearTimeout(tmr);
+  tmr=setTimeout(()=>{cola=cola.then(()=>DBX.doc('estado/avance').set(serial())).catch(()=>nota('error'))},500);
+}
+function intento(o){
+  if(!DBX)return;
+  o.t=Date.now();
+  DBX.collection('intentos').add(o).catch(()=>{});
+}
+const NOTAS={
+  local:'Tu avance se guarda solo en este dispositivo. No se sincroniza con otros aparatos ni lo puede leer nadie más.',
+  conectando:'Conectando con el registro…',
+  ok:'Tu avance se guarda en este dispositivo.',
+  lento:'El registro tarda en responder. Tu avance se guarda en este dispositivo mientras tanto.',
+  error:'No se pudo guardar en el registro. Tu avance queda en este dispositivo.'
+};
+function nota(k){const e=$('reg');if(e)e.textContent=NOTAS[k]||NOTAS.local}
+
+function progreso(){
+  $('pm').textContent=matOk.size+' / 16'; $('bm').style.width=(matOk.size/16*100)+'%';
+  const n=ejOk.size+casosOk.size+pedOk.size+dosOk.size;
+  $('pe').textContent=n+' / '+TOTAL_PRACTICA; $('be').style.width=(n/TOTAL_PRACTICA*100)+'%';
+}
+function repinta(){progreso();pintaHoy();pintaMalla();pintaNav();pintaNavC();pintaNavP()}
+
+/* ---------- Hoy ---------- */
+const hoyKey=()=>new Date().toISOString().slice(0,10);
+const hechasHoy=()=>hoyRep.d===hoyKey()?hoyRep.n:0;
+const DIAS=[0,1,3,7,14,30];
+function colaRepaso(){
+  const ahora=Date.now(), vistos=Object.keys(repaso).filter(k=>GLOS.some(g=>g[0]===k));
+  const venc=vistos.filter(k=>repaso[k].p<=ahora).sort((a,b)=>repaso[a].p-repaso[b].p);
+  const nuevos=GLOS.map(g=>g[0]).filter(k=>!repaso[k]);
+  return [...venc,...nuevos];
+}
+let muestra=false;
+function pintaHoy(){
+  const n=hechasHoy(), pts='<div class="puntos" aria-label="Repaso de hoy: '+n+' de 3">'+[0,1,2].map(i=>'<i class="'+(i<n?'on':'')+'"></i>').join('')+'</div>';
+  const cola=colaRepaso();
+  if(n>=3||!cola.length){
+    $('repaso').innerHTML=pts+'<p style="font-size:14px;margin-top:8px">Repaso de hoy completo. Las tarjetas que marcaste como difíciles vuelven pronto; las que sabías, más adelante.</p>';
+  }else{
+    const g=GLOS.find(x=>x[0]===cola[0]);
+    $('repaso').innerHTML=pts+`<div class="rep" style="margin-top:10px"><p class="eyebrow">Tarjeta ${n+1} de 3 · ${esc(g[1])}</p>
+      <p class="q">¿Qué significa «${esc(g[0])}»?</p>`+
+      (muestra?`<div class="resp">${esc(g[2])}<p class="ej">Ejemplo: ${esc(g[3])}</p></div><div class="fila"><button class="btn pri" data-rp="1">Lo sabía</button><button class="btn" data-rp="0">Todavía no</button></div>`
+              :`<button class="btn pri" data-mostrar="1">Mostrar la respuesta</button>`)+`</div>`;
+  }
+  const sig=SEQ.find(([k,i])=>k==='ej'?!ejOk.has(i):k==='ca'?!casosOk.has(i):k==='do'?!dosOk.has(i):!pedOk.has(i));
+  if(!sig){$('proximo').innerHTML='<p style="font-size:14px">Completaste todos los pedidos de esta etapa.</p>';return}
+  const [k,i]=sig, tipo=k==='ej'?'SQL':k==='ca'?'Detectá el error':k==='do'?'Dos sistemas':'Entender el pedido', tit=k==='ej'?EJ[i-1].t:k==='ca'?CASOS[i-1].t:k==='do'?'Los números no coinciden':PEDIDOS[i-1].t;
+  const jefe=k==='ej'?EJ[i-1].tl:k==='ca'?CASOS[i-1].pedido:k==='do'?'Admisión informa 60 altas en octubre y Facturación 55. ¿Cuál está mal?':PEDIDOS[i-1].pedido;
+  $('proximo').innerHTML=`<div><p class="eyebrow">${tipo}</p><p class="consigna" style="margin-top:2px">${esc(tit)}</p><p class="pedido" style="margin-top:4px"><b>Tu jefe dice:</b> ${esc(jefe)}</p></div><button class="btn pri" data-ir="${k}|${i}">Empezar</button>`;
+}
+$('v-hoy').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  if(b.dataset.mostrar){muestra=true;pintaHoy();return}
+  if(b.dataset.rp!==undefined){
+    const cola=colaRepaso(), t=cola[0]; if(!t)return;
+    const sabia=b.dataset.rp==='1', c=sabia?Math.min(5,(repaso[t]?repaso[t].c:0)+1):1;
+    repaso[t]={c,p:Date.now()+(sabia?DIAS[c]*864e5:4*36e5)};
+    hoyRep={d:hoyKey(),n:hechasHoy()+1}; muestra=false;
+    intento({tipo:'repaso',ref:t,ok:sabia}); guarda(); pintaHoy(); return;
+  }
+  if(b.dataset.ir){const [k,i]=b.dataset.ir.split('|');abre(k,+i)}
+});
+function abre(k,i){
+  if(k==='ej'){sub='sql';cur=i;pintaNav();pintaEj();$('res').innerHTML='';}
+  if(k==='ca'){sub='casos';curC=i}
+  if(k==='pe'){sub='pedidos';curP=i;selP=new Set()}
+  if(k==='do'){sub='dos'}
+  pintaSub();ir('practica');
+}
+
+/* ---------- Malla ---------- */
+function pintaMalla(){
+  const abiertas=[...document.querySelectorAll('details.mat[open]')].map(d=>d.dataset.n);
+  $('malla').innerHTML=MALLA.map(c=>`<div class="ciclo"><h2>${esc(c.t)}</h2><p class="dur">${esc(c.d)}</p>`+c.m.map(m=>`
+    <details class="mat${matOk.has(m.n)?' hecha':''}" data-n="${m.n}"${abiertas.includes(String(m.n))?' open':''}>
+      <summary><span class="num">${matOk.has(m.n)?'✓':m.n}</span><span class="tit">${esc(m.t)}<br><span class="tem">${esc(m.s)}</span></span></summary>
+      <dl class="cuerpo">
+        <div><dt>Tarea de trabajo</dt><dd>${esc(m.tl)}</dd></div>
+        <div><dt>Por qué hace falta</dt><dd>${esc(m.pq)}</dd></div>
+        <div><dt>Qué hace una IA y qué te queda a vos</dt><dd>${esc(m.ia)}</dd></div>
+        <div><dt>Ejemplo de práctica</dt><dd>${esc(m.ej)}</dd></div>
+        <div><dt>Pieza de portafolio</dt><dd>${esc(m.ent)}</dd></div>
+        <div><dt>Dónde conviene</dt><dd><span class="tag">${esc(m.d)}</span></dd></div>
+        <label class="chk"><input type="checkbox" data-mat="${m.n}" ${matOk.has(m.n)?'checked':''}> Materia completada</label>
+      </dl>
+    </details>`).join('')+'</div>').join('');
+}
+$('malla').addEventListener('change',e=>{
+  const n=e.target.dataset.mat; if(!n)return;
+  e.target.checked?matOk.add(+n):matOk.delete(+n);
+  intento({tipo:'materia',ref:+n,ok:e.target.checked});
+  guarda();
+  const d=e.target.closest('details'); d.classList.toggle('hecha',e.target.checked);
+  d.querySelector('.num').textContent=e.target.checked?'✓':n; progreso();
+});
+
+/* ---------- Glosario ---------- */
+let cat='Todos';
+function pintaGlos(){
+  const q=$('q').value.trim().toLowerCase();
+  const l=GLOS.filter(g=>(cat==='Todos'||g[1]===cat)&&(!q||(g[0]+' '+g[2]+' '+g[3]).toLowerCase().includes(q)));
+  $('terms').innerHTML=l.length?l.map(g=>`<div class="term"><h3>${esc(g[0])} <span class="tag">${esc(g[1])}</span></h3><p>${esc(g[2])}</p><p class="ej">Ejemplo: ${esc(g[3])}</p></div>`).join(''):'<p class="vacio">No hay términos con esa búsqueda.</p>';
+}
+function pintaCats(){
+  $('cats').innerHTML=['Todos',...CATS].map(c=>`<button data-c="${c}" aria-pressed="${c===cat}">${c}</button>`).join('');
+}
+$('cats').addEventListener('click',e=>{const c=e.target.dataset.c;if(!c)return;cat=c;pintaCats();pintaGlos()});
+$('q').addEventListener('input',pintaGlos);
+
+/* ---------- Pestañas ---------- */
+const VISTAS=['practica','hoy','malla','oficio','glosario'];
+function ir(t){
+  if(!VISTAS.includes(t))t='practica';
+  for(const k of VISTAS){$('v-'+k).hidden=k!==t}
+  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.t===t));
+  window.scrollTo(0,0);
+  if(location.hash!=='#'+t)history.replaceState(null,'','#'+t);
+}
+document.querySelector('.tabs').addEventListener('click',e=>{const t=e.target.dataset.t;if(t)ir(t)});
+/* La barra de pestañas se esconde al bajar o al escribir, y vuelve al subir */
+(function(){
+  let y0=window.scrollY||0;
+  window.addEventListener('scroll',()=>{
+    const y=window.scrollY||0;
+    if(y>y0+8&&y>80)document.body.classList.add('ocu');
+    else if(y<y0-8||y<80)document.body.classList.remove('ocu');
+    y0=y;
+  },{passive:true});
+  const esCampo=t=>t&&(t.tagName==='TEXTAREA'||(t.tagName==='INPUT'&&t.type!=='checkbox'&&t.type!=='radio'));
+  document.addEventListener('focusin',e=>{
+    if(!esCampo(e.target))return;
+    document.body.classList.add('tecl');
+    /* con el teclado abierto, la consigna queda arriba y el cuadro abajo, todo a la vista */
+    if(e.target.id==='ed'){
+      clearTimeout(tOut);
+      setTimeout(modoEscribir,350);
+      setTimeout(()=>{if(document.activeElement===e.target&&!document.body.classList.contains('kb'))try{$('ejcard').scrollIntoView({block:'start',behavior:'smooth'})}catch(_){}},700);
+    }
+  });
+  let tOut=0;
+  document.addEventListener('focusout',e=>{
+    if(!esCampo(e.target))return;
+    clearTimeout(tOut);
+    tOut=setTimeout(()=>{
+      if(esCampo(document.activeElement))return;
+      document.body.classList.remove('tecl');
+      modoEscribir();
+    },180);
+  });
+  /* Modo escribir: si el teclado achicó la zona visible, el trabajo ocupa justo esa zona */
+  function modoEscribir(){
+    const b=document.body, ed=$('ed'), vv=window.visualViewport;
+    const quiere=document.activeElement===ed;
+    const H=vv?vv.height:window.innerHeight, top=vv?vv.offsetTop:0;
+    const teclado=H<(window.screen&&screen.height?screen.height:H)*0.8;
+    const on=quiere&&teclado;
+    if(on===b.classList.contains('kb')){
+      if(on){b.style.setProperty('--vh',H+'px');b.style.setProperty('--vt',top+'px')}
+      return;
+    }
+    const caja=$('trabajoBox');
+    if(on){
+      caja.style.height=$('trabajo').offsetHeight+'px';
+      b.style.setProperty('--vh',H+'px');b.style.setProperty('--vt',top+'px');
+      b.classList.add('kb');
+    }else{
+      b.classList.remove('kb');caja.style.height='';
+    }
+  }
+  if(window.visualViewport){
+    window.visualViewport.addEventListener('resize',modoEscribir);
+    window.visualViewport.addEventListener('scroll',modoEscribir);
+  }
+  window.addEventListener('resize',modoEscribir);
+  /* tocar un atajo o un botón no debe sacarle el foco al cuadro */
+  ['barra','acciones'].forEach(id=>$(id).addEventListener('pointerdown',e=>{if(e.target.closest('button')&&document.activeElement===$('ed'))e.preventDefault()}));
+})();
+window.addEventListener('hashchange',()=>ir(location.hash.slice(1)));
+
+/* ---------- Datos inventados (siempre los mismos) ---------- */
+function rng(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function generar(){
+  const r=rng(2611), r2=rng(907), g=(m,s)=>m+s*((r()+r()+r()+r()-2)/0.58), cl=(x,a,b)=>Math.max(a,Math.min(b,Math.round(x)));
+  const p2=n=>String(n).padStart(2,'0'), TOR=['Norte','Sur','Este','Oeste'], filas=[];
+  for(let i=0;i<280;i++){
+    const u=r(), turno=u<.45?'Mañana':u<.8?'Tarde':'Noche';
+    const h=turno==='Mañana'?7+Math.floor(r()*7):turno==='Tarde'?14+Math.floor(r()*8):(22+Math.floor(r()*8))%24;
+    const dd=Math.floor(r()*91), f=new Date(Date.UTC(2026,8,1+dd)), dia=f.getUTCFullYear()+'-'+p2(f.getUTCMonth()+1)+'-'+p2(f.getUTCDate());
+    const min=Math.floor(r()*60);
+    const lim=turno==='Mañana'?g(28,8):turno==='Tarde'?g(32,9):g(38,10);
+    const esp=turno==='Mañana'?g(16,8):turno==='Tarde'?g(27,12):g(46,16);
+    const pobs=turno==='Mañana'?.08:turno==='Tarde'?.12:.18;
+    const sinEspera=r2()<.04;
+    filas.push([TOR[Math.floor(r()*4)],5+Math.floor(r()*4),turno,dia,dia+' '+p2(h)+':'+p2(min),cl(lim,15,70),sinEspera?null:cl(esp,2,120),cl(g(6,3),2,15),r()<pobs?'Observada':'OK']);
+  }
+  filas.sort((a,b)=>a[4]<b[4]?-1:1);
+  return filas;
+}
+let SQL=null, DB=null; const alMotor=[];
+function armaBase(){
+  if(DB)DB.close();
+  DB=new SQL.Database();
+  DB.run('CREATE TABLE altas(id INTEGER PRIMARY KEY, torre TEXT, piso INTEGER, turno TEXT, dia TEXT, hora_alta TEXT, limpieza_min INTEGER, espera_min INTEGER, chequeo_min INTEGER, resultado TEXT)');
+  const st=DB.prepare('INSERT INTO altas VALUES(?,?,?,?,?,?,?,?,?,?)');
+  generar().forEach((f,i)=>st.run([i+1,...f]));
+  st.free();
+  DB.run('CREATE TABLE sectores(torre TEXT, sector TEXT)');
+  for(const t of ['Norte','Sur','Este','Oeste']){DB.run("INSERT INTO sectores VALUES(?,?)",[t,'Clínica']);DB.run("INSERT INTO sectores VALUES(?,?)",[t,'Cirugía'])}
+}
+
+/* ---------- Resultados: tabla y gráfico ---------- */
+function normaliza(res){
+  if(!res.length)return [];
+  return res[res.length-1].values.map(r=>r.map(v=>typeof v==='number'?Math.round(v*10)/10:v));
+}
+function igual(a,b,ord){
+  if(a.length!==b.length)return false;
+  const A=a.map(r=>JSON.stringify(r)), B=b.map(r=>JSON.stringify(r));
+  if(!ord){A.sort();B.sort()}
+  return A.every((x,i)=>x===B[i]);
+}
+function tablaHtml(r){
+  const MAX=100, n=r.values.length;
+  return `<div class="tabla"><table><thead><tr>${r.columns.map(c=>`<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>`+
+    r.values.slice(0,MAX).map(f=>'<tr>'+f.map(v=>`<td>${v===null?'<i>vacío</i>':esc(v)}</td>`).join('')+'</tr>').join('')+
+    `</tbody></table></div><p class="pie" style="margin:0">${n} ${n===1?'fila':'filas'}${n>MAX?` (se muestran las primeras ${MAX})`:''}</p>`;
+}
+function grafHtml(r){
+  const v=r.values;
+  if(r.columns.length!==2||v.length<2||v.length>12)return '';
+  if(!v.every(f=>typeof f[0]==='string'&&typeof f[1]==='number'))return '';
+  const max=Math.max(...v.map(f=>f[1]),0); if(max<=0)return '';
+  return `<div class="graf" role="img" aria-label="Gráfico de barras de ${esc(r.columns[1])} por ${esc(r.columns[0])}">`+
+    v.map(f=>`<div class="g-fila"><span class="g-et">${esc(f[0])}</span><span class="g-barra"><i style="width:${Math.max(2,f[1]/max*100)}%"></i></span><span class="g-val">${Math.round(f[1]*10)/10}</span></div>`).join('')+'</div>';
+}
+
+/* ---------- Práctica: SQL ---------- */
+let sub='sql', cur=0, curC=1, curP=1, selP=new Set(); // cur 0 = modo libre
+const COLS2=[['torre','texto','Norte, Sur, Este o Oeste'],['sector','texto','Clínica o Cirugía']];
+$('esq').innerHTML=
+ `<div class="tbl"><h3>altas</h3><p>280 filas, una por alta de paciente.</p><div class="cols">${COLS.map(c=>`<div>${c[0]} <i>· ${c[1]} · ${c[2]}</i></div>`).join('')}</div><button type="button" class="btn" style="margin-top:8px" data-q="SELECT * FROM altas LIMIT 5">Ver 5 filas de altas</button></div>`+
+ `<div class="tbl"><h3>sectores</h3><p>8 filas: dos sectores por torre.</p><div class="cols">${COLS2.map(c=>`<div>${c[0]} <i>· ${c[1]} · ${c[2]}</i></div>`).join('')}</div><button type="button" class="btn" style="margin-top:8px" data-q="SELECT * FROM sectores">Ver sectores</button></div>`;
+function cargaYCorre(q){$('ed').value=q;pintaSug();if(DB)ejecutar();else $('res').innerHTML='<div class="veredicto info">El motor SQL todavía está cargando. Tocá Ejecutar en unos segundos.</div>';$('ed').scrollIntoView({block:'center',behavior:'smooth'})}
+$('esq').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(b)cargaYCorre(b.dataset.q)});
+/* autocompletar */
+const PALABRAS=[['SELECT','mostrar'],['FROM','de qué tabla'],['WHERE','filtrar filas'],['GROUP BY','agrupar'],['ORDER BY','ordenar'],['HAVING','filtrar grupos'],['LIMIT','cortar filas'],['DISTINCT','sin repetir'],['COUNT(*)','contar filas'],['AVG(','promedio'],['SUM(','suma'],['MIN(','mínimo'],['MAX(','máximo'],['ROUND(','redondear'],['strftime(','parte de una fecha'],['LEFT JOIN','unir tablas'],['AND','y'],['OR','o'],['NOT','no'],['IS NULL','vacío'],['LIKE','texto parecido'],['AS','renombrar'],['DESC','de mayor a menor'],['BETWEEN','entre']];
+const TABLAS=['altas','sectores'];
+const COLUMNAS=[...COLS.map(c=>c[0]),'torre','sector'].filter((v,i,a)=>a.indexOf(v)===i);
+function pintaSug(){
+  const t=$('ed'), pos=t.selectionStart??t.value.length, antes=t.value.slice(0,pos);
+  const m=/([A-Za-z_áéíóú]*)$/.exec(antes), pref=m?m[1]:'';
+  const prev=(antes.slice(0,antes.length-pref.length).trim().split(/\s+/).pop()||'').toLowerCase();
+  const sug=$('sug'); let L=[];
+  if(prev==='from'||prev==='join'){L=TABLAS.map(x=>[x,'tabla'])}
+  else if(pref.length>=1){
+    const p=pref.toLowerCase();
+    L=[...TABLAS.map(x=>[x,'tabla']),...COLUMNAS.map(x=>[x,'columna']),...PALABRAS];
+  }
+  const p=pref.toLowerCase();
+  L=L.filter(x=>x[0].toLowerCase().startsWith(p)&&x[0].toLowerCase()!==p&&(pref.length>0||prev==='from'||prev==='join')).slice(0,6);
+  sug.innerHTML=L.map(x=>`<button type="button" data-s="${esc(x[0])}">${esc(x[0])}<small>${esc(x[1])}</small></button>`).join('');
+}
+$('sug').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const t=$('ed'),pos=t.selectionStart??t.value.length,antes=t.value.slice(0,pos),m=/([A-Za-z_áéíóú]*)$/.exec(antes),pref=m?m[1]:'';
+  const ins=b.dataset.s+(/\($/.test(b.dataset.s)?'':' ');
+  t.value=antes.slice(0,antes.length-pref.length)+ins+t.value.slice(pos);
+  const np=antes.length-pref.length+ins.length;t.focus();t.setSelectionRange(np,np);pintaSug();
+});
+['input','click','keyup'].forEach(ev=>$('ed').addEventListener(ev,pintaSug));
+$('ed').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();ejecutar()}});
+const ATAJOS=['SELECT ','FROM altas ','FROM sectores ','WHERE ','GROUP BY ','ORDER BY ','HAVING ','COUNT(*)','AVG()','ROUND(','strftime(',"'%m'",'AS ',', ','* ',"''",'DESC ','( ',') '];
+$('atajos').innerHTML=ATAJOS.map(a=>`<button type="button" data-a="${esc(a)}">${esc(a.trim()||a)}</button>`).join('');
+$('atajos').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  const a=b.dataset.a, t=$('ed'), i=t.selectionStart??t.value.length, j=t.selectionEnd??i;
+  t.value=t.value.slice(0,i)+a+t.value.slice(j);
+  const p=a==="''"?i+1:a==='AVG()'?i+4:i+a.length; t.focus(); t.setSelectionRange(p,p); pintaSug();
+});
+function pintaNav(){
+  $('serie').innerHTML=['A','B'].map(s=>`<button type="button" data-s="${s}" class="${s===serie?'on':''}" aria-pressed="${s===serie}">Serie ${s}${s==='B'?' · '+ejOkB.size+'/'+EJB.length:' · '+ejOk.size+'/'+EJ.length}</button>`).join('');
+  $('nav').innerHTML=`<button data-e="0" aria-current="${cur===0}" aria-label="Modo libre">Libre</button>`+SER().map((e,i)=>`<button data-e="${i+1}" class="${OKS().has(i+1)?'ok':''}" aria-current="${cur===i+1}" aria-label="Ejercicio ${i+1}">${i+1}</button>`).join('');
+}
+$('serie').addEventListener('click',e=>{const s=e.target.dataset.s;if(!s||s===serie)return;serie=s;if(cur>SER().length)cur=1;pintaNav();pintaEj();$('res').innerHTML=''});
+function pintaEj(){
+  const c=$('ejcard');
+  if(cur===0){c.innerHTML=`<details class="libre"><summary class="resumen"><span class="eyebrow">Modo libre</span><b>Para explorar, sin corrección</b><small>Explicación y ejemplos · tocá para abrir</small></summary><div style="height:8px"></div>
+    <p class="consigna">Acá probás lo que quieras. Nada se califica.</p>
+    <p style="font-size:14px;margin-top:8px"><b>Lo que hiciste con <code style="font-family:var(--f-mono)">SELECT 523</code> está bien:</b> SELECT muestra lo que le pidas, aunque no salga de ninguna tabla. Para ver los datos hay que sumar <code style="font-family:var(--f-mono)">FROM</code> y el nombre de una tabla.</p>
+    <p style="font-size:14px;margin-top:8px">Tocá una para cargarla y ejecutarla:</p>
+    <div class="ejemplos">`+[
+      ['SELECT * FROM altas LIMIT 5','Las primeras 5 filas de altas (el * es "todas las columnas")'],
+      ['SELECT * FROM sectores','La tabla chica de sectores completa'],
+      ['SELECT COUNT(*) FROM altas','Cuántas filas tiene altas'],
+      ['SELECT turno, COUNT(*) FROM altas GROUP BY turno','Cuántas altas hay en cada turno'],
+      ['SELECT turno, AVG(espera_min) FROM altas GROUP BY turno','La espera promedio de cada turno']
+    ].map(x=>`<button type="button" data-q="${esc(x[0])}"><code>${esc(x[0])}</code><span>${esc(x[1])}</span></button>`).join('')+`</div></details>`;return}
+  const e=SER()[cur-1];
+  c.innerHTML=`<div><p class="eyebrow">Ejercicio ${cur} de ${SER().length}${serie==='B'?' · Serie B':''} · ${esc(e.t)}</p><p class="pedido"><b>Tu jefe te pide:</b> ${esc(e.tl)}</p><p class="consigna">${esc(e.c)}</p><div class="chipsfila"><div class="chips">${e.v.map(v=>`<span class="tag">${esc(v)}</span>`).join('')}</div><button type="button" class="ayudabtn" id="bayuda" aria-expanded="false" aria-controls="ayudaPanel"><span aria-hidden="true">?</span> Ayuda</button></div></div>
+   <div id="ayudaPanel" class="gap" hidden><div class="fila"><button class="btn" id="bp">Pista</button><button class="btn" id="bs" disabled>Solución</button></div><div id="ayu" class="gap"></div><p class="porque" style="border-top:1px solid var(--line);padding-top:8px"><b>Por qué lo tenés que entender aunque una IA escriba la consulta.</b> ${esc(e.ia)}</p></div>`;
+}
+$('ejcard').addEventListener('click',e=>{
+  const q=e.target.closest('button[data-q]'); if(q){cargaYCorre(q.dataset.q);return}
+  const ba=e.target.closest('#bayuda'); if(ba){const p=$('ayudaPanel'),ab=p.hidden;p.hidden=!ab;ba.setAttribute('aria-expanded',String(ab));return}
+  if(e.target.id==='bp'){$('ayu').innerHTML=`<p class="ayuda">${esc(SER()[cur-1].p)}</p>`;$('bs').disabled=false}
+  if(e.target.id==='bs'){$('ayu').insertAdjacentHTML('beforeend',`<pre class="sol">${esc(SER()[cur-1].s)}</pre>`)}
+});
+$('nav').addEventListener('click',e=>{const k=e.target.dataset.e;if(k===undefined)return;cur=+k;pintaNav();pintaEj();$('res').innerHTML=''});
+
+function traduce(m,tablas){
+  let r;
+  if(r=/no such table: (\S+)/i.exec(m))return `No existe la tabla "${r[1]}"${tablas?' en esta conexión. Las tablas de acá son '+tablas+'.':'. Las tablas son altas y sectores; revisá cómo la escribiste.'}`;
+  if(r=/no such column: (\S+)/i.exec(m))return `No existe la columna "${r[1]}". Mirá el panel "Las tablas y sus columnas" para ver los nombres exactos.`;
+  if(r=/near "([^"]*)": syntax error/i.exec(m))return `Hay un error de escritura cerca de "${r[1]}". Revisá comas, paréntesis y el orden: SELECT, FROM, WHERE, GROUP BY, ORDER BY.`;
+  if(/incomplete input/i.test(m))return 'La consulta quedó incompleta: falta algo al final, por ejemplo un paréntesis o el nombre de la tabla.';
+  if(/ambiguous column/i.test(m))return 'Esa columna está en las dos tablas y no sabe cuál elegir. Escribila con la tabla adelante, por ejemplo altas.torre.';
+  if(/misuse of aggregate/i.test(m))return 'Una función como COUNT o AVG está en un lugar donde no va. Para filtrar sobre un resultado agrupado se usa HAVING, no WHERE.';
+  return 'SQL no pudo entender la consulta.';
+}
+function verRes(){
+  const ed=$('ed'); if(document.activeElement===ed)ed.blur();
+  setTimeout(()=>{try{$('res').scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}},280);
+}
+function ejecutar(){
+  const q=$('ed').value.trim(), out=$('res');
+  if(!q||!DB)return;
+  if(!/^\s*(select|with)\b/i.test(q)){out.innerHTML='<div class="veredicto mal"><b>Solo consultas SELECT</b>En esta etapa se leen datos; no se modifican. Empezá la consulta con SELECT.</div>';verRes();return}
+  let res;
+  try{res=DB.exec(q)}catch(err){
+    out.innerHTML=`<div class="veredicto mal"><b>La consulta tiene un error</b>${esc(traduce(err.message))}<br><span style="opacity:.75;font-size:12.5px">Mensaje original: ${esc(err.message)}</span></div>`;
+    intento({tipo:cur>0?'sql':'libre',ref:cur,ok:false,error:true,consulta:q.slice(0,800)});verRes();return}
+  let html='';
+  if(!res.length){html='<div class="veredicto info"><b>Sin filas</b>La consulta se ejecutó pero no devolvió datos.</div>'}
+  else{const r=res[res.length-1];html=grafHtml(r)+tablaHtml(r)}
+  if(!/\bfrom\b/i.test(q))html='<div class="veredicto info"><b>Esta consulta no usó ninguna tabla</b>SELECT solo mostró lo que escribiste. Para ver datos agregá FROM y una tabla, por ejemplo: SELECT * FROM altas LIMIT 5</div>'+html;
+  let ok=null;
+  if(cur>0){
+    const e=SER()[cur-1], esperado=normaliza(DB.exec(e.s));
+    ok=igual(normaliza(res),esperado,/order by/i.test(e.s));
+    if(ok){
+      const nueva=!OKS().has(cur); OKS().add(cur); guarda(); repinta();
+      html=`<div class="veredicto ok"><b>${nueva?'Correcto':'Correcto otra vez'}</b>${esc(e.a)}</div>`+html;
+    }else{
+      html=`<div class="veredicto mal"><b>Todavía no coincide</b>La consulta anda, pero el resultado no es el que pide el ejercicio. Revisá la consigna o pedí la pista.</div>`+html;
+    }
+  }
+  intento({tipo:cur>0?'sql':'libre',ref:cur,serie:cur>0?serie:null,ok,consulta:q.slice(0,800)});
+  out.innerHTML=html;
+  verRes();
+}
+$('run').addEventListener('click',ejecutar);
+$('clr').addEventListener('click',()=>{$('ed').value='';$('res').innerHTML='';pintaSug();$('ed').focus()});
+/* Borrador: lo que escribís se guarda solo y vuelve al reabrir la página */
+(function(){
+  const K={ed:'fpm_borrador_ed',ed2:'fpm_borrador_ed2'}, ult={};
+  for(const id in K){
+    try{const v=localStorage.getItem(K[id]);if(v){$(id).value=v;ult[id]=v}}catch(e){}
+  }
+  try{if($('ed').value)pintaSug()}catch(e){}
+  function guardaBorrador(){
+    for(const id in K){
+      const v=$(id).value;
+      if(v!==(ult[id]||'')){ult[id]=v;try{localStorage.setItem(K[id],v)}catch(e){}}
+    }
+  }
+  setInterval(guardaBorrador,700);
+  document.addEventListener('visibilitychange',guardaBorrador);
+  window.addEventListener('pagehide',guardaBorrador);
+  for(const id in K)$(id).addEventListener('input',guardaBorrador);
+})();
+$('rst').addEventListener('click',()=>{if(SQL){armaBase();$('res').innerHTML='<div class="veredicto info">Datos restablecidos.</div>'}});
+
+/* ---------- Práctica: Detectá el error ---------- */
+function pintaNavC(){
+  $('nav-c').innerHTML=CASOS.map((c,i)=>`<button data-c="${i+1}" class="${casosOk.has(i+1)?'ok':''}" aria-current="${curC===i+1}" aria-label="Caso ${i+1}">${i+1}</button>`).join('');
+}
+function pintaCasos(){
+  pintaNavC();
+  const c=CASOS[curC-1]; let res;
+  if(!SQL){res='<p class="pie" style="margin:0">Cargando el motor SQL…</p>'}
+  else{try{const r=DB.exec(c.sql);res=r.length?tablaHtml(r[0]):'<p>Sin filas.</p>'}catch(e){res='<p>'+esc(e.message)+'</p>'}}
+  $('caso').innerHTML=`<div><p class="eyebrow">Caso ${curC} de ${CASOS.length} · ${esc(c.t)}</p><p class="pedido"><b>Tu jefe te pide:</b> ${esc(c.pedido)}</p></div>
+   <div><p class="eyebrow" style="margin-bottom:4px">La consulta de un colega</p><pre class="sol">${esc(c.sql)}</pre></div>
+   <div><p class="eyebrow" style="margin-bottom:4px">Lo que devolvió</p>${res}</div>
+   <div><p class="consigna">¿Qué opinás de este resultado?</p><div class="ops">${c.ops.map((o,i)=>`<button class="op" data-o="${i}">${esc(o)}</button>`).join('')}</div></div>
+   <div id="cres" class="gap"></div>`;
+}
+$('nav-c').addEventListener('click',e=>{const k=e.target.dataset.c;if(!k)return;curC=+k;pintaCasos()});
+$('caso').addEventListener('click',e=>{
+  const b=e.target.closest('.op'); if(!b)return;
+  const c=CASOS[curC-1], i=+b.dataset.o, ok=i===c.ok;
+  b.classList.add(ok?'ok':'mal');
+  intento({tipo:'error',ref:curC,ok,respuesta:i});
+  if(ok){
+    casosOk.add(curC); guarda(); progreso(); pintaNavC(); pintaHoy();
+    document.querySelectorAll('#caso .op').forEach(x=>x.disabled=true);
+    $('cres').innerHTML=`<div class="veredicto ok"><b>Correcto</b>${esc(c.exp)}</div><div><p class="eyebrow" style="margin-bottom:4px">Cómo se corrige</p><pre class="sol">${esc(c.fix)}</pre></div>`;
+  }else{
+    $('cres').innerHTML='<div class="veredicto mal"><b>Esa no es</b>Volvé a leer el pedido y mirá el resultado con desconfianza. Probá con otra.</div>';
+  }
+});
+
+/* ---------- Práctica: Entender el pedido ---------- */
+function pintaNavP(){
+  $('nav-p').innerHTML=PEDIDOS.map((c,i)=>`<button data-p="${i+1}" class="${pedOk.has(i+1)?'ok':''}" aria-current="${curP===i+1}" aria-label="Pedido ${i+1}">${i+1}</button>`).join('');
+}
+function pintaPedidos(){
+  pintaNavP();
+  const p=PEDIDOS[curP-1];
+  $('pedido').innerHTML=`<div><p class="eyebrow">Pedido ${curP} de ${PEDIDOS.length} · ${esc(p.t)}</p><p class="consigna" style="margin-top:2px">${esc(p.pedido)}</p></div>
+   <p class="pedido">Marcá las preguntas que harías antes de tocar los datos.</p>
+   <div class="gap" id="pqs">${p.o.map((o,i)=>`<label class="pq"><input type="checkbox" data-q="${i}" ${selP.has(i)?'checked':''}><span>${esc(o.t)}<span class="why" hidden></span></span></label>`).join('')}</div>
+   <div class="fila"><button class="btn pri" id="rev">Revisar</button></div><div id="pres" class="gap"></div>`;
+}
+$('nav-p').addEventListener('click',e=>{const k=e.target.dataset.p;if(!k)return;curP=+k;selP=new Set();pintaPedidos()});
+$('pedido').addEventListener('change',e=>{const q=e.target.dataset.q;if(q===undefined)return;e.target.checked?selP.add(+q):selP.delete(+q)});
+$('pedido').addEventListener('click',e=>{
+  if(e.target.id!=='rev')return;
+  const p=PEDIDOS[curP-1];
+  const buenas=p.o.map((o,i)=>o.ok?i:-1).filter(i=>i>=0), faltan=buenas.filter(i=>!selP.has(i)).length, sobran=[...selP].filter(i=>!p.o[i].ok).length;
+  document.querySelectorAll('#pqs .pq').forEach((lab,i)=>{
+    const o=p.o[i], marcada=selP.has(i), w=lab.querySelector('.why');
+    lab.classList.remove('ok','mal');
+    if(o.ok){lab.classList.add('ok');w.hidden=false;w.textContent=(marcada?'Buena pregunta. ':'Te faltó esta. ')+o.w}
+    else{lab.classList.add('mal');w.hidden=false;w.textContent=(marcada?'No ayuda. ':'Bien en no marcarla. ')+o.w}
+  });
+  const ok=faltan===0&&sobran===0;
+  intento({tipo:'pedido',ref:curP,ok,elegidas:[...selP].sort(),faltan,sobran});
+  if(ok){
+    pedOk.add(curP); guarda(); progreso(); pintaNavP(); pintaHoy();
+    $('pres').innerHTML='<div class="veredicto ok"><b>Bien armado</b>Hiciste las preguntas que importan y evitaste las que no ayudan. Así se evita medir lo equivocado.</div>';
+  }else{
+    $('pres').innerHTML=`<div class="veredicto mal"><b>Casi</b>${faltan?`Te faltaron ${faltan} ${faltan===1?'pregunta buena':'preguntas buenas'}. `:''}${sobran?`Marcaste ${sobran} que ${sobran===1?'no ayuda':'no ayudan'}. `:''}Leé las explicaciones, ajustá y volvé a revisar.</div>`;
+  }
+});
+
+/* ---------- Práctica: Dos sistemas (dos motores inventados que no coinciden) ---------- */
+let DBA=null, DBB=null, DBC=null, conx='a', selD=new Set(), dosPaso={causas:false,informe:false};
+function armaDos(){
+  [DBA,DBB,DBC].forEach(d=>{if(d)d.close()}); DBC=null;
+  const r=rng(515), p2=n=>String(n).padStart(2,'0'), SERV=['Clínica','Cirugía','Maternidad'], filas=[];
+  for(let i=0;i<56;i++)filas.push({k:'n',f:'2026-10-'+p2(1+Math.floor(r()*30)),h:p2(7+Math.floor(r()*14))+':'+p2(Math.floor(r()*60)),s:SERV[Math.floor(r()*3)]});
+  for(let i=0;i<4;i++)filas.push({k:'c',f:'2026-10-31',h:'23:'+p2(5+i*14),s:SERV[Math.floor(r()*3)]});
+  filas.sort((a,b)=>(a.f+a.h)<(b.f+b.h)?-1:1);
+  filas.forEach((x,i)=>{x.id=i+1;x.hist='H'+(4000+i*3)});
+  const nor=filas.filter(x=>x.k==='n'), sinF=new Set([nor[10].id,nor[33].id]), dup=nor[20].id;
+  DBA=new SQL.Database(); DBA.run('CREATE TABLE altas_adm(id_alta INTEGER, historia TEXT, servicio TEXT, fecha_alta TEXT, hora_alta TEXT)');
+  let st=DBA.prepare('INSERT INTO altas_adm VALUES(?,?,?,?,?)'); filas.forEach(x=>st.run([x.id,x.hist,x.s,x.f,x.h])); st.free();
+  DBB=new SQL.Database(); DBB.run('CREATE TABLE facturas(id_factura INTEGER, historia TEXT, servicio TEXT, fecha_facturacion TEXT)');
+  st=DBB.prepare('INSERT INTO facturas VALUES(?,?,?,?)'); let n=90001;
+  filas.filter(x=>!sinF.has(x.id)).sort((a,b)=>{const fa=a.k==='c'?'2026-11-01':a.f, fb=b.k==='c'?'2026-11-01':b.f; return (fa+a.h)<(fb+b.h)?-1:1}).forEach(x=>{
+    const fa=x.k==='c'?'2026-11-01':x.f; st.run([n++,x.hist,x.s.toUpperCase().normalize('NFD').replace(/[̀-ͯ]/g,''),fa]);
+    if(x.id===dup)st.run([n++,x.hist,x.s.toUpperCase().normalize('NFD').replace(/[̀-ͯ]/g,''),fa]);
+  }); st.free();
+}
+function armaMiAnalisis(){
+  DBC=new SQL.Database(); DBC.run('CREATE TABLE altas_adm(id_alta INTEGER, historia TEXT, servicio TEXT, fecha_alta TEXT, hora_alta TEXT)'); DBC.run('CREATE TABLE facturas(id_factura INTEGER, historia TEXT, servicio TEXT, fecha_facturacion TEXT)');
+  let st=DBC.prepare('INSERT INTO altas_adm VALUES(?,?,?,?,?)'); DBA.exec('SELECT * FROM altas_adm')[0].values.forEach(v=>st.run(v)); st.free();
+  st=DBC.prepare('INSERT INTO facturas VALUES(?,?,?,?)'); DBB.exec('SELECT * FROM facturas')[0].values.forEach(v=>st.run(v)); st.free();
+}
+const CX={
+  a:{n:'Sistema A',s:'Admisión',tabla:'altas_adm',cols:'id_alta · historia · servicio · fecha_alta · hora_alta',nota:'Una fila por alta registrada por Admisión. «historia» es el número de historia clínica inventado.',
+    ej:[['SELECT COUNT(*) FROM altas_adm','Cuántas altas registró Admisión'],['SELECT servicio, COUNT(*) FROM altas_adm GROUP BY servicio','Altas por servicio']]},
+  b:{n:'Sistema B',s:'Facturación',tabla:'facturas',cols:'id_factura · historia · servicio · fecha_facturacion',nota:'Una fila por factura emitida. Ojo: el servicio viene escrito en mayúsculas y sin tildes, y la fecha es la de facturación, no la del alta.',
+    ej:[['SELECT COUNT(*) FROM facturas WHERE fecha_facturacion < \'2026-11-01\'','Facturas con fecha de octubre'],['SELECT historia, COUNT(*) FROM facturas GROUP BY historia HAVING COUNT(*) > 1','Historias facturadas más de una vez'],['SELECT * FROM facturas WHERE fecha_facturacion >= \'2026-11-01\'','Facturas que cayeron en noviembre']]},
+  c:{n:'Mi análisis',s:'A + B exportado',tabla:'altas_adm y facturas',cols:'las dos tablas, una al lado de la otra',nota:'Tu propia planilla: copiaste lo exportado de B al lado de lo de A. Acá sí se pueden cruzar con JOIN.',
+    ej:[['SELECT a.historia, a.fecha_alta, a.hora_alta FROM altas_adm a LEFT JOIN facturas f ON f.historia = a.historia WHERE f.historia IS NULL','Altas de A que no aparecen en B'],['SELECT a.historia, a.fecha_alta, a.hora_alta, f.fecha_facturacion FROM altas_adm a JOIN facturas f ON f.historia = a.historia WHERE a.fecha_alta <> f.fecha_facturacion','Altas cuya fecha difiere entre A y B']]}
+};
+function dbDe(c){return c==='a'?DBA:c==='b'?DBB:DBC}
+function pintaConx(){
+  $('conx').innerHTML=['a','b','c'].map(k=>`<button type="button" data-k="${k}" aria-pressed="${conx===k}" ${k==='c'&&!DBC?'disabled':''}>${CX[k].n}<small>${CX[k].s}${k==='c'&&!DBC?' · sin crear':''}</small></button>`).join('');
+  const c=CX[conx];
+  $('cxinfo').innerHTML=`<b>Conexión activa: ${c.n} · ${c.s}.</b> Tabla${conx==='c'?'s':''}: <code style="font-family:var(--f-mono)">${esc(c.tabla)}</code><br><span style="font-size:13px">Columnas: ${esc(c.cols)}</span><br><span style="font-size:13px">${esc(c.nota)}</span>`
+   +(conx==='b'&&!DBC?`<div style="margin-top:8px"><button type="button" class="btn" id="imp">Exportar las facturas y cargarlas en mi análisis</button><p style="font-size:12.5px;margin-top:6px;color:var(--muted)">En el trabajo es pedir un archivo CSV y cargarlo en tu planilla o base. Acá se hace con un botón.</p></div>`:'')
+   +`<div class="ejemplos">`+c.ej.map(x=>`<button type="button" data-q="${esc(x[0])}"><code>${esc(x[0])}</code><span>${esc(x[1])}</span></button>`).join('')+`</div>`;
+}
+function pintaConcl(){
+  if(dosOk.has(1)){
+    $('dosconcl').innerHTML='<div class="veredicto ok"><b>Resuelto</b>60 − 4 por corte de fecha − 2 sin facturar + 1 factura duplicada = 55. Cada sistema cuenta algo distinto y, además, hay dos errores concretos para corregir. Lo que hay que acordar es el criterio: qué es «un alta de octubre».</div>';return;
+  }
+  const O=[
+    {t:'Altas de la noche del 31 de octubre que Facturación registró el 1 de noviembre',ok:1,w:'Admisión cuenta por fecha de alta y Facturación por fecha de facturación. Son 4 altas que caen en meses distintos.'},
+    {t:'Altas que todavía no tienen factura',ok:1,w:'Hay 2 altas en A sin ninguna fila en B. Se ven con un LEFT JOIN.'},
+    {t:'Una alta facturada dos veces',ok:1,w:'Una historia aparece dos veces en B. Se ve con GROUP BY y HAVING COUNT(*) > 1.'},
+    {t:'Admisión contó mal',ok:0,w:'Sin evidencia, es una acusación. Hay causas que se pueden mostrar con consultas.'},
+    {t:'El motor de Facturación calcula distinto',ok:0,w:'Los motores cuentan filas igual. La diferencia está en los datos y en el criterio, no en el programa.'},
+    {t:'Hay que quedarse con el número de Facturación porque es el contable',ok:0,w:'Elegir uno sin explicar la diferencia esconde el problema.'}
+  ];
+  const I=[
+    {t:'El número correcto es 60: Admisión registra todas las altas.',ok:0,w:'Falta decir qué se está contando. Si el criterio es otro, 60 puede no ser lo que pidió tu jefa.'},
+    {t:'La diferencia de 5 se explica con cuentas: −4 por corte de fecha, −2 sin facturar, +1 factura duplicada. Falta acordar un criterio único y corregir la duplicada y las pendientes.',ok:1,w:'Explica el número, muestra la evidencia y propone qué decidir.'},
+    {t:'Los números no coinciden; que lo revise Sistemas.',ok:0,w:'Devuelve el problema sin analizarlo. Tu valor es explicar por qué.'},
+    {t:'Promediamos los dos: 57,5.',ok:0,w:'Inventa un tercer número que no corresponde a ningún criterio.'}
+  ];
+  window._DO={O,I};
+  $('dosconcl').innerHTML=`<div><p class="eyebrow">Tu conclusión</p><p class="consigna" style="margin-top:2px">Antes de contestar, mirá los datos de A, de B y de tu análisis.</p></div>
+   <div><p class="pedido"><b>1.</b> Marcá lo que explica la diferencia de 5.</p><div class="gap" id="dcausas">${O.map((o,i)=>`<label class="pq"><input type="checkbox" data-d="${i}" ${selD.has(i)?'checked':''}><span>${esc(o.t)}<span class="why" hidden></span></span></label>`).join('')}</div>
+   <div class="fila" style="margin-top:8px"><button class="btn pri" id="dcheq">Revisar</button></div><div id="dcres" class="gap" style="margin-top:8px"></div></div>
+   <div id="dinf" ${dosPaso.causas?'':'hidden'}><p class="pedido"><b>2.</b> ¿Qué le contestás a tu jefa?</p><div class="ops">${I.map((o,i)=>`<button class="op" data-i="${i}">${esc(o.t)}</button>`).join('')}</div><div id="dires" class="gap" style="margin-top:8px"></div></div>`;
+}
+function pintaDos(){
+  pintaConx(); pintaConcl();
+  if(!SQL){$('res2').innerHTML='<div class="veredicto info">Cargando el motor SQL…</div>'}
+}
+$('conx').addEventListener('click',e=>{const b=e.target.closest('button[data-k]');if(!b||b.disabled)return;conx=b.dataset.k;pintaConx();$('res2').innerHTML=''});
+function corre2(q){
+  if(!SQL||!dbDe(conx)){return}
+  $('ed2').value=q; ejecuta2();
+}
+function ejecuta2(){
+  const q=$('ed2').value.trim(), out=$('res2'), D=dbDe(conx); if(!q||!D)return;
+  const cab=`<p class="pie" style="margin:0 0 6px">Ejecutada en <b>${CX[conx].n} · ${CX[conx].s}</b></p>`;
+  if(!/^\s*(select|with)\b/i.test(q)){out.innerHTML='<div class="veredicto mal"><b>Solo consultas SELECT</b>En esta etapa se leen datos; no se modifican.</div>';return}
+  let res; try{res=D.exec(q)}catch(err){
+    out.innerHTML=`<div class="veredicto mal"><b>La consulta tiene un error</b>${esc(traduce(err.message,CX[conx].tabla))}<br><span style="opacity:.75;font-size:12.5px">Mensaje original: ${esc(err.message)}</span></div>`;
+    intento({tipo:'dos',ref:'consulta',conexion:conx,ok:false,error:true,consulta:q.slice(0,600)});return}
+  intento({tipo:'dos',ref:'consulta',conexion:conx,ok:null,consulta:q.slice(0,600)});
+  out.innerHTML=cab+(res.length?grafHtml(res[res.length-1])+tablaHtml(res[res.length-1]):'<div class="veredicto info"><b>Sin filas</b>La consulta no devolvió datos.</div>');
+}
+$('run2').addEventListener('click',ejecuta2);
+$('clr2').addEventListener('click',()=>{$('ed2').value='';$('res2').innerHTML='';$('ed2').focus()});
+$('ed2').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();ejecuta2()}});
+$('cxinfo').addEventListener('click',e=>{
+  const q=e.target.closest('button[data-q]'); if(q){corre2(q.dataset.q);$('ed2').scrollIntoView({block:'center',behavior:'smooth'});return}
+  if(e.target.id==='imp'){if(!DBB)return;armaMiAnalisis();intento({tipo:'dos',ref:'importar',ok:true});conx='c';pintaConx();$('res2').innerHTML='<div class="veredicto ok"><b>Listo</b>Cargaste las facturas de B al lado de las altas de A. Ahora la conexión «Mi análisis» permite cruzarlas.</div>'}
+});
+$('dosconcl').addEventListener('change',e=>{const d=e.target.dataset.d;if(d===undefined)return;e.target.checked?selD.add(+d):selD.delete(+d)});
+$('dosconcl').addEventListener('click',e=>{
+  const O=window._DO&&window._DO.O, I=window._DO&&window._DO.I; if(!O)return;
+  if(e.target.id==='dcheq'){
+    const buenas=O.map((o,i)=>o.ok?i:-1).filter(i=>i>=0), faltan=buenas.filter(i=>!selD.has(i)).length, sobran=[...selD].filter(i=>!O[i].ok).length;
+    document.querySelectorAll('#dcausas .pq').forEach((lab,i)=>{
+      const o=O[i], m=selD.has(i), w=lab.querySelector('.why'); lab.classList.remove('ok','mal'); w.hidden=false;
+      if(o.ok){lab.classList.add('ok');w.textContent=(m?'Sí. ':'Te faltó. ')+o.w}else{lab.classList.add('mal');w.textContent=(m?'No. ':'Bien en no marcarla. ')+o.w}
+    });
+    const ok=!faltan&&!sobran; intento({tipo:'dos',ref:'causas',ok,elegidas:[...selD].sort(),faltan,sobran});
+    if(ok){dosPaso.causas=true;$('dinf').hidden=false;$('dcres').innerHTML='<div class="veredicto ok"><b>Bien</b>Las tres causas. Ahora, ¿cómo se lo decís a tu jefa?</div>'}
+    else{$('dcres').innerHTML=`<div class="veredicto mal"><b>Casi</b>${faltan?`Te faltaron ${faltan}. `:''}${sobran?`Marcaste ${sobran} que no corresponde${sobran>1?'n':''}. `:''}Probá las consultas de cada conexión y ajustá.</div>`}
+    return;
+  }
+  const b=e.target.closest('.op'); if(b&&b.dataset.i!==undefined){
+    const o=I[+b.dataset.i]; b.classList.add(o.ok?'ok':'mal');
+    intento({tipo:'dos',ref:'informe',ok:!!o.ok,respuesta:+b.dataset.i});
+    if(o.ok){
+      dosOk.add(1); guarda(); progreso(); pintaHoy(); pintaConcl();
+    }else{$('dires').innerHTML=`<div class="veredicto mal"><b>Esa no</b>${esc(o.w)}</div>`}
+  }
+});
+
+/* ---------- Subpestañas de práctica ---------- */
+function pintaSub(){
+  document.querySelectorAll('#sub button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===sub));
+  $('p-sql').hidden=sub!=='sql'; $('p-casos').hidden=sub!=='casos'; $('p-pedidos').hidden=sub!=='pedidos'; $('p-dos').hidden=sub!=='dos';
+  if(sub==='casos')pintaCasos();
+  if(sub==='pedidos')pintaPedidos();
+  if(sub==='dos')pintaDos();
+}
+$('sub').addEventListener('click',e=>{const s=e.target.dataset.s;if(!s)return;sub=s;pintaSub()});
+
+/* ---------- Motor SQL (se carga después de mostrar la página) ---------- */
+function cargaMotor(){
+  const s=document.createElement('script');
+  s.src='https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.8.0/sql-asm.js';
+  s.onload=()=>{
+    initSqlJs().then(m=>{SQL=m;armaBase();armaDos();$('run').disabled=false;$('run2').disabled=false;if(sub==='dos')pintaDos();
+      $('motor').className='veredicto ok';$('motor').innerHTML='<b>Motor SQL listo</b>Funciona en este dispositivo, sin instalar nada.';
+      setTimeout(()=>{$('motor').hidden=true},2500);
+      if(sub==='casos')pintaCasos();
+    }).catch(()=>fallo());
+  };
+  s.onerror=fallo;
+  document.head.appendChild(s);
+}
+function fallo(){
+  $('motor').className='veredicto mal';
+  $('motor').innerHTML='<b>No se pudo cargar el motor SQL</b>Puede ser la conexión. Recargá la página para reintentar. Lo demás funciona igual.';
+}
+
+/* ---------- Registro del artefacto (si este visor lo ofrece) ---------- */
+async function conectaRegistro(){
+  nota('conectando');
+  try{
+    if(true){nota('local');return}
+    const db=await window.claude.use('db');
+    if(!db){nota('local');return}
+    let puedeEscribir=true;
+    try{const u=await window.claude.use('user'); if(u&&u.can){const c=await u.can('data.write'); if(c===false)puedeEscribir=false}}catch(e){}
+    if(!puedeEscribir){nota('local');return}
+    DBX=db;
+    const aviso=setTimeout(()=>{if(!remotoListo)nota('lento')},10000);
+    db.doc('estado/avance').onSnapshot(s=>{
+      if(s.exists){
+        const d=s.data();
+        if(!s.metadata.hasPendingWrites&&JSON.stringify(d)!==JSON.stringify(serial())){aplica(d);guardaLocal();repinta()}
+        if(!s.metadata.fromCache){remotoListo=true;clearTimeout(aviso);nota('ok')}
+      }else if(!s.metadata.fromCache){
+        remotoListo=true;clearTimeout(aviso);nota('ok');
+        if(matOk.size||ejOk.size||casosOk.size||pedOk.size||dosOk.size||Object.keys(repaso).length)guarda();
+      }
+    },()=>{nota('error')});
+  }catch(e){nota('local')}
+}
+
+/* ---------- Arranque ---------- */
+cargaLocal();
+pintaMalla();pintaCats();pintaGlos();pintaNav();pintaEj();pintaNavC();pintaNavP();progreso();pintaHoy();pintaSub();
+ir(location.hash.slice(1)||'practica');
+cargaMotor();
+conectaRegistro();
+</script>
+
+</body></html>
