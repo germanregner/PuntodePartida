@@ -1,0 +1,1088 @@
+<!DOCTYPE html><html lang="es-AR"><head><script>/* copia de muestra: memoria propia */(()=>{const M=()=>{const m=new Map();return new Proxy({getItem:k=>m.has(String(k))?m.get(String(k)):null,setItem:(k,v)=>{m.set(String(k),String(v))},removeItem:k=>{m.delete(String(k))},clear:()=>m.clear(),key:i=>[...m.keys()][i]??null},{get:(t,k)=>k==='length'?m.size:k in t?t[k]:m.has(k)?m.get(k):undefined,set:(t,k,v)=>{m.set(String(k),String(v));return true},ownKeys:()=>[...m.keys()],getOwnPropertyDescriptor:(t,k)=>m.has(k)?{value:m.get(k),enumerable:true,configurable:true}:undefined})};
+for(const n of['localStorage','sessionStorage'])try{Object.defineProperty(window,n,{value:M(),configurable:true})}catch{}
+try{if(navigator.serviceWorker)navigator.serviceWorker.register=()=>new Promise(()=>{})}catch{}
+window.avisaMuestra=(q,x)=>parent.postMessage({muestra:q,...x},'*')})()</script><script>/* El gesto de todas las muestras: a la izquierda avanza (y si hay algo para resolver, se resuelve solo); a la derecha vuelve.
+   alDeslizar(sigue, vuelve, {dibujo:true}) — con «dibujo», el lienzo se deja para el dedo. */
+window.alDeslizar=(sigue,vuelve,o={})=>{let g=null,tira=null,tapa=0,ult=0;
+const propio=t=>{for(let e=t;e&&e.nodeType===1;e=e.parentElement){if(e.matches('input,textarea,select,[draggable="true"]')||o.dibujo&&e.matches('canvas'))return true;if(e!==document.body&&e!==document.documentElement&&e.scrollWidth>e.clientWidth+40&&/auto|scroll/.test(getComputedStyle(e).overflowX))tira=[e,e.scrollLeft]}return false};
+const ini=(x,y,t)=>{tira=null;g=propio(t)?null:[x,y]},mueve=(x,y)=>{if(!g)return;const dx=x-g[0],dy=y-g[1];if(Math.abs(dx)<44||Math.abs(dx)<Math.abs(dy)*1.5)return;g=null;if(tira){const[e,a]=tira;if(dx<0?a+e.clientWidth<e.scrollWidth-6:a>6)return}tapa=Date.now();if(tapa-ult<380)return;ult=tapa;dx<0?sigue():vuelve&&vuelve();setTimeout(()=>{const f=document.activeElement;if(f&&!f.matches('input,textarea'))f.blur()},480)};
+const c={capture:true,passive:true};addEventListener('touchstart',e=>e.touches.length===1?ini(e.touches[0].clientX,e.touches[0].clientY,e.target):g=null,c);addEventListener('touchmove',e=>mueve(e.touches[0].clientX,e.touches[0].clientY),c);
+addEventListener('mousedown',e=>ini(e.clientX,e.clientY,e.target),c);addEventListener('mousemove',e=>{if(e.buttons===1)mueve(e.clientX,e.clientY)},c);addEventListener('mouseup',()=>g=null,c);
+addEventListener('click',e=>{if(e.isTrusted&&Date.now()-tapa<380){e.preventDefault();e.stopImmediatePropagation()}},true);addEventListener('dragstart',e=>{if(!e.target.closest?.('[draggable="true"]'))e.preventDefault()});
+const s=document.createElement('style');s.textContent='html,body{touch-action:pan-y;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}';document.head.append(s)};
+</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Mantenimiento edilicio. Maqueta con datos inventados</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Rubik:wght@500;600;700&display=swap">
+<style>
+/* Concepto: tablero clínico sobrio, semáforo siempre con ícono y texto (nunca solo color), una mano, pantalla de celular. */
+:root{
+ --bg:#eef2f6;--card:#ffffff;--ink:#0b2239;--mut:#4a5b6c;--line:#d3dce6;--acc:#0b5c91;--accbg:#e6f0f8;--on-acc:#ffffff;
+ --ok:#17663b;--okbg:#e2f3e9;--warn:#7a4300;--warnbg:#fff2d3;--warnln:#c57800;--bad:#9d2218;--badbg:#fde7e4;--badln:#d4382c;
+ --shadow:0 1px 2px rgba(8,36,63,.08),0 6px 18px rgba(8,36,63,.08);
+ --f-body:'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+ --f-head:'Rubik',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+ --bg:#0d1620;--card:#162331;--ink:#e6eef6;--mut:#a3b4c5;--line:#2a3d50;--acc:#8cc4f2;--accbg:#163049;--on-acc:#06233a;
+ --ok:#7fd4a0;--okbg:#12301f;--warn:#f5d77a;--warnbg:#3a2c08;--warnln:#b45309;--bad:#ffb4ab;--badbg:#3d1512;--badln:#d4382c;
+ --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 18px rgba(0,0,0,.35);color-scheme:dark}}
+:root[data-theme="dark"]{
+ --bg:#0d1620;--card:#162331;--ink:#e6eef6;--mut:#a3b4c5;--line:#2a3d50;--acc:#8cc4f2;--accbg:#163049;--on-acc:#06233a;
+ --ok:#7fd4a0;--okbg:#12301f;--warn:#f5d77a;--warnbg:#3a2c08;--warnln:#b45309;--bad:#ffb4ab;--badbg:#3d1512;--badln:#d4382c;
+ --shadow:0 1px 2px rgba(0,0,0,.5),0 6px 18px rgba(0,0,0,.35);color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light}
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.45;padding-bottom:calc(150px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+h1,h2,h3,h4{font-family:var(--f-head);margin:0;line-height:1.2;text-wrap:balance}
+h2{font-size:22px}h3{font-size:18px}h4{font-size:15px}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.app{max-width:760px;margin:0 auto}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--bg);display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.top .ttl{flex:1;min-width:0}
+.top .ttl b{display:block;font-family:var(--f-head);font-size:16px;line-height:1.1}
+.top .ttl span{font-size:12px;color:var(--mut)}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 12px;font-weight:700;font-size:13px;min-height:40px}
+.pill.on{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+main{padding-top:14px;display:flex;flex-direction:column;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;box-shadow:var(--shadow);min-width:0}
+.card.flat{box-shadow:none}
+.sub{color:var(--mut);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.sp{justify-content:space-between}
+.gap8{display:flex;flex-direction:column;gap:8px}
+.gap12{display:flex;flex-direction:column;gap:12px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+/* botones */
+.btn{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:11px 14px;font-weight:700;min-height:46px;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.btn.pri{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+.btn.bad{border-color:var(--badln);color:var(--bad)}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.btn.wide{width:100%}
+.seg{border:1px solid var(--line);background:var(--card);padding:8px 12px;border-radius:999px;font-weight:700;font-size:14px;min-height:42px}
+.seg.on{background:var(--acc);color:var(--on-acc);border-color:var(--acc)}
+.seg[disabled]{opacity:.45}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.scroll-x{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chipsx{display:flex;flex:none;gap:8px;overflow-x:auto;overflow-y:hidden;padding:2px 0 8px;min-height:50px;align-items:center}
+.chipsx .seg{flex:0 0 auto}
+/* etiquetas */
+.chip{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;font-size:12.5px;font-weight:700;border:1px solid var(--line);background:var(--card);white-space:nowrap}
+.chip.p1{background:var(--badbg);color:var(--bad);border-color:var(--badln)}
+.chip.p2{background:var(--warnbg);color:var(--warn);border-color:var(--warnln)}
+.chip.p3{background:var(--accbg);color:var(--acc);border-color:var(--acc)}
+.chip.p4{color:var(--mut)}
+.chip.ok{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
+.chip.warn{background:var(--warnbg);color:var(--warn);border-color:var(--warnln)}
+.chip.bad{background:var(--badbg);color:var(--bad);border-color:var(--badln)}
+.chip.info{background:var(--accbg);color:var(--acc);border-color:var(--acc)}
+.chip.mut{color:var(--mut)}
+/* tablero */
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kpi{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:2px;box-shadow:var(--shadow);min-height:104px}
+.kpi .kl{font-size:13px;color:var(--mut);font-weight:700}
+.kpi .kv{font-family:var(--f-head);font-size:32px;line-height:1.05;font-variant-numeric:tabular-nums}
+.kpi .ks{font-size:12.5px;color:var(--mut)}
+.kpi.mini{min-height:84px}.kpi.mini .kv{font-size:26px}
+.kpi.bad{border-color:var(--badln)}
+.banner{border:2px solid var(--badln);background:var(--badbg);color:var(--ink);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.banner h3{color:var(--bad);display:flex;gap:8px;align-items:center}
+.item{width:100%;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.item:hover{border-color:var(--acc)}
+.item .t1{font-weight:700}
+.item .t2{font-size:14px;color:var(--mut)}
+.etapa{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700}
+.etapa .bars{display:inline-flex;gap:2px}
+.etapa .bars i{display:block;width:12px;height:6px;border-radius:2px;background:var(--line)}
+.etapa .bars i.on{background:var(--acc)}
+.torre{display:flex;flex-direction:column;gap:6px}
+.pisos{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.pc{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:8px 10px;text-align:left;display:flex;flex-direction:column;gap:1px;min-height:62px}
+.pc b{font-family:var(--f-head);font-size:15px}
+.pc span{font-size:12.5px}
+.pc.ok{border-color:var(--ok);background:var(--okbg);color:var(--ok)}
+.pc.warn{border-color:var(--warnln);background:var(--warnbg);color:var(--warn)}
+.pc.bad{border-color:var(--badln);background:var(--badbg);color:var(--bad)}
+.pc.info{border-color:var(--acc);background:var(--accbg);color:var(--acc)}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc)}
+.bar.w i{background:var(--warnln)}
+.brow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) auto;gap:8px;align-items:center;font-size:14px}
+.brow .n{font-variant-numeric:tabular-nums;font-weight:700;text-align:right;min-width:52px}
+.seg2{display:inline-flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.seg2 button{border:0;background:transparent;padding:8px 14px;font-weight:700;min-height:42px}
+.seg2 button.on{background:var(--acc);color:var(--on-acc)}
+/* ronda */
+.rsp{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.rsp.done{border-color:var(--ok)}
+.rsp .acc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.sem{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line)}
+.sem.ok{background:var(--okbg);color:var(--ok);border-color:var(--ok)}
+.sem.warn{background:var(--warnbg);color:var(--warn);border-color:var(--warnln)}
+.sem.bad{background:var(--badbg);color:var(--bad);border-color:var(--badln)}
+.sem.gr{color:var(--mut)}
+table{border-collapse:collapse;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:center;white-space:nowrap}
+th{background:var(--accbg);color:var(--ink)}
+td:first-child,th:first-child{text-align:left;position:sticky;left:0;background:var(--card)}
+th:first-child{background:var(--accbg)}
+/* hoja inferior */
+#veil{position:fixed;inset:0;background:rgba(5,15,25,.55);z-index:40}
+#sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;background:var(--bg);border-radius:18px 18px 0 0;max-height:90vh;display:flex;flex-direction:column;box-shadow:0 -8px 30px rgba(0,0,0,.35);max-width:760px;margin:0 auto}
+#sheetHead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px max(16px,env(safe-area-inset-left,0px)) 6px max(16px,env(safe-area-inset-left,0px))}
+#sheetBody>*{flex-shrink:0}
+#sheetBody{overflow:auto;padding:4px max(16px,env(safe-area-inset-right,0px)) calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px;-webkit-overflow-scrolling:touch}
+.x{border:1px solid var(--line);background:var(--card);border-radius:12px;min-height:42px;min-width:42px;font-weight:700}
+/* barra inferior y botón de reporte */
+.nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:4px max(4px,env(safe-area-inset-left,0px)) env(safe-area-inset-bottom,0px) max(4px,env(safe-area-inset-right,0px))}
+.nav button{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;font-size:12px;font-weight:700;color:var(--mut);min-height:56px;border-radius:10px}
+.nav button svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.nav button[aria-current="page"]{color:var(--acc);background:var(--accbg)}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(72px + env(safe-area-inset-bottom,0px));z-index:31;background:var(--acc);color:var(--on-acc);border:0;border-radius:999px;padding:0 22px 0 18px;min-height:56px;font-size:17px;font-weight:800;letter-spacing:.2px;line-height:1;white-space:nowrap;display:flex;align-items:center;gap:8px;border:3px solid var(--bg);box-shadow:0 0 0 1px var(--ink),0 8px 22px rgba(0,0,0,.45)}
+.fab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(136px + env(safe-area-inset-bottom,0px));z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-weight:700;max-width:90vw;font-size:14px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label,.field .lab{font-weight:700;font-size:14px}
+input[type=text],input[type=search],input[type=number],select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;min-height:46px;width:100%}
+input[type=checkbox]{width:22px;height:22px}
+.chk{display:flex;align-items:center;gap:10px;font-weight:700;min-height:44px}
+.hr{height:1px;background:var(--line);border:0;margin:2px 0}
+.tl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tl li{display:grid;grid-template-columns:auto 1fr;gap:10px;font-size:14px}
+.tl li time{color:var(--mut);font-size:12.5px;min-width:96px}
+.clock{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.clock div{border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.clock b{display:block;font-family:var(--f-head);font-size:18px}
+.clock span{font-size:12.5px;color:var(--mut)}
+.note{border-left:4px solid var(--warnln);background:var(--warnbg);color:var(--ink);padding:10px 12px;border-radius:8px;font-size:14px}
+.note.info{border-left-color:var(--acc);background:var(--accbg)}
+.step{counter-increment:s;display:grid;grid-template-columns:32px 1fr;gap:10px}
+.step::before{content:counter(s);font-family:var(--f-head);font-weight:700;background:var(--acc);color:var(--on-acc);width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:12px}
+.tag{font-size:12px;color:var(--mut)}
+.foot{font-size:12.5px;color:var(--mut);text-align:center;padding:4px 0 12px}
+@media (min-width:560px){.kpis{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+<div class="app">
+ <header class="top">
+  <div class="ttl"><b>Mantenimiento edilicio</b><span>Edificio de ejemplo · datos inventados</span></div>
+  <button class="pill" id="ctxBtn" data-act="ctx" aria-label="Elegir torre y piso de trabajo"></button>
+  <button class="pill" data-act="mas" aria-label="Más secciones">Más ☰</button>
+ </header>
+ <main id="view" aria-live="polite"></main>
+</div>
+<button class="fab" data-act="reportar" aria-label="Reportar una falla"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>Reportar</button>
+<nav class="nav" aria-label="Secciones principales">
+ <button data-go="inicio"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg>Inicio</button>
+ <button data-go="rondas"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM9 14l2 2 4-4"/></svg>Rondas</button>
+ <button data-go="fallas"><svg viewBox="0 0 24 24"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg>Fallas</button>
+ <button data-go="preventivo"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg>Preventivo</button>
+ <button data-go="espacios"><svg viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 8h8v13M4 21h16M8 9h2M8 13h2M8 17h2M15 12h2M15 16h2"/></svg>Espacios</button>
+</nav>
+<div id="veil" hidden></div>
+<section id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+ <div id="sheetHead"><h3 id="sheetTitle"></h3><button class="x" data-act="cerrar" aria-label="Cerrar">✕</button></div>
+ <div id="sheetBody"></div>
+</section>
+<div id="toast" role="status" hidden></div>
+<script>
+'use strict';
+/* ================= DATOS Y ESTRUCTURA ================= */
+const MIN=60000,H=3600000,D=86400000;
+let SHIFT=0;                       // reloj de la demo: se congela mientras la página está cerrada
+const NOW=()=>Date.now()-SHIFT;
+const R=(a,b,ex=[])=>{const o=[];for(let i=a;i<=b;i++)if(!ex.includes(i))o.push(i);return o};
+function mulberry(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+
+const TORRES=[
+ {id:1,nombre:'Norte',pisos:[
+  {p:1,sector:'Internación clínica / quirúrgica',camas:R(5101,5110),salas:{5107:'Sala de padres'}},
+  {p:2,sector:'Internación pediátrica',camas:R(5201,5224),subs:[{desde:5201,hasta:5208,sector:'Pediatría A'},{desde:5209,hasta:5214,sector:'Pediatría B'},{desde:5215,hasta:5224,sector:'Pediatría C'}]},
+  {p:3,sector:'Internación clínica',camas:R(5301,5321),subs:[{desde:5301,hasta:5315,sector:'Internación clínica'},{desde:5316,hasta:5321,sector:'UTI pediátrica'}]},
+  {p:4,sector:'Internación clínica / quirúrgica C',camas:R(5401,5412)}]},
+ {id:2,nombre:'Sur',pisos:[
+  {p:1,sector:'Terapia intensiva',camas:R(6101,6124),subs:[{desde:6101,hasta:6114,sector:'Terapia intensiva general'},{desde:6115,hasta:6118,sector:'Terapia intensiva aislados'},{desde:6119,hasta:6124,sector:'Terapia intensiva críticos'}]},
+  {p:2,sector:'Obstetricia y ginecología',camas:R(6201,6213)},
+  {p:3,sector:'Obstetricia y ginecología',camas:R(6301,6314)},
+  {p:4,sector:'Obstetricia y ginecología',camas:R(6401,6414)}]},
+ {id:3,nombre:'Este',pisos:[
+  {p:0,sector:'Internación clínica / quirúrgica',camas:R(7001,7010)},
+  {p:1,sector:'Internación clínica / quirúrgica',camas:R(7101,7113)},
+  {p:2,sector:'Internación clínica / quirúrgica',camas:R(7201,7213)},
+  {p:3,sector:'Internación clínica / oncológica',camas:R(7301,7312)}]},
+ {id:4,nombre:'Oeste',pisos:[
+  {p:0,sector:'Unidad de cuidados especiales A',camas:R(8001,8006)},
+  {p:1,sector:'Unidad de cuidados especiales B',camas:R(8101,8109)},
+  {p:2,sector:'Puente (sin camas)',camas:[]},
+  {p:3,sector:'Unidad coronaria',camas:R(8301,8307)}]}
+];
+/* Áreas sin camas, de ejemplo */
+const AREAS=[
+ {id:'A-QUI',nombre:'Quirófano',torre:2,piso:1,tipo:'critica',sector:'Bloque quirúrgico'},
+ {id:'A-NEO',nombre:'Neonatología',torre:1,piso:3,tipo:'critica',sector:'Neonatología'},
+ {id:'A-HDD',nombre:'Hospital de día',torre:1,piso:2,tipo:'servicio',sector:'Hospital de día'},
+ {id:'A-LAB',nombre:'Laboratorio y bacteriología',torre:1,piso:4,tipo:'servicio',sector:'Laboratorio'},
+ {id:'A-SUP',nombre:'Supervisión de enfermería',torre:1,piso:4,tipo:'servicio',sector:'Supervisión'},
+ {id:'A-EST',nombre:'Esterilización',torre:4,piso:2,tipo:'critica',sector:'Esterilización'},
+ {id:'A-HEM',nombre:'Hemoterapia',torre:4,piso:2,tipo:'servicio',sector:'Hemoterapia'},
+ {id:'A-ECO',nombre:'Ecografía',torre:4,piso:2,tipo:'servicio',sector:'Ecografía'},
+ {id:'A-CAR',nombre:'Cardiología y consultorios',torre:4,piso:1,tipo:'servicio',sector:'Cardiología'},
+ {id:'A-HMD',nombre:'Hemodinamia',torre:4,piso:1,tipo:'critica',sector:'Hemodinamia'},
+ {id:'A-IMG',nombre:'Diagnóstico por imágenes',torre:4,piso:0,tipo:'critica',sector:'Resonador, tomógrafo y rayos'},
+ {id:'A-GUA',nombre:'Guardia',torre:0,piso:0,tipo:'critica',sector:'Guardia'},
+ {id:'A-CEX',nombre:'Consultorios externos',torre:0,piso:0,tipo:'servicio',sector:'Consultorios externos'}
+];
+const ROLES=['Enfermería','Limpieza','Calidad','Supervisión de camas','Otro'];
+const VERIFICADORES=['Quien reportó','Calidad','Supervisión de mantenimiento'];
+const OFICIOS=['Electricidad','Plomería','Albañilería y pintura','Climatización','Gases medicinales','Ascensores (externo)','Carpintería','Cerrajería'];
+const MOTIVOS=['Repuesto pendiente','Presupuesto pendiente','Proveedor externo','Autorización pendiente'];
+const CATS={civil:'Civil',electrica:'Eléctrica',sanitaria:'Sanitaria',gases:'Gases medicinales',clima:'Climatización',ascensores:'Ascensores',incendio:'Incendio',mobiliario:'Mobiliario'};
+const IMP={sin:'Sin impacto',restr:'Con límites',bloquea:'No se puede usar'};
+const IMPK=['sin','restr','bloquea'];
+const ET=['Detectada','Reportada','Asignada','En reparación','Verificada'];
+const PRIO=['','Inmediata','Alta','Normal','Programable'];
+/* item: [texto, categoría, criticidad técnica por defecto, nombre corto, impacto habitual] */
+const ITEMS={
+ luz:['Iluminación','electrica','confort','Luz','sin'],
+ llamador:['Llamador de enfermería','electrica','importante','Llamador','restr'],
+ tomas:['Tomacorrientes','electrica','importante','Tomas','restr'],
+ tablero:['Tablero o circuito eléctrico','electrica','critica','Tablero','restr'],
+ gases:['Toma de gases (oxígeno, aire, vacío)','gases','critica','Gases','restr'],
+ perdida:['Pérdida de agua','sanitaria','importante','Pérdida','restr'],
+ desague:['Desagüe tapado','sanitaria','importante','Desagüe','restr'],
+ agua_cal:['Sin agua caliente','sanitaria','importante','Agua cal.','restr'],
+ humedad:['Humedad o moho','civil','importante','Humedad','restr'],
+ clima:['Aire acondicionado o calefacción','clima','importante','Clima','restr'],
+ clima_crit:['Climatización de sala crítica','clima','critica','Clima','restr'],
+ ventana:['Ventana o persiana','civil','confort','Ventana','sin'],
+ puerta:['Puerta o cerradura','civil','confort','Puerta','sin'],
+ piso:['Piso, pared o cielorraso','civil','confort','Piso/pared','sin'],
+ mobil:['Mobiliario (mesa, placard, sillón)','mobiliario','confort','Mobiliario','sin'],
+ tv:['Televisor','mobiliario','confort','TV','sin'],
+ emergencia:['Luz de emergencia o señalética','incendio','importante','Emergencia','restr'],
+ matafuego:['Matafuego','incendio','importante','Matafuego','sin'],
+ cortafuego:['Puerta cortafuego','incendio','importante','Cortafuego','restr'],
+ bomba:['Bomba contra incendio','incendio','critica','Bomba','restr'],
+ asc_det:['Ascensor detenido','ascensores','critica','Detenido','restr'],
+ asc_puerta:['Puerta o botonera del ascensor','ascensores','importante','Puerta','restr'],
+ asc_ruido:['Ruido o vibración del ascensor','ascensores','importante','Ruido','sin'],
+ agua_temp:['Agua fuera de temperatura','sanitaria','importante','Agua','restr'],
+ tanque:['Tanque de agua con hallazgo','sanitaria','importante','Tanque','restr'],
+ gen:['Falla del equipo','electrica','importante','Equipo','restr']
+};
+/* Qué se mira en cada tipo de espacio (la ronda y la planilla en papel usan esta misma lista) */
+const CHK={
+ habitacion:['luz','llamador','tomas','gases','perdida','desague','agua_cal','humedad','clima','ventana','puerta','piso','mobil','tv'],
+ salaespera:['luz','clima','ventana','puerta','piso','mobil','tv'],
+ office:['luz','tomas','perdida','desague','clima','puerta','piso','mobil'],
+ pasillo:['luz','humedad','piso','emergencia','matafuego','cortafuego','puerta'],
+ critica:['clima_crit','tablero','gases','perdida','desague','luz','puerta','piso'],
+ servicio:['luz','tomas','perdida','clima','puerta','piso','matafuego']
+};
+const EQKIT={ascensor:['asc_det','asc_puerta','asc_ruido'],clima:['clima_crit','gen'],gases:['gases','gen'],tablero:['tablero','gen'],gen:['gen'],agua:['perdida','agua_temp','tanque','gen'],incendio:['matafuego','emergencia','cortafuego','bomba','gen']};
+const TIPOTXT={habitacion:'Habitación',salaespera:'Sala de espera',office:'Office de enfermería',pasillo:'Pasillo o puente',critica:'Área crítica',servicio:'Área de servicio',equipo:'Equipo o instalación'};
+
+/* ---- espacios generados por regla desde la estructura ---- */
+const critDe=s=>/terapia|uti|coronaria|cuidados|quir|esteril|guardia|neonat|hemodin|imagen|resonador/i.test(s)?'alta':'media';
+const ESP={},ORD=[];
+(function(){
+ const add=e=>{ESP[e.id]=e;ORD.push(e.id)};
+ TORRES.forEach(t=>t.pisos.forEach(f=>{
+  f.camas.forEach(n=>{
+   const sala=f.salas&&f.salas[n];
+   const sub=(f.subs||[]).find(s=>n>=s.desde&&n<=s.hasta);
+   const sector=sub?sub.sector:f.sector;
+   add({id:String(n),tipo:sala?'salaespera':'habitacion',nombre:sala?('Sala de padres '+n):('Hab. '+n),torre:t.id,piso:f.p,sector,cama:!sala,crit:critDe(sector)});
+  });
+  if(f.camas.length)add({id:'O-'+t.id+'-'+f.p,tipo:'office',nombre:'Office de enfermería',torre:t.id,piso:f.p,sector:f.sector,cama:false,crit:critDe(f.sector)==='alta'?'alta':'media'});
+  add({id:'P-'+t.id+'-'+f.p,tipo:'pasillo',nombre:f.camas.length?'Pasillo':'Puente',torre:t.id,piso:f.p,sector:f.sector,cama:false,crit:'media'});
+ }));
+ AREAS.forEach(a=>add(Object.assign({cama:false,crit:critDe(a.sector+' '+a.nombre)},a)));
+})();
+const TOTAL_CAMAS=ORD.filter(id=>ESP[id].cama).length;
+
+/* ---- equipos e instalaciones (ejemplo) ---- */
+const EQ={};
+(function(){
+ const eq=(id,nombre,kind,torre,crit)=>{EQ[id]={id,nombre,kind,torre,crit,tipo:'equipo',cama:false,piso:null,sector:'Equipo o instalación'}};
+ TORRES.forEach(t=>['A','B'].forEach(l=>eq('ASC-'+t.id+'-'+l,'Ascensor '+(t.corto||t.nombre)+' '+l,'ascensor',t.id,'media')));
+ eq('CLI-QUI','Climatización del quirófano','clima',2,'alta');
+ eq('CLI-TIN','Climatización de terapia intensiva','clima',2,'alta');
+ eq('GAS-CEN','Central de gases medicinales','gases',0,'alta');
+ eq('TAB-GEN','Tablero eléctrico general','tablero',0,'alta');
+ TORRES.forEach(t=>eq('TAB-T'+t.id,'Tablero eléctrico '+(t.corto||t.nombre),'tablero',t.id,'media'));
+ eq('GEN-1','Grupo electrógeno','gen',0,'alta');
+ eq('AGU-TAN','Tanques de agua','agua',0,'media');
+ eq('INC-RED','Red contra incendio y matafuegos','incendio',0,'alta');
+})();
+const EQIDS=Object.keys(EQ);
+const obj=id=>ESP[id]||EQ[id];
+
+/* ---- fallas abiertas de ejemplo (35 a 45, con patrones verosímiles) ---- */
+/* o objeto · item · e etapa (2 reportada, 3 asignada, 4 en reparación) · imp · age horas desde la detección · asig/ini horas entre etapas
+   pc pedido de cama esperando · esp {m motivo, h horas esperando, prov, sla} · or origen · crit (null = sin clasificar) */
+const ABIERTAS=[
+ {o:'7203',item:'perdida',e:4,imp:'bloquea',age:20,asig:1,ini:5,pc:1,rol:'Enfermería',of:'Plomería'},
+ {o:'5305',item:'perdida',e:3,imp:'bloquea',age:9,asig:2,rol:'Limpieza',of:'Plomería'},
+ {o:'6105',item:'gases',e:4,imp:'bloquea',age:7,asig:.5,ini:1,pc:1,rol:'Enfermería',of:'Gases medicinales',esp:{m:'Repuesto pendiente',h:3}},
+ {o:'8303',item:'tomas',e:2,imp:'bloquea',age:2.5,pc:0,rol:'Enfermería'},
+ {o:'5208',item:'puerta',e:3,imp:'bloquea',age:14,asig:3,rol:'Enfermería',of:'Cerrajería'},
+ {o:'6410',item:'perdida',e:4,imp:'bloquea',age:52,asig:2,ini:4,pc:1,rol:'Calidad',of:'Plomería',esp:{m:'Repuesto pendiente',h:40}},
+ {o:'7304',item:'humedad',e:4,imp:'bloquea',age:120,asig:6,ini:10,pc:0,rol:'Calidad',of:'Albañilería y pintura',esp:{m:'Presupuesto pendiente',h:96}},
+ {o:'5321',item:'clima',e:3,imp:'bloquea',age:3,asig:1,pc:1,rol:'Enfermería',of:'Climatización'},
+ {o:'TAB-T3',item:'tablero',e:4,imp:'bloquea',age:16,asig:1,ini:3,afecta:['7201','7202','7203'],rol:'Enfermería',of:'Electricidad',esp:{m:'Autorización pendiente',h:9},nota:'Circuito del 2.º piso de Este'},
+ {o:'7202',item:'humedad',e:3,imp:'restr',age:60,asig:4,rol:'Limpieza',of:'Albañilería y pintura'},
+ {o:'6102',item:'llamador',e:2,imp:'restr',age:5,rol:'Enfermería'},
+ {o:'P-1-3',item:'humedad',e:3,imp:'restr',age:26,asig:5,rol:'Calidad',of:'Albañilería y pintura',nota:'Mancha en el techo del pasillo'},
+ {o:'P-3-2',item:'emergencia',e:2,imp:'restr',age:3,rol:'Calidad'},
+ {o:'O-2-3',item:'desague',e:4,imp:'restr',age:10,asig:1,ini:3,rol:'Enfermería',of:'Plomería'},
+ {o:'6118',item:'tomas',e:3,imp:'restr',age:30,asig:6,rol:'Enfermería',of:'Electricidad'},
+ {o:'7101',item:'humedad',e:3,imp:'restr',age:50,asig:8,rol:'Limpieza',of:'Albañilería y pintura'},
+ {o:'7207',item:'humedad',e:2,imp:'restr',age:14,rol:'Limpieza'},
+ {o:'6203',item:'humedad',e:3,imp:'restr',age:96,asig:10,rol:'Calidad',of:'Albañilería y pintura'},
+ {o:'8103',item:'humedad',e:4,imp:'restr',age:75,asig:5,ini:12,rol:'Calidad',of:'Albañilería y pintura',esp:{m:'Presupuesto pendiente',h:70}},
+ {o:'6212',item:'ventana',e:3,imp:'restr',age:33,asig:4,rol:'Enfermería',of:'Carpintería'},
+ {o:'5109',item:'llamador',e:4,imp:'restr',age:12,asig:2,ini:3,rol:'Enfermería',of:'Electricidad'},
+ {o:'A-IMG',item:'clima_crit',crit:'importante',e:4,imp:'restr',age:40,asig:3,ini:6,rol:'Calidad',of:'Climatización',esp:{m:'Proveedor externo',h:28,prov:'Empresa de climatización',sla:24}},
+ {o:'A-NEO',item:'cortafuego',e:2,imp:'restr',age:9,rol:'Calidad'},
+ {o:'A-LAB',item:'perdida',e:4,imp:'restr',age:18,asig:2,ini:4,rol:'Calidad',of:'Plomería'},
+ {o:'A-EST',item:'clima_crit',crit:'importante',e:3,imp:'restr',age:22,asig:5,rol:'Calidad',of:'Climatización'},
+ {o:'5403',item:'luz',e:2,imp:'sin',age:30,rol:'Enfermería'},
+ {o:'7102',item:'tv',e:3,imp:'sin',age:100,asig:20,rol:'Enfermería',of:'Electricidad'},
+ {o:'5202',item:'ventana',e:3,imp:'sin',age:70,asig:12,rol:'Limpieza',of:'Carpintería'},
+ {o:'6314',item:'puerta',e:3,imp:'sin',age:150,asig:24,rol:'Limpieza',of:'Cerrajería'},
+ {o:'5104',item:'mobil',e:2,imp:'sin',age:8,rol:'Enfermería'},
+ {o:'8004',item:'luz',e:3,imp:'sin',age:20,asig:4,rol:'Enfermería',of:'Electricidad'},
+ {o:'P-4-1',item:'piso',e:2,imp:'sin',age:5,rol:'Calidad'},
+ {o:'O-1-4',item:'clima',e:3,imp:'sin',age:90,asig:15,rol:'Enfermería',of:'Climatización'},
+ {o:'7208',item:'tv',e:2,imp:'sin',age:2,rol:'Enfermería'},
+ {o:'A-GUA',item:'luz',e:3,imp:'sin',age:44,asig:6,rol:'Enfermería',of:'Electricidad'},
+ {o:'A-CEX',item:'piso',e:2,imp:'sin',age:15,rol:'Calidad'},
+ {o:'ASC-3-B',item:'asc_det',e:4,imp:'restr',age:216,asig:4,ini:30,rol:'Calidad',of:'Ascensores (externo)',esp:{m:'Proveedor externo',h:190,prov:'Empresa de ascensores',sla:72},nota:'Queda un ascensor en servicio en la torre'},
+ {o:'CLI-QUI',item:'clima_crit',e:4,imp:'restr',age:72,asig:2,ini:6,afecta:['A-QUI'],rol:'Calidad',of:'Climatización',esp:{m:'Autorización pendiente',h:60}},
+ {o:'ASC-1-A',item:'asc_ruido',e:3,imp:'sin',age:40,asig:8,rol:'Enfermería',of:'Ascensores (externo)'},
+ {o:'INC-RED',item:'matafuego',e:2,imp:'sin',age:6,or:'preventivo',rol:'Calidad',nota:'Matafuegos con carga vencida (hallazgo del control)'},
+ {o:'6208',item:'luz',crit:null,e:2,imp:'sin',age:.7,or:'reporte',rol:'Enfermería'},
+ {o:'7105',item:'humedad',crit:null,e:2,imp:'restr',age:.6,or:'reporte',rol:'Calidad'},
+ {o:'5310',item:'perdida',crit:null,e:2,imp:'bloquea',age:1.2,or:'reporte',rol:'Limpieza',pc:0}
+];
+/* historia ya cerrada que arma los patrones (reincidencias) y los traspasos pendientes */
+const CERRADAS_FIJAS=[
+ {o:'7202',item:'humedad',dago:70,dur:60},{o:'7202',item:'humedad',dago:35,dur:44},
+ {o:'6203',item:'humedad',dago:80,dur:90},{o:'6203',item:'humedad',dago:40,dur:70},
+ {o:'ASC-3-B',item:'asc_det',dago:50,dur:30},{o:'ASC-3-B',item:'asc_det',dago:20,dur:55},
+ {o:'7108',item:'humedad',dago:45,dur:50},{o:'7206',item:'humedad',dago:28,dur:40},{o:'7309',item:'humedad',dago:20,dur:35},
+ {o:'5204',item:'perdida',imp:'bloquea',verAgo:200,dur:44},{o:'5308',item:'clima',imp:'bloquea',verAgo:240,dur:52},
+ {o:'6209',item:'tomas',imp:'bloquea',verAgo:190,dur:38},{o:'7110',item:'puerta',imp:'bloquea',verAgo:260,dur:60},{o:'8105',item:'humedad',imp:'bloquea',verAgo:220,dur:46},
+ {o:'5206',item:'perdida',imp:'bloquea',verAgo:1100,dur:60},{o:'6306',item:'tomas',imp:'bloquea',verAgo:1200,dur:50},
+ {o:'7209',item:'clima',imp:'bloquea',verAgo:1000,dur:70},{o:'8108',item:'gases',imp:'bloquea',verAgo:1300,dur:40},
+ {o:'5303',item:'perdida',imp:'bloquea',verAgo:5,dur:30},
+ {o:'6412',item:'desague',imp:'bloquea',verAgo:26,dur:20}
+];
+/* controles preventivos (frecuencias y valores de EJEMPLO, no son norma) */
+const PREV0=[
+ {id:'PV01',nombre:'Revisión de ascensores',eq:'ASC-*',freq:30,ult:-34,item:'asc_det',crit:'critica'},
+ {id:'PV02',nombre:'Control y recarga de matafuegos',eq:'INC-RED',freq:365,ult:-340,item:'matafuego',crit:'importante'},
+ {id:'PV03',nombre:'Limpieza de tanques de agua',eq:'AGU-TAN',freq:180,ult:-160,item:'tanque',crit:'importante'},
+ {id:'PV04',nombre:'Presión de la central de gases medicinales',eq:'GAS-CEN',freq:30,ult:-12,item:'gases',crit:'critica',rango:[3.8,4.4],unidad:'bar',valor:4.1},
+ {id:'PV05',nombre:'Temperatura del quirófano',eq:'CLI-QUI',freq:7,ult:-2,item:'clima_crit',crit:'critica',rango:[20,24],unidad:'°C',valor:22.5},
+ {id:'PV06',nombre:'Filtros de climatización del quirófano',eq:'CLI-QUI',freq:90,ult:-100,item:'clima_crit',crit:'critica'},
+ {id:'PV07',nombre:'Prueba del grupo electrógeno',eq:'GEN-1',freq:30,ult:-20,item:'gen',crit:'critica'},
+ {id:'PV08',nombre:'Inspección de tableros eléctricos',eq:'TAB-GEN',freq:180,ult:-60,item:'tablero',crit:'critica'},
+ {id:'PV09',nombre:'Prueba de luces de emergencia',eq:'INC-RED',freq:30,ult:-28,item:'emergencia',crit:'importante'},
+ {id:'PV10',nombre:'Temperatura del agua caliente sanitaria',eq:'AGU-TAN',freq:30,ult:-15,item:'agua_temp',crit:'importante',rango:[50,60],unidad:'°C',valor:55},
+ {id:'PV11',nombre:'Inspección de puertas cortafuego',eq:'INC-RED',freq:90,ult:-40,item:'cortafuego',crit:'importante'},
+ {id:'PV12',nombre:'Prueba de bombas contra incendio',eq:'INC-RED',freq:90,ult:-91,item:'bomba',crit:'critica'}
+];
+/* ================= ESTADO, SEMILLA Y REGLAS ================= */
+let S=null;
+const KEY='mm_muestra_v1';
+function save(){try{S.lastSeen=Date.now();S.shift=SHIFT;localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.v===1&&Array.isArray(s.fallas)){SHIFT=(s.shift||0)+Math.max(0,Date.now()-(s.lastSeen||Date.now()));return s}}catch(e){}return null}
+const fallaId=()=>'F-'+String(++S.seq).padStart(4,'0');
+const nuevaFalla=(o)=>Object.assign({id:fallaId(),origen:'ronda',afecta:[],riesgo:false,prio:null,etapa:2,tAsig:null,tIni:null,tInf:null,tVer:null,espera:null,esperaHist:[],pedidoCama:false,rol:'Enfermería',nota:'',reab:0,verificador:'',oficio:'',hist:[]},o);
+
+function semilla(){
+ SHIFT=0;
+ const now=NOW(),rnd=mulberry(20261204);
+ S={v:1,seq:0,fallas:[],est:{},prev:[],rondas:[],trasp:[],ctx:{torre:3,piso:2},ronda:{torre:3,piso:2,marcas:{},nuevas:0,vista:'lista'},lastSeen:Date.now(),shift:0};
+ const origenTxt={ronda:'ronda',reporte:'reporte de '+'un sector',preventivo:'control preventivo'};
+ /* abiertas */
+ ABIERTAS.forEach(s=>{
+  const tDet=now-s.age*H,tRep=Math.min(tDet+.15*H,now-.02*H);
+  const f=nuevaFalla({origen:s.or||'ronda',objeto:s.o,afecta:s.afecta||[],item:s.item,cat:ITEMS[s.item][1],
+   crit:s.crit===undefined?ITEMS[s.item][2]:s.crit,impacto:s.imp,etapa:s.e,tDet,tRep,pedidoCama:!!s.pc,rol:s.rol||'Enfermería',nota:s.nota||'',oficio:s.of||''});
+  f.hist.push({t:tDet,ev:'Detectada ('+origenTxt[f.origen]+')',rol:f.rol},{t:tRep,ev:'Reportada',rol:f.rol});
+  if(s.e>=3){f.tAsig=Math.min(tRep+(s.asig==null?1:s.asig)*H,now-.01*H);f.hist.push({t:f.tAsig,ev:'Asignada a '+(f.oficio||'Mantenimiento'),rol:'Mantenimiento'})}
+  if(s.e>=4){f.tIni=Math.min(f.tAsig+(s.ini==null?2:s.ini)*H,now-.005*H);f.hist.push({t:f.tIni,ev:'Reparación iniciada',rol:'Mantenimiento'})}
+  if(s.esp){f.espera={motivo:s.esp.m,desde:now-s.esp.h*H,prov:s.esp.prov||'',slaH:s.esp.sla||0};f.hist.push({t:f.espera.desde,ev:'En espera: '+s.esp.m+(s.esp.prov?' ('+s.esp.prov+')':''),rol:'Mantenimiento'})}
+  S.fallas.push(f);
+ });
+ /* cerradas fijas (patrones y traspasos) */
+ CERRADAS_FIJAS.forEach(c=>{
+  const durH=c.dur,tVer=c.verAgo!=null?now-c.verAgo*H:now-(c.dago*24-durH)*H;
+  const tRep=tVer-durH*H;
+  cerrar(S,{o:c.o,item:c.item,imp:c.imp||'restr',tRep,tVer,dur:durH,rol:c.rol||'Enfermería'});
+ });
+ /* historia generada: unas 60 fallas cerradas en los últimos 90 días */
+ const pesos=[['hab',70],['office',6],['pasillo',9],['area',7],['eq',8]];
+ const habs=ORD.filter(id=>ESP[id].tipo==='habitacion'),offs=ORD.filter(id=>ESP[id].tipo==='office'),pas=ORD.filter(id=>ESP[id].tipo==='pasillo'),ars=AREAS.map(a=>a.id);
+ const pick=a=>a[Math.floor(rnd()*a.length)];
+ for(let i=0;i<150;i++){
+  let r=rnd()*100,tipo='hab';for(const [k,w] of pesos){if(r<w){tipo=k;break}r-=w}
+  const o=tipo==='hab'?pick(habs):tipo==='office'?pick(offs):tipo==='pasillo'?pick(pas):tipo==='area'?pick(ars):pick(EQIDS);
+  const ob=obj(o);const kit=ob.tipo==='equipo'?EQKIT[ob.kind]:CHK[ob.tipo==='habitacion'||ob.tipo==='salaespera'||ob.tipo==='office'||ob.tipo==='pasillo'?ob.tipo:ob.tipo];
+  const item=pick(kit);
+  let imp=ITEMS[item][4];
+  if(ob.cama&&['perdida','gases','clima','tomas','desague','puerta','humedad','tablero'].includes(item)&&rnd()<.33)imp='bloquea';
+  const dago=1+Math.pow(rnd(),1.1)*88,dur=3+Math.pow(rnd(),2)*150;
+  const tVer=now-Math.max(dago*24-dur,3)*H;
+  const tRep=tVer-dur*H;
+  cerrar(S,{o,item,imp,tRep,tVer,dur,rol:pick(ROLES.concat(['Calidad','Enfermería','Limpieza'])),rnd});
+ }
+ /* controles preventivos */
+ S.prev=PREV0.map(p=>Object.assign({},p,{ult:now+p.ult*D,hist:[],resultado:p.valor!=null?'conforme':''}));
+ /* estado de espacios y equipos: lo declarado coincide con lo que dicen las fallas, salvo dos casos */
+ Object.keys(ESP).concat(EQIDS).forEach(id=>{S.est[id]={estado:estadoSug(id),pend:null}});
+ S.est['8303'].estado='ok';                          // inconsistencia: falla bloqueante con espacio declarado operativo
+ S.est['5303']={estado:'fuera',pend:{desde:now-5*H}}; // reparada y verificada, falta confirmar y traspasar
+ S.est['6412']={estado:'ok',pend:{desde:now-26*H}};   // operativa, falta el traspaso a Limpieza y Calidad
+ /* rondas recientes */
+ [[3,2,2,13,3],[1,3,4,21,2],[2,1,26,24,1],[4,3,50,7,0],[3,1,74,13,1],[1,2,98,24,2]].forEach(r=>S.rondas.push({t:now-r[2]*H,torre:r[0],piso:r[1],rev:r[3],total:r[3],nuevas:r[4]}));
+ save();return S;
+}
+/* crea una falla ya cerrada (historia) */
+function cerrar(S,c){
+ const tRep=c.tRep,tVer=c.tVer,dur=c.dur;
+ const f=nuevaFalla({objeto:c.o,item:c.item,cat:ITEMS[c.item][1],crit:ITEMS[c.item][2],impacto:c.imp,etapa:5,tDet:tRep-.1*H,tRep,rol:c.rol||'Enfermería',pedidoCama:c.imp==='bloquea'&&ESP[c.o]&&ESP[c.o].cama});
+ f.tAsig=tRep+.1*dur*H;f.tIni=f.tAsig+.2*dur*H;f.tInf=tVer-.15*dur*H;f.tVer=tVer;f.verificador='Calidad';
+ if(c.rnd&&c.rnd()<.32){const dE=.3*dur,desde=f.tIni+.05*dur*H;f.esperaHist.push({motivo:MOTIVOS[Math.floor(c.rnd()*MOTIVOS.length)],desde,hasta:desde+dE*H})}
+ f.hist.push({t:f.tDet,ev:'Detectada',rol:f.rol},{t:tRep,ev:'Reportada',rol:f.rol},{t:f.tAsig,ev:'Asignada',rol:'Mantenimiento'},{t:f.tIni,ev:'Reparación iniciada',rol:'Mantenimiento'},{t:f.tInf,ev:'Reparación informada',rol:'Mantenimiento'},{t:tVer,ev:'Verificada (Calidad)',rol:'Calidad'});
+ S.fallas.push(f);return f;
+}
+
+/* ---------- consultas ---------- */
+const abierta=f=>f.etapa<5;
+const idsDe=f=>[f.objeto].concat(f.afecta||[]);
+const fallasDe=(id,soloAb)=>S.fallas.filter(f=>idsDe(f).includes(id)&&(!soloAb||f.etapa<5));
+function estadoSug(id){let r='ok';(S?S.fallas:[]).forEach(f=>{if(f.etapa<5&&idsDe(f).includes(id)){if(f.impacto==='bloquea')r='fuera';else if(f.impacto==='restr'&&r==='ok')r='restr'}});return r}
+const critObj=id=>{const o=obj(id);return o?o.crit:'media'};
+function prioSug(f){
+ const n=(f.afecta||[]).length;
+ if(f.riesgo)return 1;
+ if(f.crit==='critica'&&(critObj(f.objeto)==='alta'||n>1))return 1;
+ if(f.impacto==='bloquea'||f.crit==='critica')return 2;
+ if(f.impacto==='restr'||f.crit==='importante')return 3;
+ return 4;
+}
+const prioEf=f=>f.prio||prioSug(f);
+const sinClasificar=f=>f.crit===null&&f.etapa<5;
+/* escalamiento (valores estimados, a confirmar): P1 a los 30 min; cama bloqueada con pedido a la hora, sin pedido a las 2 h; P2 a las 4 h; P3 a los 3 días; P4 a los 7 días */
+function umbralH(f){const p=prioEf(f);if(p===1)return .5;if(f.impacto==='bloquea')return f.pedidoCama?1:2;if(p===2)return 4;if(p===3)return 72;return 168}
+const horasDesdeReporte=f=>(NOW()-f.tRep)/H;
+const escalada=f=>abierta(f)&&horasDesdeReporte(f)>umbralH(f);
+const esperaActualH=f=>f.espera?(NOW()-f.espera.desde)/H:0;
+const esperaTotalH=f=>(f.esperaHist||[]).reduce((a,e)=>a+(e.hasta-e.desde)/H,0)+esperaActualH(f);
+const fueraDePlazo=f=>!!(f.espera&&f.espera.motivo==='Proveedor externo'&&f.espera.slaH&&esperaActualH(f)>f.espera.slaH);
+function reincidencias(){
+ const lim=NOW()-90*D,g={},out={};
+ S.fallas.forEach(f=>{if(f.tRep>=lim){const k=f.objeto+'|'+f.cat;(g[k]=g[k]||[]).push(f.id)}});
+ Object.keys(g).forEach(k=>{if(g[k].length>=3)out[k]=g[k]});return out;
+}
+const esReinc=(f,RM)=>!!RM[f.objeto+'|'+f.cat]&&f.tRep>=NOW()-90*D;
+const nocturna=f=>{const h=new Date(f.tRep).getHours();return h>=21||h<7};
+function abiertaMisma(o,item){return S.fallas.find(f=>f.etapa<5&&f.objeto===o&&f.item===item)}
+
+/* ---------- horas-cama perdidas: unión de intervalos por cama, sin doble conteo ---------- */
+function intervalosCama(){
+ const now=NOW(),m={};
+ S.fallas.forEach(f=>{
+  if(f.impacto!=='bloquea')return;
+  const fin=f.tVer||now;
+  new Set(idsDe(f)).forEach(id=>{const e=ESP[id];if(!e||!e.cama)return;(m[id]=m[id]||[]).push([f.tRep,fin,f.id])});
+ });
+ return m;
+}
+function hcp(desde,hasta){
+ const m=intervalosCama(),porCama={},porTorre={};let total=0;
+ Object.keys(m).forEach(id=>{
+  const iv=m[id].map(x=>[Math.max(x[0],desde),Math.min(x[1],hasta),x[2]]).filter(x=>x[1]>x[0]).sort((a,b)=>a[0]-b[0]);
+  if(!iv.length)return;
+  let cur=null,ms=0;const fids=new Set();
+  iv.forEach(x=>{fids.add(x[2]);if(!cur)cur=[x[0],x[1]];else if(x[0]<=cur[1])cur[1]=Math.max(cur[1],x[1]);else{ms+=cur[1]-cur[0];cur=[x[0],x[1]]}});
+  ms+=cur[1]-cur[0];const h=ms/H;
+  porCama[id]={h,fallas:[...fids]};total+=h;const t=ESP[id].torre;porTorre[t]=(porTorre[t]||0)+h;
+ });
+ return {total,porCama,porTorre};
+}
+function camasBloqueadas(){
+ const m={};
+ S.fallas.forEach(f=>{if(f.etapa<5&&f.impacto==='bloquea')new Set(idsDe(f)).forEach(id=>{const e=ESP[id];if(e&&e.cama){const r=m[id]=m[id]||{id,fallas:[],desde:f.tRep};r.fallas.push(f);r.desde=Math.min(r.desde,f.tRep)}})});
+ return Object.values(m);
+}
+const periodoDe=(tipo)=>{const now=NOW(),len=tipo==='mes'?30*D:7*D;return{desde:now-len,hasta:now,ad:now-2*len,ah:now-len,len,label:tipo==='mes'?'últimos 30 días':'últimos 7 días'}};
+const abiertasEn=t=>S.fallas.filter(f=>f.tRep<=t&&(!f.tVer||f.tVer>t)).length;
+const median=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=Math.floor(s.length/2);return s.length%2?s[m]:(s[m-1]+s[m])/2};
+function tiemposEtapas(desde){
+ const a=[[],[],[],[]];
+ S.fallas.forEach(f=>{if(f.tRep<desde)return;if(f.tAsig)a[0].push(f.tAsig-f.tRep);if(f.tAsig&&f.tIni)a[1].push(f.tIni-f.tAsig);if(f.tIni&&f.tInf)a[2].push(f.tInf-f.tIni);if(f.tInf&&f.tVer)a[3].push(f.tVer-f.tInf)});
+ return a.map(x=>({n:x.length,med:x.length?median(x)/H:null}));
+}
+function esperaPorMotivo(){
+ const now=NOW(),lim=now-90*D,o={};MOTIVOS.forEach(m=>o[m]={h:0,n:0,ahora:0});
+ S.fallas.forEach(f=>{if(f.tRep<lim)return;(f.esperaHist||[]).forEach(e=>{o[e.motivo].h+=(e.hasta-e.desde)/H;o[e.motivo].n++});if(f.espera){const x=o[f.espera.motivo];x.h+=(now-f.espera.desde)/H;x.n++;x.ahora++}});
+ return o;
+}
+function prevEstado(p){const dias=(p.ult+p.freq*D-NOW())/D,thr=Math.max(2,.2*p.freq);return{dias,est:dias<0?'vencido':dias<=thr?'proximo':'vigente'}}
+const prevFuera=p=>p.rango&&p.valor!=null&&(p.valor<p.rango[0]||p.valor>p.rango[1]);
+
+/* ---------- acciones sobre fallas y espacios ---------- */
+const ev=(f,txt,rol)=>f.hist.push({t:NOW(),ev:txt,rol:rol||'Mantenimiento'});
+function crearFalla(p){
+ const t=NOW();
+ const f=nuevaFalla({origen:p.origen||'reporte',objeto:p.o,afecta:p.afecta||[],item:p.item,cat:ITEMS[p.item][1],crit:p.crit===undefined?ITEMS[p.item][2]:p.crit,impacto:p.imp,etapa:2,tDet:t,tRep:t,pedidoCama:!!p.pc,rol:p.rol||'Mantenimiento',nota:p.nota||''});
+ f.hist.push({t,ev:'Detectada y reportada ('+({ronda:'ronda',reporte:'reporte espontáneo',preventivo:'control preventivo'}[f.origen])+')',rol:f.rol});
+ S.fallas.push(f);save();return f;
+}
+function clasificar(f,d){f.crit=d.crit;f.impacto=d.imp;f.riesgo=!!d.riesgo;f.prio=d.prio||null;ev(f,'Clasificada: '+({critica:'crítica',importante:'importante',confort:'confort'}[f.crit])+', '+IMP[f.impacto].toLowerCase()+', P'+prioEf(f));save()}
+function asignar(f,oficio){f.etapa=Math.max(f.etapa,3);if(!f.tAsig)f.tAsig=NOW();f.oficio=oficio;ev(f,'Asignada a '+oficio);save()}
+function iniciar(f){f.etapa=4;f.tIni=NOW();ev(f,'Reparación iniciada');save()}
+function informar(f){f.tInf=NOW();if(f.espera)reanudar(f,true);ev(f,'Reparación informada: falta verificar');save()}
+function esperar(f,motivo,prov,sla){f.espera={motivo,desde:NOW(),prov:prov||'',slaH:sla||0};ev(f,'En espera: '+motivo+(prov?' ('+prov+')':''));save()}
+function reanudar(f,silencioso){if(!f.espera)return;f.esperaHist.push({motivo:f.espera.motivo,desde:f.espera.desde,hasta:NOW()});if(!silencioso)ev(f,'Se reanuda la reparación (esperó '+Math.round((NOW()-f.espera.desde)/H)+' h por '+f.espera.motivo.toLowerCase()+')');f.espera=null;save()}
+function verificar(f,ok,rol){
+ if(ok){
+  f.etapa=5;f.tVer=NOW();f.verificador=rol;if(f.espera)reanudar(f,true);ev(f,'Verificada ('+rol+'): el problema está resuelto',rol);
+  new Set(idsDe(f)).forEach(id=>{const e=ESP[id];if(e&&e.cama&&!fallasDe(id,true).some(x=>x.impacto==='bloquea')){const st=S.est[id]=S.est[id]||{estado:'ok',pend:null};if(!st.pend)st.pend={desde:NOW()}}});
+ }else{f.etapa=4;f.tInf=null;f.reab++;ev(f,'Verificación no conforme ('+rol+'): vuelve a reparación',rol)}
+ save();
+}
+function confirmarEstado(id){const st=S.est[id]=S.est[id]||{estado:'ok',pend:null};st.estado=estadoSug(id);save()}
+function traspasar(id){const st=S.est[id];if(!st||!st.pend)return;S.trasp.unshift({id,desde:st.pend.desde,t:NOW()});S.trasp=S.trasp.slice(0,30);st.pend=null;save()}
+function registrarControl(pid,valor,conforme,rol,eqId){
+ const p=S.prev.find(x=>x.id===pid);if(!p)return null;
+ let nc=false;
+ if(p.rango){p.valor=valor;nc=valor<p.rango[0]||valor>p.rango[1]}else{nc=!conforme}
+ p.ult=NOW();p.resultado=nc?'no conforme':'conforme';
+ p.hist.unshift({t:p.ult,valor:p.rango?valor:null,res:p.resultado,rol});p.hist=p.hist.slice(0,6);
+ let f=null;
+ if(nc){const o=p.eq==='ASC-*'?(eqId||'ASC-1-A'):p.eq;f=crearFalla({o,item:p.item,imp:'restr',crit:p.crit,origen:'preventivo',rol:'Mantenimiento',nota:'Hallazgo del control «'+p.nombre+'»'+(p.rango?' ('+String(valor).replace('.',',')+' '+p.unidad+', rango '+p.rango[0]+' a '+p.rango[1]+')':'')})}
+ save();return {nc,f};
+}
+/* ================= INTERFAZ: ayudas y pantallas principales ================= */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fh=ms=>{ms=Math.max(0,ms);const m=Math.round(ms/MIN);if(m<1)return 'recién';if(m<60)return m+' min';const h=Math.floor(m/60);if(h<48){const mm=m%60;return h+' h'+(mm&&h<10?' '+mm+' min':'')}const d=Math.floor(h/24),hh=h%24;return d+' d'+(hh?' '+hh+' h':'')};
+const fn=(n,d)=>Number(n).toLocaleString('es-AR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+const fecha=t=>new Date(t).toLocaleString('es-AR',{weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+const fdia=t=>new Date(t).toLocaleDateString('es-AR',{weekday:'short',day:'numeric',month:'short'});
+const RANK={ok:0,restr:1,fuera:2};
+const UI={periodo:'sem',fFiltro:'abiertas',fTorre:null,fPiso:null,eTab:'esp',eQ:'',eTorre:null,eEstado:'',eTipo:'',eMax:50,sheetFn:null,pr:null,rp:null,cl:null,rc:null,confirmReset:false};
+const tnom=t=>{if(!t)return 'Fuera de las torres';const T=TORRES.find(x=>x.id===t);return T.corto||T.nombre};
+const pnom=p=>p===0?'PB':p+'°';
+function ubic(o){
+ if(o.tipo==='equipo')return o.torre?('Torre '+tnom(o.torre)):'Instalación general';
+ const base=o.torre?tnom(o.torre)+' · '+(o.piso===0?'planta baja':o.piso+'.º piso'):'Fuera de las torres';
+ return base+((o.tipo==='habitacion'||o.tipo==='salaespera'||o.tipo==='office'||o.tipo==='pasillo')&&o.sector?' · '+o.sector:'');
+}
+const toast=m=>{const t=$('#toast');t.textContent=m;t.hidden=false;clearTimeout(toast._t);toast._t=setTimeout(()=>{t.hidden=true},2600)};
+const IMPI={sin:'✓',restr:'▲',bloquea:'✕'};
+const chipPrio=p=>'<span class="chip p'+p+'"><b>P'+p+'</b> '+PRIO[p]+'</span>';
+const chipImp=i=>'<span class="chip '+(i==='sin'?'ok':i==='restr'?'warn':'bad')+'">'+IMPI[i]+' '+IMP[i]+'</span>';
+const semHtml=e=>e==='ok'?'<span class="sem ok">✓ Operativo</span>':e==='restr'?'<span class="sem warn">▲ Con límites</span>':'<span class="sem bad">✕ Fuera de servicio</span>';
+function etapaHtml(f){const n=f.etapa;let lab=ET[n-1];if(n===4&&f.tInf)lab='Reparación informada · falta verificar';return '<span class="etapa"><span class="bars">'+[1,2,3,4,5].map(i=>'<i class="'+(i<=n?'on':'')+'"></i>').join('')+'</span>'+esc(lab)+'</span>'}
+function inconsistencias(){const o=[];Object.keys(S.est).forEach(id=>{const st=S.est[id],sg=estadoSug(id);if(st.estado!==sg)o.push({id,decl:st.estado,sug:sg,tipo:RANK[sg]>RANK[st.estado]?'grave':'recup'})});return o}
+
+function cardFalla(f,RM){
+ const o=obj(f.objeto),p=prioEf(f),c=[];
+ c.push(chipPrio(p));
+ if(sinClasificar(f))c.push('<span class="chip info">Sin clasificar</span>');
+ c.push(chipImp(f.impacto));
+ if(escalada(f))c.push('<span class="chip bad">▲ Escalada</span>');
+ if(f.espera)c.push('<span class="chip warn">⏸ Espera '+fh(NOW()-f.espera.desde)+': '+esc(f.espera.motivo)+'</span>');
+ if(fueraDePlazo(f))c.push('<span class="chip bad">Proveedor fuera de plazo</span>');
+ if(esReinc(f,RM))c.push('<span class="chip warn">↻ Reincidente</span>');
+ if(f.pedidoCama&&f.etapa<5)c.push('<span class="chip bad">Cama esperando</span>');
+ const pie=f.etapa===5?'Cerrada hace '+fh(NOW()-f.tVer):'Detectada hace '+fh(NOW()-f.tDet);
+ return '<button class="item" data-act="falla" data-id="'+f.id+'"><div class="row sp"><span class="t1">'+esc(o.nombre)+' · '+esc(ITEMS[f.item][0])+'</span><span class="tag">'+f.id+'</span></div><div class="t2">'+esc(ubic(o))+(f.afecta&&f.afecta.length?' · afecta '+f.afecta.length+' espacio'+(f.afecta.length>1?'s':''):'')+'</div><div class="chips">'+c.join('')+'</div><div class="row sp">'+etapaHtml(f)+'<span class="tag">'+pie+'</span></div></button>';
+}
+const periodoToggle=()=>'<div class="seg2" role="group" aria-label="Período"><button data-act="per" data-v="sem" class="'+(UI.periodo==='sem'?'on':'')+'">Semana</button><button data-act="per" data-v="mes" class="'+(UI.periodo==='mes'?'on':'')+'">Mes</button></div>';
+
+/* ---------- INICIO (tablero de jefatura) ---------- */
+function vInicio(){
+ const per=periodoDe(UI.periodo),RM=reincidencias(),ab=S.fallas.filter(abierta);
+ const p1=ab.filter(f=>prioEf(f)===1);
+ const afect=new Set();ab.forEach(f=>{if(f.impacto!=='sin')idsDe(f).forEach(id=>{if(ESP[id])afect.add(id)})});
+ const cb=camasBloqueadas(),h=hcp(per.desde,per.hasta),ha=hcp(per.ad,per.ah);
+ const nuevas=S.fallas.filter(f=>f.tRep>=per.desde).length,res=S.fallas.filter(f=>f.tVer&&f.tVer>=per.desde).length;
+ const dh=ha.total>0?Math.round((h.total-ha.total)/ha.total*100):null;
+ const det=ab.filter(f=>f.espera),esc_=ab.filter(escalada),rc=Object.keys(RM).length;
+ const pv=S.prev.map(p=>prevEstado(p).est),venc=pv.filter(x=>x==='vencido').length,prox=pv.filter(x=>x==='proximo').length;
+ const inc=inconsistencias().filter(x=>x.tipo==='grave');
+ const maxEsp=det.reduce((m,f)=>Math.max(m,esperaActualH(f)),0);
+ let html='<div class="row sp"><div><h2>Tablero de jefatura</h2><p class="sub">Estado edilicio al '+fecha(NOW())+'</p></div>'+periodoToggle()+'</div>';
+ if(p1.length)html+='<section class="banner" aria-label="Prioridad inmediata"><h3>✕ '+p1.length+' falla'+(p1.length>1?'s':'')+' de prioridad inmediata sin resolver</h3>'+p1.map(f=>cardFalla(f,RM)).join('')+'</section>';
+ html+='<section class="gap8"><div class="eyebrow">Cuatro magnitudes distintas · tocá una para ver de dónde sale</div><div class="kpis">'+
+  '<button class="kpi" data-act="kpi" data-k="fallas"><span class="kl">Fallas abiertas</span><b class="kv">'+ab.length+'</b><span class="ks">'+nuevas+' nuevas · '+res+' resueltas ('+per.label+')</span></button>'+
+  '<button class="kpi" data-act="kpi" data-k="espacios"><span class="kl">Espacios afectados</span><b class="kv">'+afect.size+'</b><span class="ks">con límites o fuera de servicio</span></button>'+
+  '<button class="kpi'+(cb.length?' bad':'')+'" data-act="kpi" data-k="camas"><span class="kl">Camas indisponibles</span><b class="kv">'+cb.length+'</b><span class="ks">de '+TOTAL_CAMAS+' camas · hoy</span></button>'+
+  '<button class="kpi" data-act="kpi" data-k="hcp"><span class="kl">Horas-cama perdidas</span><b class="kv">'+fn(h.total)+'</b><span class="ks">'+per.label+(dh==null?'':' · '+(dh>0?'▲ +':dh<0?'▼ ':'= ')+dh+' % vs. período anterior')+'</span></button></div></section>';
+ html+='<section class="kpis">'+
+  '<button class="kpi mini" data-act="kpi" data-k="det"><span class="kl">Detenidas</span><b class="kv">'+det.length+'</b><span class="ks">la más larga espera '+(maxEsp?fh(maxEsp*H):'—')+'</span></button>'+
+  '<button class="kpi mini" data-act="kpi" data-k="esc"><span class="kl">Escaladas</span><b class="kv">'+esc_.length+'</b><span class="ks">pasaron su umbral</span></button>'+
+  '<button class="kpi mini" data-act="kpi" data-k="reinc"><span class="kl">Reincidencias</span><b class="kv">'+rc+'</b><span class="ks">3 fallas en 90 días</span></button>'+
+  '<button class="kpi mini" data-act="kpi" data-k="prev"><span class="kl">Preventivo</span><b class="kv">'+venc+'</b><span class="ks">vencidos · '+prox+' próximos</span></button></section>';
+ /* requiere atención */
+ const at=[];
+ esc_.filter(f=>f.impacto==='bloquea'&&prioEf(f)!==1).sort((a,b)=>(b.pedidoCama?1:0)-(a.pedidoCama?1:0)||a.tRep-b.tRep).slice(0,4).forEach(f=>at.push({t:obj(f.objeto).nombre+' · '+ITEMS[f.item][0],s:'Bloquea una cama'+(f.pedidoCama?' y hay pedido esperando':'')+' · reportada hace '+fh(NOW()-f.tRep),act:'falla',id:f.id,k:'bad'}));
+ inc.forEach(x=>at.push({t:obj(x.id).nombre+': declarado operativo, pero tiene una falla bloqueante',s:'Confirmar el estado del espacio',act:'esp',id:x.id,k:'warn'}));
+ ab.filter(fueraDePlazo).forEach(f=>at.push({t:'Proveedor fuera de plazo: '+obj(f.objeto).nombre,s:f.espera.prov+' · esperando hace '+fh(NOW()-f.espera.desde)+' (plazo esperado '+f.espera.slaH+' h)',act:'falla',id:f.id,k:'warn'}));
+ S.prev.forEach(p=>{if(prevEstado(p).est==='vencido')at.push({t:'Control vencido: '+p.nombre,s:'Vencido hace '+fn(-prevEstado(p).dias)+' días',act:'ctrl',id:p.id,k:'warn'})});
+ html+='<section class="card gap8"><h3>Requiere atención ahora</h3>'+(at.length?at.slice(0,8).map(a=>'<button class="item" data-act="'+a.act+'" data-id="'+a.id+'"><span class="t1">'+esc(a.t)+'</span><span class="t2">'+esc(a.s)+'</span></button>').join(''):'<p class="sub">Nada urgente fuera de lo ya listado arriba.</p>')+'</section>';
+ /* semáforo por torre y piso */
+ const stats=(t,p)=>{const fs=ab.filter(f=>{const o=obj(f.objeto);return p==='E'?(o.tipo==='equipo'&&o.torre===t):(o.tipo!=='equipo'&&o.torre===t&&o.piso===p)});return {n:fs.length,k:fs.some(f=>f.impacto==='bloquea')?'bad':fs.some(f=>f.impacto==='restr')?'warn':fs.length?'info':'ok'}};
+ const ico={ok:'✓',info:'●',warn:'▲',bad:'✕'};
+ const celda=(t,p,txt)=>{const s=stats(t,p);return '<button class="pc '+s.k+'" data-act="irPiso" data-t="'+t+'" data-p="'+p+'"><b>'+txt+'</b><span>'+ico[s.k]+' '+(s.n?s.n+' abierta'+(s.n>1?'s':''):'Sin fallas')+'</span></button>'};
+ html+='<section class="card gap12"><div><h3>Semáforo por torre y piso</h3><p class="sub">Verde: sin fallas · azul: solo fallas sin impacto · ámbar: con límites · rojo: hay algo que no se puede usar.</p></div>';
+ TORRES.forEach(T=>{html+='<div class="torre"><h4>'+esc(T.nombre)+(T.corto?' ('+T.corto+')':'')+'</h4><div class="pisos">'+T.pisos.map(f=>celda(T.id,f.p,(f.p===0?'PB':f.p+'.º piso'))).join('')+celda(T.id,'E','Equipos')+'</div></div>'});
+ html+='<div class="torre"><h4>Fuera de las torres</h4><div class="pisos">'+celda(0,0,'Áreas')+celda(0,'E','Instalaciones')+'</div></div></section>';
+ /* dónde se frena */
+ const ep=esperaPorMotivo(),mx=Math.max(1,...MOTIVOS.map(m=>ep[m].h));
+ html+='<section class="card gap8"><div><h3>Dónde se frena el circuito</h3><p class="sub">Horas de espera acumuladas en los últimos 90 días, por motivo.</p></div>'+MOTIVOS.map(m=>'<div class="brow"><span>'+m+'</span><div class="bar w"><i style="width:'+Math.round(ep[m].h/mx*100)+'%"></i></div><span class="n">'+fn(ep[m].h)+' h</span></div>').join('')+'<button class="btn" data-go="historial">Ver indicadores completos</button></section>';
+ html+='<p class="foot">Datos de ejemplo (sintéticos). Se miden espacios y etapas, nunca personas.</p>';
+ return html;
+}
+
+/* ---------- RONDAS ---------- */
+const espaciosDe=(t,p)=>ORD.filter(id=>{const e=ESP[id];return e.torre===t&&e.piso===p});
+function vRondas(){
+ const r=S.ronda,T=r.torre,P=T===0?0:r.piso,T0=TORRES.find(x=>x.id===T);
+ const lista=espaciosDe(T,P),rev=lista.filter(id=>r.marcas[id]).length;
+ let h='<div><h2>Ronda de relevamiento</h2><p class="sub">Se recorre un piso y se marca cada espacio. Lo que no se revisó queda sin revisar. La ronda detecta; la reparación es otro proceso.</p></div>';
+ h+='<div class="gap8"><div class="chipsx" role="group" aria-label="Torre">'+TORRES.map(t=>'<button class="seg'+(T===t.id?' on':'')+'" data-act="rTorre" data-v="'+t.id+'">'+esc(t.corto||t.nombre)+'</button>').join('')+'<button class="seg'+(T===0?' on':'')+'" data-act="rTorre" data-v="0">Fuera de torres</button></div>';
+ if(T0)h+='<div class="chipsx" role="group" aria-label="Piso">'+T0.pisos.map(f=>'<button class="seg'+(P===f.p?' on':'')+'" data-act="rPiso" data-v="'+f.p+'">'+(f.p===0?'PB':f.p+'.º piso')+'</button>').join('')+'</div>';
+ h+='<div class="row sp"><span class="chip info">'+rev+' de '+lista.length+' revisados</span><div class="seg2"><button data-act="rVista" data-v="lista" class="'+(r.vista==='lista'?'on':'')+'">En pantalla</button><button data-act="rVista" data-v="planilla" class="'+(r.vista==='planilla'?'on':'')+'">Planilla en papel</button></div></div></div>';
+ if(r.vista==='planilla'){
+  const g={};lista.forEach(id=>{(g[ESP[id].tipo]=g[ESP[id].tipo]||[]).push(id)});
+  h+='<div class="note info">Misma lista que la pantalla: se completa a mano en el piso y después se carga. V = verde, A = amarillo, R = rojo.</div>';
+  Object.keys(g).forEach(t=>{h+='<section class="card gap8"><h4>'+TIPOTXT[t]+' · '+esc(tnom(T))+' '+(T?pnom(P):'')+'</h4><div class="scroll-x"><table><thead><tr><th>Espacio</th>'+CHK[t].map(k=>'<th>'+esc(ITEMS[k][3])+'</th>').join('')+'<th>Estado</th></tr></thead><tbody>'+g[t].map(id=>'<tr><td>'+esc(ESP[id].nombre)+'</td>'+CHK[t].map(()=>'<td>☐</td>').join('')+'<td>V · A · R</td></tr>').join('')+'</tbody></table></div><p class="tag">Tildá solo lo que falla. Una falla por problema.</p></section>'});
+ }else{
+  h+=lista.map(id=>{
+   const e=ESP[id],st=estadoSug(id),m=r.marcas[id],n=fallasDe(id,true).length;
+   return '<div class="rsp'+(m?' done':'')+'"><div class="row sp"><div><b>'+esc(e.nombre)+'</b><div class="sub">'+esc(TIPOTXT[e.tipo])+(e.crit==='alta'?' · área crítica':'')+(e.tipo==='office'||e.tipo==='pasillo'?'':' · '+esc(e.sector))+'</div></div>'+semHtml(st)+'</div>'+
+    (n?'<button class="chip warn" data-act="esp" data-id="'+id+'" style="align-self:flex-start">'+n+' falla'+(n>1?'s':'')+' abierta'+(n>1?'s':'')+' · ver</button>':'')+
+    '<div class="acc"><button class="btn" data-act="rOk" data-id="'+id+'">✓ Todo bien</button><button class="btn" data-act="rProb" data-id="'+id+'">▲ Hay un problema</button></div>'+
+    (m?'<span class="chip ok" style="align-self:flex-start">Revisado'+(m==='nuevo'?' · problemas cargados':' · sin novedades')+'</span>':'')+'</div>';
+  }).join('');
+ }
+ h+='<button class="btn pri wide" data-act="rCerrar">Cerrar ronda ('+rev+' revisados)</button>';
+ if(S.rondas.length)h+='<section class="card gap8"><h4>Rondas recientes</h4>'+S.rondas.slice(0,5).map(x=>'<div class="row sp"><span>'+esc(tnom(x.torre))+' · '+(x.torre===0?'áreas':pnom(x.piso)+' piso')+'</span><span class="tag">'+fdia(x.t)+' · '+x.rev+' espacios · '+x.nuevas+' falla'+(x.nuevas===1?'':'s')+' nueva'+(x.nuevas===1?'':'s')+'</span></div>').join('')+'</section>';
+ return h;
+}
+
+/* ---------- FALLAS ---------- */
+const FILTROS=[['abiertas','Abiertas'],['p1','P1'],['bloq','Bloquean'],['det','Detenidas'],['esc','Escaladas'],['reinc','Reincidentes'],['sinclas','Sin clasificar'],['cerradas','Cerradas']];
+function filtrarFallas(filtro,aplicarLugar){
+ const RM=reincidencias();let L=S.fallas.slice();
+ if(filtro==='cerradas')L=L.filter(f=>f.etapa===5).sort((a,b)=>b.tVer-a.tVer);
+ else{L=L.filter(abierta);
+  if(filtro==='p1')L=L.filter(f=>prioEf(f)===1);
+  if(filtro==='bloq')L=L.filter(f=>f.impacto==='bloquea');
+  if(filtro==='det')L=L.filter(f=>f.espera);
+  if(filtro==='esc')L=L.filter(escalada);
+  if(filtro==='reinc')L=L.filter(f=>esReinc(f,RM));
+  if(filtro==='sinclas')L=L.filter(sinClasificar);
+  L.sort((a,b)=>prioEf(a)-prioEf(b)||a.tDet-b.tDet)}
+ if(aplicarLugar){
+  if(UI.fTorre!=null)L=L.filter(f=>obj(f.objeto).torre===UI.fTorre);
+  if(UI.fPiso!=null)L=L.filter(f=>{const o=obj(f.objeto);return UI.fPiso==='E'?o.tipo==='equipo':(o.tipo!=='equipo'&&o.piso===UI.fPiso)});
+ }
+ return {L,RM};
+}
+function vFallas(){
+ const {L,RM}=filtrarFallas(UI.fFiltro,true);
+ let h='<div><h2>Fallas</h2><p class="sub">Una falla es un problema concreto en un lugar, con su propio seguimiento. Ordenadas por prioridad y antigüedad.</p></div>';
+ h+='<div class="chipsx" role="group" aria-label="Filtro">'+FILTROS.map(x=>{const n=x[0]==='cerradas'?'':' ('+filtrarFallas(x[0],true).L.length+')';return '<button class="seg'+(UI.fFiltro===x[0]?' on':'')+'" data-act="fFiltro" data-v="'+x[0]+'">'+x[1]+n+'</button>'}).join('')+'</div>';
+ h+='<div class="chipsx" role="group" aria-label="Torre"><button class="seg'+(UI.fTorre==null?' on':'')+'" data-act="fTorre" data-v="">Todo el sanatorio</button>'+TORRES.map(t=>'<button class="seg'+(UI.fTorre===t.id?' on':'')+'" data-act="fTorre" data-v="'+t.id+'">'+esc(t.corto||t.nombre)+'</button>').join('')+'<button class="seg'+(UI.fTorre===0?' on':'')+'" data-act="fTorre" data-v="0">Fuera de torres</button></div>';
+ if(UI.fPiso!=null)h+='<div class="row"><span class="chip info">Filtrado por '+(UI.fPiso==='E'?'equipos':'piso '+pnom(UI.fPiso))+'</span><button class="chip" data-act="fPisoLimpiar">Quitar ✕</button></div>';
+ h+=L.length?'<div class="gap8">'+L.slice(0,60).map(f=>cardFalla(f,RM)).join('')+'</div>'+(L.length>60?'<p class="sub">Se muestran 60 de '+L.length+'. Usá los filtros para acotar.</p>':''):'<div class="card"><p>No hay fallas con este filtro.</p></div>';
+ return h;
+}
+
+/* ---------- PREVENTIVO ---------- */
+function vPreventivo(){
+ const L=S.prev.map(p=>({p,e:prevEstado(p)})).sort((a,b)=>a.e.dias-b.e.dias);
+ let h='<div><h2>Controles preventivos</h2><p class="sub">Un control vencido no es lo mismo que un resultado no conforme: el primero es falta de control, el segundo es un hallazgo y abre una falla.</p></div><div class="note">Frecuencias, valores y rangos de esta maqueta son <b>ejemplos</b>. No son norma: los requisitos reales los confirma el asesor de higiene y seguridad.</div>';
+ h+=L.map(x=>{const p=x.p,e=x.e,eq=p.eq==='ASC-*'?'Todos los ascensores':EQ[p.eq].nombre;
+  const chip=e.est==='vencido'?'<span class="chip bad">✕ Vencido hace '+fn(-e.dias)+' d</span>':e.est==='proximo'?'<span class="chip warn">▲ Vence en '+fn(Math.max(0,e.dias))+' d</span>':'<span class="chip ok">✓ Vigente · '+fn(e.dias)+' d</span>';
+  return '<div class="card gap8"><div class="row sp"><b>'+esc(p.nombre)+'</b>'+chip+'</div><div class="sub">'+esc(eq)+' · cada '+p.freq+' días · último control '+fdia(p.ult)+'</div>'+
+   (p.rango?'<div class="row"><span class="chip '+(prevFuera(p)?'bad':'ok')+'">'+(p.valor==null?'Sin valor':fn(p.valor,1)+' '+p.unidad)+'</span><span class="tag">Rango aceptable (ejemplo): '+p.rango[0]+' a '+p.rango[1]+' '+p.unidad+'</span></div>':'')+
+   (p.resultado==='no conforme'?'<span class="chip bad">Último resultado: no conforme</span>':'')+
+   '<button class="btn" data-act="ctrl" data-id="'+p.id+'">Registrar control</button></div>'}).join('');
+ return h;
+}
+
+/* ---------- ESPACIOS Y EQUIPOS ---------- */
+function listaEspacios(){
+ const q=UI.eQ.trim().toLowerCase();
+ let ids=UI.eTab==='eq'?EQIDS.slice():ORD.slice();
+ if(UI.eTab==='esp'){
+  if(UI.eTorre!=null)ids=ids.filter(id=>ESP[id].torre===UI.eTorre);
+  if(UI.eTipo)ids=ids.filter(id=>{const t=ESP[id].tipo;return UI.eTipo==='area'?(t==='critica'||t==='servicio'||t==='salaespera'):t===UI.eTipo});
+  if(UI.eEstado)ids=ids.filter(id=>(S.est[id]||{}).estado===UI.eEstado);
+  if(q)ids=ids.filter(id=>(id+' '+ESP[id].nombre+' '+ESP[id].sector).toLowerCase().includes(q));
+ }else if(q)ids=ids.filter(id=>(id+' '+EQ[id].nombre).toLowerCase().includes(q));
+ return ids;
+}
+function filasEspacios(){
+ const ids=listaEspacios(),sh=ids.slice(0,UI.eMax);
+ return (sh.length?sh.map(id=>{const o=obj(id),st=(S.est[id]||{}).estado||'ok',n=fallasDe(id,true).length,pend=(S.est[id]||{}).pend;
+  return '<button class="item" data-act="esp" data-id="'+id+'"><div class="row sp"><span class="t1">'+esc(o.nombre)+'</span>'+semHtml(st)+'</div><div class="t2">'+esc(ubic(o))+'</div><div class="chips"><span class="chip mut">'+esc(TIPOTXT[o.tipo])+'</span>'+(o.crit==='alta'?'<span class="chip info">Área crítica</span>':'')+(n?'<span class="chip warn">'+n+' falla'+(n>1?'s':'')+' abierta'+(n>1?'s':'')+'</span>':'')+(pend?'<span class="chip info">Traspaso pendiente</span>':'')+'</div></button>'}).join(''):'<div class="card"><p>No hay resultados.</p></div>')+(ids.length>sh.length?'<button class="btn wide" data-act="eMas">Mostrar más ('+(ids.length-sh.length)+')</button>':'')+'<p class="tag">'+ids.length+' resultado'+(ids.length===1?'':'s')+'</p>';
+}
+function vEspacios(){
+ let h='<div><h2>Espacios y equipos</h2><p class="sub">Inventario generado por regla desde la estructura de Camas. Cada uno tiene ubicación, estado e historial.</p></div>';
+ h+='<div class="seg2"><button data-act="eTab" data-v="esp" class="'+(UI.eTab==='esp'?'on':'')+'">Espacios ('+ORD.length+')</button><button data-act="eTab" data-v="eq" class="'+(UI.eTab==='eq'?'on':'')+'">Equipos e instalaciones ('+EQIDS.length+')</button></div>';
+ h+='<div class="field"><label for="qEsp">Buscar</label><input type="search" id="qEsp" placeholder="'+(UI.eTab==='eq'?'Ascensor, gases, tablero…':'Número de habitación, sector…')+'" value="'+esc(UI.eQ)+'" autocomplete="off"></div>';
+ if(UI.eTab==='esp'){
+  h+='<div class="chipsx" role="group" aria-label="Torre"><button class="seg'+(UI.eTorre==null?' on':'')+'" data-act="eTorre" data-v="">Todas</button>'+TORRES.map(t=>'<button class="seg'+(UI.eTorre===t.id?' on':'')+'" data-act="eTorre" data-v="'+t.id+'">'+esc(t.corto||t.nombre)+'</button>').join('')+'<button class="seg'+(UI.eTorre===0?' on':'')+'" data-act="eTorre" data-v="0">Fuera de torres</button></div>';
+  h+='<div class="chipsx" role="group" aria-label="Tipo">'+[['','Todos los tipos'],['habitacion','Habitaciones'],['office','Offices'],['pasillo','Pasillos'],['area','Áreas']].map(x=>'<button class="seg'+(UI.eTipo===x[0]?' on':'')+'" data-act="eTipo" data-v="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>';
+  h+='<div class="chipsx" role="group" aria-label="Estado">'+[['','Cualquier estado'],['ok','✓ Operativo'],['restr','▲ Con límites'],['fuera','✕ Fuera de servicio']].map(x=>'<button class="seg'+(UI.eEstado===x[0]?' on':'')+'" data-act="eEstado" data-v="'+x[0]+'">'+x[1]+'</button>').join('')+'</div>';
+ }else h+='<div class="note info">Equipos e instalaciones de ejemplo, a confirmar con Mantenimiento. Una falla en un equipo puede afectar varios espacios y se registra una sola vez.</div>';
+ h+='<div id="listaEsp" class="gap8">'+filasEspacios()+'</div>';
+ return h;
+}
+/* ================= INTERFAZ: hojas inferiores y pantallas secundarias ================= */
+function abrirSheet(fn){UI.sheetFn=fn;const r=fn();$('#sheetTitle').textContent=r.t;$('#sheetBody').innerHTML=r.h;$('#veil').hidden=false;$('#sheet').hidden=false;$('#sheetBody').scrollTop=0;const x=$('#sheetHead .x');if(x)x.focus()}
+function refrescarSheet(){if(!UI.sheetFn||$('#sheet').hidden)return;const y=$('#sheetBody').scrollTop,r=UI.sheetFn();$('#sheetTitle').textContent=r.t;$('#sheetBody').innerHTML=r.h;$('#sheetBody').scrollTop=y}
+function cerrarSheet(){$('#sheet').hidden=true;$('#veil').hidden=true;UI.sheetFn=null;UI.cl=null}
+const miniFalla=f=>{const o=obj(f.objeto);return '<button class="item" data-act="falla" data-id="'+f.id+'"><span class="t1">'+esc(o.nombre)+' · '+esc(ITEMS[f.item][0])+'</span><span class="t2">'+esc(ubic(o))+'</span><div class="chips">'+chipPrio(prioEf(f))+chipImp(f.impacto)+(f.espera?'<span class="chip warn">⏸ '+esc(f.espera.motivo)+'</span>':'')+'</div></button>'};
+const opt=(a,sel)=>a.map(x=>'<option'+(x===sel?' selected':'')+'>'+esc(x)+'</option>').join('');
+const CRITTXT={critica:'Crítica',importante:'Importante',confort:'Confort'};
+const ORIGTXT={ronda:'Ronda',reporte:'Reporte espontáneo',preventivo:'Control preventivo'};
+
+/* ---------- detalle de una falla ---------- */
+function shFalla(id){
+ const f=S.fallas.find(x=>x.id===id);if(!f)return {t:'Falla',h:'<p>No se encontró la falla.</p>'};
+ const o=obj(f.objeto),RM=reincidencias(),p=prioEf(f),sug=prioSug(f),ab=abierta(f),now=NOW();
+ let h='<div class="gap8"><div><b style="font-size:18px">'+esc(o.nombre)+' · '+esc(ITEMS[f.item][0])+'</b><div class="sub">'+esc(ubic(o))+'</div></div><div class="chips">'+chipPrio(p)+chipImp(f.impacto)+'<span class="chip '+(f.crit?'mut':'info')+'">'+(f.crit?CRITTXT[f.crit]:'Sin clasificar')+'</span><span class="chip mut">'+CATS[f.cat]+'</span><span class="chip mut">'+ORIGTXT[f.origen]+'</span>'+(f.reab?'<span class="chip warn">Reabierta '+f.reab+' vez'+(f.reab>1?'es':'')+'</span>':'')+'</div>'+etapaHtml(f)+'</div>';
+ if(f.nota)h+='<div class="note info">'+esc(f.nota)+'</div>';
+ const al=[];
+ if(sinClasificar(f))al.push(['info','Falta la clasificación técnica. Quien reporta no diagnostica: lo hace Mantenimiento. Mientras tanto la prioridad es provisoria.']);
+ if(escalada(f))al.push(['bad','Pasó su umbral de aviso ('+fh(umbralH(f)*H)+' desde el reporte): corresponde avisar a la supervisión de mantenimiento'+(f.impacto==='bloquea'?' y a Calidad':'')+'. Umbrales estimados, a confirmar.']);
+ if(ab&&nocturna(f)&&p<=2)al.push(['warn','Se reportó de noche. Conviene definir de antemano a quién se avisa si la guardia está ocupada.']);
+ if(fueraDePlazo(f))al.push(['bad',esc(f.espera.prov)+' lleva '+fh(NOW()-f.espera.desde)+' en espera y el plazo esperado es de '+f.espera.slaH+' h. Se mide el servicio del proveedor, no a las personas.']);
+ if(esReinc(f,RM))al.push(['warn','Posible problema recurrente: tres fallas de la misma categoría en este lugar en 90 días. Se recomienda evaluar una reparación de fondo.']);
+ if(f.pedidoCama&&ab)al.push(['bad','Hay un pedido de cama esperando esta habitación.']);
+ h+=al.map(a=>'<div class="note'+(a[0]==='info'?' info':'')+'">'+(a[0]==='info'?a[1]:a[1])+'</div>').join('');
+ const edadTxt=ab?'Antigüedad (desde que se detectó)':'Duración total';
+ h+='<div class="clock"><div><b>'+fh(ab?now-f.tDet:f.tVer-f.tDet)+'</b><span>'+edadTxt+'</span></div><div><b>'+fh(ab?now-f.tRep:f.tVer-f.tRep)+'</b><span>Desde que se reportó</span></div><div><b>'+(f.espera?fh(now-f.espera.desde):'—')+'</b><span>Tiempo de espera actual</span></div><div><b>'+(esperaTotalH(f)>0?fh(esperaTotalH(f)*H):'—')+'</b><span>Espera acumulada</span></div></div>';
+ h+='<div class="gap8"><div class="row sp"><span class="sub">Reportó</span><b>'+esc(f.rol)+'</b></div>'+(f.oficio?'<div class="row sp"><span class="sub">Oficio asignado</span><b>'+esc(f.oficio)+'</b></div>':'')+(f.afecta&&f.afecta.length?'<div class="row sp"><span class="sub">También afecta</span><b>'+f.afecta.map(i=>esc(obj(i).nombre)).join(', ')+'</b></div>':'')+(f.espera?'<div class="row sp"><span class="sub">En espera por</span><b>'+esc(f.espera.motivo)+(f.espera.prov?' · '+esc(f.espera.prov):'')+'</b></div>':'')+(f.verificador?'<div class="row sp"><span class="sub">Verificó</span><b>'+esc(f.verificador)+'</b></div>':'')+'<div class="row sp"><span class="sub">Prioridad</span><b>'+(f.prio?'P'+f.prio+' confirmada (sugerida P'+sug+')':'P'+sug+' sugerida')+'</b></div></div>';
+ if(UI.cl){
+  const c=UI.cl,tmp={crit:c.crit,impacto:c.imp,riesgo:c.riesgo,afecta:f.afecta,objeto:f.objeto},ps=prioSug(tmp);
+  h+='<div class="card flat gap12"><h4>Clasificación de Mantenimiento</h4><div class="field"><span class="lab">Criticidad técnica</span><div class="chips">'+['critica','importante','confort'].map(k=>'<button class="seg'+(c.crit===k?' on':'')+'" data-act="clCrit" data-v="'+k+'">'+CRITTXT[k]+'</button>').join('')+'</div></div><div class="field"><span class="lab">Impacto operativo</span><div class="chips">'+IMPK.map(k=>'<button class="seg'+(c.imp===k?' on':'')+'" data-act="clImp" data-v="'+k+'">'+IMPI[k]+' '+IMP[k]+'</button>').join('')+'</div></div><label class="chk"><input type="checkbox" id="clRiesgo" data-act="clRiesgo"'+(c.riesgo?' checked':'')+'> Riesgo para las personas</label><div class="field"><span class="lab">Prioridad (la sugerida hoy sería P'+ps+')</span><div class="chips"><button class="seg'+(!c.prio?' on':'')+'" data-act="clPrio" data-v="">Usar la sugerida</button>'+[1,2,3,4].map(k=>'<button class="seg'+(c.prio===k?' on':'')+'" data-act="clPrio" data-v="'+k+'">P'+k+'</button>').join('')+'</div></div><p class="tag">P1 si hay riesgo o una falla crítica en un área crítica o que toca varios espacios; P2 si algo no se puede usar; P3 si hay límites; P4 el resto.</p><div class="row"><button class="btn pri" data-act="clGuardar" data-id="'+f.id+'">Guardar clasificación</button><button class="btn" data-act="clCancel">Cancelar</button></div></div>';
+ }else if(ab){
+  h+='<div class="card flat gap12"><h4>Qué sigue</h4>';
+  if(f.etapa===2)h+='<div class="field"><label for="selOf">Asignar a un oficio</label><select id="selOf">'+opt(OFICIOS,f.oficio)+'</select></div><button class="btn pri" data-act="fAsig" data-id="'+f.id+'">Asignar</button>';
+  if(f.etapa===3)h+='<button class="btn pri" data-act="fIni" data-id="'+f.id+'">Iniciar reparación</button>';
+  if(f.etapa===4&&!f.tInf)h+='<button class="btn pri" data-act="fInf" data-id="'+f.id+'">Informar reparación realizada</button>';
+  if(f.etapa===4&&f.tInf)h+='<div class="note info">Mantenimiento informó que terminó. Todavía no está cerrada: hay que comprobar que el problema dejó de existir. Mantenimiento no se verifica a sí mismo.</div><div class="field"><label for="selVer">Verifica</label><select id="selVer">'+opt(VERIFICADORES)+'</select></div><div class="row"><button class="btn pri" data-act="fVerOk" data-id="'+f.id+'">✓ Resuelto</button><button class="btn bad" data-act="fVerNo" data-id="'+f.id+'">✕ Sigue el problema</button></div>';
+  h+='<button class="btn" data-act="fClas" data-id="'+f.id+'">'+(sinClasificar(f)?'Clasificar':'Revisar clasificación')+'</button>';
+  if(f.espera)h+='<button class="btn" data-act="fRean" data-id="'+f.id+'">Reanudar la reparación</button>';
+  else if(f.etapa>=3&&!(f.etapa===4&&f.tInf))h+='<div class="field"><label for="selMot">Dejar en espera por</label><select id="selMot">'+opt(MOTIVOS)+'</select></div><div class="field"><label for="selProv">Proveedor (si es externo)</label><select id="selProv"><option value="">—</option><option>Empresa de ascensores</option><option>Empresa de climatización</option><option>Empresa de gases medicinales</option><option>Otro proveedor</option></select></div><div class="field"><label for="inSla">Plazo esperado del proveedor, en horas (ejemplo)</label><input type="number" id="inSla" value="48" min="1"></div><button class="btn" data-act="fEsp" data-id="'+f.id+'">Poner en espera</button>';
+  h+='</div>';
+ }
+ h+='<div class="gap8"><h4>Historia (no se borra)</h4><ul class="tl">'+f.hist.slice().sort((a,b)=>a.t-b.t).map(x=>'<li><time>'+fecha(x.t)+'</time><span>'+esc(x.ev)+' <span class="tag">· '+esc(x.rol)+'</span></span></li>').join('')+'</ul></div>';
+ h+='<button class="btn" data-act="esp" data-id="'+f.objeto+'">Ver ficha de '+esc(o.nombre)+'</button>';
+ return {t:f.id,h};
+}
+
+/* ---------- ficha de un espacio o equipo ---------- */
+function shEsp(id){
+ const o=obj(id),st=S.est[id]||{estado:'ok',pend:null},sg=estadoSug(id),RM=reincidencias();
+ const ab=fallasDe(id,true).sort((a,b)=>prioEf(a)-prioEf(b)),todas=fallasDe(id,false).sort((a,b)=>b.tRep-a.tRep);
+ let h='<div class="gap8"><div><b style="font-size:18px">'+esc(o.nombre)+'</b><div class="sub">'+esc(ubic(o))+'</div></div><div class="chips"><span class="chip mut">'+esc(TIPOTXT[o.tipo])+'</span>'+(o.crit==='alta'?'<span class="chip info">Área crítica</span>':'')+(o.cama?'<span class="chip mut">Con cama</span>':'')+'</div>'+semHtml(st.estado)+'</div>';
+ if(st.estado!==sg){h+=RANK[sg]>RANK[st.estado]?'<div class="note">Inconsistencia: las fallas abiertas indican «'+({ok:'operativo',restr:'con límites',fuera:'fuera de servicio'}[sg])+'» pero el espacio figura como «'+({ok:'operativo',restr:'con límites',fuera:'fuera de servicio'}[st.estado])+'». Mantenimiento confirma el estado.</div>':'<div class="note info">Ya no hay fallas que lo limiten. El sistema no habilita solo: Mantenimiento confirma que está operativo.</div>';h+='<button class="btn pri" data-act="espConf" data-id="'+id+'">Confirmar estado: '+({ok:'operativo',restr:'con límites',fuera:'fuera de servicio'}[sg])+'</button>'}
+ if(st.pend)h+='<div class="note info">Reparada y verificada hace '+fh(NOW()-st.pend.desde)+'. Falta el traspaso a Limpieza y Calidad antes de que Camas pueda ofrecerla.</div>'+(st.estado!==sg?'<p class="tag">Primero confirmá el estado.</p>':'<button class="btn pri" data-act="espTrasp" data-id="'+id+'">Traspasar a Limpieza y Calidad</button>');
+ const cats={};todas.forEach(f=>{if(f.tRep>=NOW()-90*D){cats[f.cat]=(cats[f.cat]||0)+1}});
+ Object.keys(cats).forEach(c=>{if(cats[c]>=3)h+='<div class="note">↻ Posible problema recurrente: '+cats[c]+' fallas de categoría '+CATS[c].toLowerCase()+' en 90 días. Evaluar una reparación de fondo.</div>'});
+ h+='<div class="gap8"><h4>Fallas abiertas ('+ab.length+')</h4>'+(ab.length?ab.map(miniFalla).join(''):'<p class="sub">Ninguna.</p>')+'</div>';
+ const cerr=todas.filter(f=>f.etapa===5);
+ h+='<div class="gap8"><h4>Historial ('+cerr.length+' cerradas)</h4>'+(cerr.length?cerr.slice(0,12).map(f=>'<button class="item" data-act="falla" data-id="'+f.id+'"><span class="t1">'+esc(ITEMS[f.item][0])+'</span><span class="t2">'+fdia(f.tRep)+' · resuelta en '+fh(f.tVer-f.tRep)+' · '+IMP[f.impacto].toLowerCase()+'</span></button>').join(''):'<p class="sub">Sin antecedentes cerrados.</p>')+'</div>';
+ if(o.tipo==='equipo'){const pv=S.prev.filter(p=>p.eq===id||(p.eq==='ASC-*'&&o.kind==='ascensor'));h+='<div class="gap8"><h4>Controles preventivos</h4>'+(pv.length?pv.map(p=>{const e=prevEstado(p);return '<button class="item" data-act="ctrl" data-id="'+p.id+'"><span class="t1">'+esc(p.nombre)+'</span><span class="t2">'+(e.est==='vencido'?'Vencido hace '+fn(-e.dias)+' d':e.est==='proximo'?'Vence en '+fn(Math.max(0,e.dias))+' d':'Vigente · '+fn(e.dias)+' d')+'</span></button>'}).join(''):'<p class="sub">Sin controles cargados.</p>')+'</div>'}
+ else h+='<div class="gap8"><h4>Qué se mira en este tipo de espacio</h4><div class="chips">'+CHK[o.tipo].map(k=>'<span class="chip mut">'+esc(ITEMS[k][3])+'</span>').join('')+'</div></div>';
+ h+='<button class="btn pri" data-act="reportarEn" data-id="'+id+'">Reportar una falla acá</button>';
+ return {t:o.nombre,h};
+}
+
+/* ---------- problemas encontrados en una ronda ---------- */
+function shProb(){
+ const pr=UI.pr,e=ESP[pr.id],kit=CHK[e.tipo],sels=Object.keys(pr.sel);
+ let h='<div class="sub">'+esc(ubic(e))+'. Tocá lo que falla: se carga una falla por cada problema.</div><div class="chips">'+kit.map(k=>{const d=abiertaMisma(pr.id,k);return d?'<button class="seg" data-act="falla" data-id="'+d.id+'">'+esc(ITEMS[k][3])+' · ya abierta '+d.id+'</button>':'<button class="seg'+(pr.sel[k]?' on':'')+'" aria-pressed="'+!!pr.sel[k]+'" data-act="prSel" data-k="'+k+'">'+esc(ITEMS[k][3])+'</button>'}).join('')+'</div>';
+ h+=sels.map(k=>'<div class="field"><span class="lab">'+esc(ITEMS[k][0])+': ¿se puede usar?</span><div class="chips">'+IMPK.map(i=>'<button class="seg'+(pr.sel[k]===i?' on':'')+'" data-act="prImp" data-k="'+k+'" data-i="'+i+'">'+IMPI[i]+' '+IMP[i]+'</button>').join('')+'</div></div>').join('');
+ if(e.cama&&sels.some(k=>pr.sel[k]==='bloquea'))h+='<label class="chk"><input type="checkbox" id="prPc"'+(pr.pc?' checked':'')+' data-act="prPc"> Hay un paciente esperando esta cama</label>';
+ h+='<button class="btn pri wide" data-act="prGuardar"'+(sels.length?'':' disabled')+'>Cargar '+(sels.length||'')+' problema'+(sels.length===1?'':'s')+'</button>';
+ return {t:'Problemas en '+e.nombre,h};
+}
+
+/* ---------- reporte rápido en tres toques ---------- */
+function rpResultados(){
+ const r=UI.rp;let ids;
+ if(r.tipo==='eq')return EQIDS.map(id=>'<button class="item" data-act="rpEq" data-id="'+id+'"><span class="t1">'+esc(EQ[id].nombre)+'</span><span class="t2">'+esc(ubic(EQ[id]))+'</span></button>').join('');
+ const q=(r.q||'').trim().toLowerCase();
+ if(q)ids=ORD.filter(id=>(id+' '+ESP[id].nombre+' '+ESP[id].sector).toLowerCase().includes(q));
+ else ids=ORD.filter(id=>ESP[id].torre===r.torre&&(r.torre===0||ESP[id].piso===r.piso));
+ return ids.slice(0,40).map(id=>'<button class="item" data-act="rpEsp" data-id="'+id+'"><span class="t1">'+esc(ESP[id].nombre)+'</span><span class="t2">'+esc(ubic(ESP[id]))+'</span></button>').join('')||'<p class="sub">No hay espacios con ese dato.</p>';
+}
+function shRep(){
+ const r=UI.rp,T0=TORRES.find(x=>x.id===r.torre);
+ let h='<div class="row"><span class="chip '+(r.paso===1?'info':'mut')+'">1 Dónde</span><span class="chip '+(r.paso===2?'info':'mut')+'">2 Qué pasa</span><span class="chip '+(r.paso===3?'info':'mut')+'">3 ¿Se puede usar?</span></div>';
+ if(r.paso===1){
+  h+='<div class="seg2"><button data-act="rpTipo" data-v="esp" class="'+(r.tipo==='esp'?'on':'')+'">Un espacio</button><button data-act="rpTipo" data-v="eq" class="'+(r.tipo==='eq'?'on':'')+'">Un equipo</button></div>';
+  if(r.tipo==='esp'){
+   h+='<div class="field"><label for="rpQ">Número o nombre</label><input type="search" id="rpQ" value="'+esc(r.q||'')+'" placeholder="Ej.: 7202" autocomplete="off"></div><div class="chipsx">'+TORRES.map(t=>'<button class="seg'+(r.torre===t.id?' on':'')+'" data-act="rpTorre" data-v="'+t.id+'">'+esc(t.corto||t.nombre)+'</button>').join('')+'<button class="seg'+(r.torre===0?' on':'')+'" data-act="rpTorre" data-v="0">Fuera de torres</button></div>';
+   if(T0)h+='<div class="chipsx">'+T0.pisos.map(f=>'<button class="seg'+(r.piso===f.p?' on':'')+'" data-act="rpPiso" data-v="'+f.p+'">'+(f.p===0?'PB':f.p+'.º piso')+'</button>').join('')+'</div>';
+  }
+  h+='<div id="rpRes" class="gap8">'+rpResultados()+'</div>';
+  return {t:'Reportar una falla',h};
+ }
+ const o=obj(r.o),kit=o.tipo==='equipo'?EQKIT[o.kind]:CHK[o.tipo];
+ if(r.paso===2){
+  h+='<div><b>'+esc(o.nombre)+'</b><div class="sub">'+esc(ubic(o))+'</div></div><div class="gap8">'+kit.map(k=>{const d=abiertaMisma(r.o,k);return '<button class="item" data-act="'+(d?'falla':'rpItem')+'" data-id="'+(d?d.id:'')+'" data-k="'+k+'"><span class="t1">'+esc(ITEMS[k][0])+'</span>'+(d?'<span class="t2">Ya hay una falla abierta ('+d.id+'). Tocá para verla.</span>':'')+'</button>'}).join('')+'</div><div class="note info">Camas eléctricas y equipos médicos no van acá: son de Biomedicina. Acá se reporta el edificio y sus instalaciones.</div><button class="btn" data-act="rpBack">Cambiar el lugar</button>';
+  return {t:'¿Qué pasa?',h};
+ }
+ h+='<div><b>'+esc(o.nombre)+' · '+esc(ITEMS[r.item][0])+'</b><div class="sub">No hace falta diagnosticar. Mantenimiento clasifica después.</div></div><div class="gap8"><button class="btn wide" data-act="rpImp" data-i="sin">✓ Se puede usar</button><button class="btn wide" data-act="rpImp" data-i="restr">▲ Se puede usar con límites</button><button class="btn wide bad" data-act="rpImp" data-i="bloquea">✕ No se puede usar</button></div>';
+ if(o.cama)h+='<label class="chk"><input type="checkbox" id="rpPc"> Hay un paciente esperando esta cama</label>';
+ h+='<div class="field"><label for="rpRol">Quién reporta (sector)</label><select id="rpRol">'+opt(ROLES.concat(['Mantenimiento']),r.rol)+'</select></div><button class="btn" data-act="rpBack2">Cambiar el problema</button>';
+ return {t:'¿Se puede usar?',h};
+}
+
+/* ---------- registrar un control preventivo ---------- */
+function shCtrl(){
+ const rc=UI.rc,p=S.prev.find(x=>x.id===rc.id),e=prevEstado(p);
+ let h='<div><b>'+esc(p.nombre)+'</b><div class="sub">'+(p.eq==='ASC-*'?'Todos los ascensores':esc(EQ[p.eq].nombre))+' · cada '+p.freq+' días · '+(e.est==='vencido'?'vencido hace '+fn(-e.dias)+' días':'vence en '+fn(Math.max(0,e.dias))+' días')+'</div></div>';
+ if(p.eq==='ASC-*')h+='<div class="field"><label for="rcEq">Ascensor revisado</label><select id="rcEq">'+EQIDS.filter(i=>EQ[i].kind==='ascensor').map(i=>'<option value="'+i+'">'+esc(EQ[i].nombre)+'</option>').join('')+'</select></div>';
+ if(p.rango)h+='<div class="field"><label for="rcVal">Valor medido ('+p.unidad+')</label><input type="number" id="rcVal" step="0.1" inputmode="decimal" placeholder="Ej.: '+((p.rango[0]+p.rango[1])/2).toFixed(1)+'"></div><p class="tag">Rango aceptable (ejemplo, no es norma): '+p.rango[0]+' a '+p.rango[1]+' '+p.unidad+'. Un valor fuera de rango abre una falla solo.</p>';
+ else h+='<div class="field"><span class="lab">Resultado</span><div class="chips"><button class="seg'+(rc.res==='ok'?' on':'')+'" data-act="rcRes" data-v="ok">✓ Conforme</button><button class="seg'+(rc.res==='nc'?' on':'')+'" data-act="rcRes" data-v="nc">✕ No conforme</button></div></div>';
+ h+='<button class="btn pri wide" data-act="rcGuardar">Registrar control</button>';
+ if(p.hist.length)h+='<div class="gap8"><h4>Últimos registros</h4>'+p.hist.map(x=>'<div class="row sp"><span>'+fecha(x.t)+'</span><span class="chip '+(x.res==='conforme'?'ok':'bad')+'">'+(x.valor!=null?fn(x.valor,1)+' · ':'')+x.res+'</span></div>').join('')+'</div>';
+ return {t:'Registrar control',h};
+}
+
+/* ---------- torre y piso de trabajo ---------- */
+function shCtx(){
+ const c=S.ctx,T0=TORRES.find(x=>x.id===c.torre);
+ let h='<p class="sub">El contexto se conserva al cambiar de pantalla: Rondas y Reportar arrancan acá.</p><div class="chips">'+TORRES.map(t=>'<button class="seg'+(c.torre===t.id?' on':'')+'" data-act="ctxT" data-v="'+t.id+'">'+esc(t.corto||t.nombre)+'</button>').join('')+'<button class="seg'+(c.torre===0?' on':'')+'" data-act="ctxT" data-v="0">Fuera de torres</button></div>';
+ if(T0)h+='<div class="chips">'+T0.pisos.map(f=>'<button class="seg'+(c.piso===f.p?' on':'')+'" data-act="ctxP" data-v="'+f.p+'">'+(f.p===0?'PB':f.p+'.º piso')+'</button>').join('')+'</div>';
+ h+='<button class="btn pri wide" data-act="cerrar">Listo</button>';
+ return {t:'Torre y piso de trabajo',h};
+}
+function shMas(){
+ const L=[['historial','Historial e indicadores','Tiempos, esperas, reincidencias, horas-cama por torre'],['camas','Camas fuera de servicio','Lo que ve Supervisión de camas'],['metodo','Método y definiciones','Cómo se lleva a cabo, reglas y supuestos'],['proximos','Próximos pasos','Evoluciones posibles y lo que queda afuera'],['demo','Demo guiada','Seis escenas para recorrer la maqueta']];
+ const tm=temaElegido();return {t:'Más secciones',h:L.map(x=>'<button class="item" data-go="'+x[0]+'"><span class="t1">'+x[1]+'</span><span class="t2">'+x[2]+'</span></button>').join('')+'<div class="field"><label>Apariencia</label><div class="seg2">'+[['auto','Automático'],['claro','Claro'],['oscuro','Oscuro']].map(o=>'<button data-act="tema" data-v="'+o[0]+'" class="'+(tm===o[0]?'on':'')+'">'+o[1]+'</button>').join('')+'</div></div>'};
+}
+
+/* ---------- de dónde sale cada número ---------- */
+function shKpi(k){
+ const per=periodoDe(UI.periodo),RM=reincidencias(),ab=S.fallas.filter(abierta);let t='',h='';
+ if(k==='fallas'){t='Fallas abiertas';h='<p>Problemas registrados y todavía no verificados. Una falla es un problema concreto: si una habitación tiene humedad y una pérdida, son dos fallas.</p><div class="gap8">'+[1,2,3,4].map(p=>{const n=ab.filter(f=>prioEf(f)===p).length;return '<div class="brow"><span>'+chipPrio(p)+'</span><div class="bar"><i style="width:'+Math.round(n/Math.max(1,ab.length)*100)+'%"></i></div><span class="n">'+n+'</span></div>'}).join('')+'</div><button class="btn pri" data-act="verFallas" data-v="abiertas">Ver las fallas abiertas</button>'}
+ else if(k==='espacios'){const s=new Set();ab.forEach(f=>{if(f.impacto!=='sin')idsDe(f).forEach(id=>{if(ESP[id])s.add(id)})});t='Espacios afectados';h='<p>Espacios con al menos una falla abierta que los deja con límites o fuera de servicio. Un espacio con varias fallas cuenta una sola vez.</p>'+[...s].slice(0,14).map(id=>'<button class="item" data-act="esp" data-id="'+id+'"><div class="row sp"><span class="t1">'+esc(ESP[id].nombre)+'</span>'+semHtml(estadoSug(id))+'</div><span class="t2">'+esc(ubic(ESP[id]))+'</span></button>').join('')+(s.size>14?'<p class="sub">y '+(s.size-14)+' más.</p>':'')}
+ else if(k==='camas'){const cb=camasBloqueadas().sort((a,b)=>a.desde-b.desde);t='Camas indisponibles';h='<p>Camas con una falla abierta que impide usarlas, hoy. No incluye las que están fuera de servicio por otro motivo (limpieza, alta pendiente).</p>'+cb.map(c=>'<button class="item" data-act="esp" data-id="'+c.id+'"><span class="t1">'+esc(ESP[c.id].nombre)+'</span><span class="t2">'+esc(ubic(ESP[c.id]))+' · hace '+fh(NOW()-c.desde)+'</span></button>').join('')+'<button class="btn pri" data-go="camas">Ver como Supervisión de camas</button>'}
+ else if(k==='hcp'){
+  const h1=hcp(per.desde,per.hasta),h0=hcp(per.ad,per.ah),filas=Object.entries(h1.porCama).sort((a,b)=>b[1].h-a[1].h),mx=Math.max(1,...Object.values(h1.porTorre));
+  t='Horas-cama perdidas';
+  h='<p>Para cada cama, las horas en que tuvo al menos una falla abierta que impide usarla, desde que se reportó hasta que se verificó la reparación. <b>Si una cama tiene dos fallas a la vez, esas horas se cuentan una sola vez.</b> Las horas posteriores a la verificación (limpieza, verificación de Calidad) son de Camas y no se le atribuyen a Mantenimiento.</p><div class="clock"><div><b>'+fn(h1.total)+' h</b><span>'+per.label+'</span></div><div><b>'+fn(h0.total)+' h</b><span>período anterior</span></div></div>';
+  h+='<div class="gap8"><h4>Por torre</h4>'+[1,2,3,4].map(i=>'<div class="brow"><span>'+esc(tnom(i))+'</span><div class="bar"><i style="width:'+Math.round((h1.porTorre[i]||0)/mx*100)+'%"></i></div><span class="n">'+fn(h1.porTorre[i]||0)+' h</span></div>').join('')+'</div>';
+  h+='<div class="gap8"><h4>Las camas que más aportan</h4>'+filas.slice(0,8).map(x=>'<button class="item" data-act="esp" data-id="'+x[0]+'"><div class="row sp"><span class="t1">'+esc(ESP[x[0]].nombre)+'</span><b>'+fn(x[1].h)+' h</b></div><span class="t2">'+x[1].fallas.join(', ')+'</span></button>').join('')+'</div><div class="note info">Origen del dato: en la maqueta, de las fechas de cada falla. En el sanatorio vendría del sistema de camas o de un registro manual de cuándo se bloqueó y se recuperó cada cama.</div>';
+ }
+ else if(k==='det'){const d=ab.filter(f=>f.espera).sort((a,b)=>a.espera.desde-b.espera.desde);t='Fallas detenidas';h='<p>Fallas que conservan su etapa pero están esperando algo. Se miden dos relojes: la antigüedad de la falla y el tiempo de espera.</p>'+d.map(miniFalla).join('')}
+ else if(k==='esc'){const d=ab.filter(escalada).sort((a,b)=>prioEf(a)-prioEf(b)||a.tRep-b.tRep);t='Fallas escaladas';h='<p>Pasaron el tiempo máximo desde el reporte. Umbrales (estimados, a confirmar): P1 30 min · cama bloqueada con pedido 1 h · cama bloqueada sin pedido 2 h · P2 4 h · P3 3 días · P4 7 días.</p>'+d.map(miniFalla).join('')}
+ else if(k==='reinc'){t='Reincidencias';h='<p>Tres fallas de la misma categoría en el mismo lugar dentro de 90 días. No es una obra automática: es una señal para que la jefatura investigue.</p>'+Object.keys(RM).map(key=>{const [id,cat]=key.split('|');return '<button class="item" data-act="esp" data-id="'+id+'"><span class="t1">'+esc(obj(id).nombre)+' · '+CATS[cat].toLowerCase()+'</span><span class="t2">'+RM[key].length+' fallas: '+RM[key].join(', ')+'</span></button>'}).join('')}
+ else if(k==='prev'){t='Preventivo';h='<p>Controles vencidos y próximos a vencer. Frecuencias de ejemplo.</p>'+S.prev.map(p=>({p,e:prevEstado(p)})).filter(x=>x.e.est!=='vigente').sort((a,b)=>a.e.dias-b.e.dias).map(x=>'<button class="item" data-act="ctrl" data-id="'+x.p.id+'"><span class="t1">'+esc(x.p.nombre)+'</span><span class="t2">'+(x.e.est==='vencido'?'Vencido hace '+fn(-x.e.dias)+' días':'Vence en '+fn(Math.max(0,x.e.dias))+' días')+'</span></button>').join('')}
+ return {t,h};
+}
+
+/* ---------- CAMAS FUERA DE SERVICIO ---------- */
+function vCamas(){
+ const cb=camasBloqueadas().sort((a,b)=>(b.fallas.some(f=>f.pedidoCama)?1:0)-(a.fallas.some(f=>f.pedidoCama)?1:0)||a.desde-b.desde);
+ const pend=Object.keys(S.est).filter(id=>ESP[id]&&S.est[id].pend);
+ const por={};cb.forEach(c=>{por[ESP[c.id].torre]=(por[ESP[c.id].torre]||0)+1});
+ let h='<div><h2>Camas fuera de servicio por mantenimiento</h2><p class="sub">Esto es lo que ve Supervisión de camas. Una habitación con una falla que la bloquea es una cama que no se puede ofrecer.</p></div>';
+ h+='<div class="kpis"><div class="kpi mini"><span class="kl">Indisponibles hoy</span><b class="kv">'+cb.length+'</b><span class="ks">de '+TOTAL_CAMAS+' camas</span></div><div class="kpi mini"><span class="kl">Con pedido esperando</span><b class="kv">'+cb.filter(c=>c.fallas.some(f=>f.pedidoCama)).length+'</b><span class="ks">prioridad de reparación</span></div></div>';
+ h+='<section class="card gap8"><h3>Indisponibles</h3><p class="tag">'+TORRES.filter(t=>por[t.id]).map(t=>esc(t.corto||t.nombre)+': '+por[t.id]).join(' · ')+'</p>'+(cb.length?cb.map(c=>{const pc=c.fallas.some(f=>f.pedidoCama),es=c.fallas.some(escalada);return '<button class="item" data-act="esp" data-id="'+c.id+'"><div class="row sp"><span class="t1">'+esc(ESP[c.id].nombre)+'</span><span class="tag">hace '+fh(NOW()-c.desde)+'</span></div><span class="t2">'+esc(ubic(ESP[c.id]))+' · '+c.fallas.map(f=>esc(ITEMS[f.item][0])).join(', ')+'</span><div class="chips">'+(pc?'<span class="chip bad">Cama esperando</span>':'')+(es?'<span class="chip bad">▲ Escalada</span>':'')+'</div></button>'}).join(''):'<p class="sub">Ninguna cama bloqueada.</p>')+'</section>';
+ h+='<section class="card gap8"><h3>Reparadas: falta el traspaso</h3><p class="sub">Después de la verificación la cama todavía necesita confirmar el estado, limpieza y verificación de Calidad. Ese tiempo es de Camas, no de Mantenimiento.</p>'+(pend.length?pend.map(id=>{const st=S.est[id],ok=st.estado===estadoSug(id);return '<div class="item"><div class="row sp"><span class="t1">'+esc(ESP[id].nombre)+'</span><span class="tag">hace '+fh(NOW()-st.pend.desde)+'</span></div><span class="t2">'+esc(ubic(ESP[id]))+'</span><div class="row">'+(ok?'':'<button class="btn" data-act="espConf" data-id="'+id+'">Confirmar estado</button>')+'<button class="btn pri" data-act="espTrasp" data-id="'+id+'"'+(ok?'':' disabled')+'>Traspasar a Limpieza y Calidad</button></div></div>'}).join(''):'<p class="sub">Sin traspasos pendientes.</p>')+(S.trasp.length?'<p class="tag">Último traspaso: '+esc(ESP[S.trasp[0].id].nombre)+', tardó '+fh(S.trasp[0].t-S.trasp[0].desde)+'.</p>':'')+'</section>';
+ return h;
+}
+
+/* ---------- HISTORIAL E INDICADORES ---------- */
+function vHistorial(){
+ const per=periodoDe(UI.periodo),RM=reincidencias(),h1=hcp(per.desde,per.hasta),h0=hcp(per.ad,per.ah),ab=S.fallas.filter(abierta);
+ const tp=tiemposEtapas(NOW()-90*D),nombres=['Reportada → asignada','Asignada → inicio de reparación','Reparación (incluye esperas)','Reparación informada → verificada'];
+ const mxT=Math.max(1,...tp.map(x=>x.med||0)),ep=esperaPorMotivo(),mxE=Math.max(1,...MOTIVOS.map(m=>ep[m].h));
+ const cat={};ab.forEach(f=>{cat[f.cat]=(cat[f.cat]||0)+1});const mxC=Math.max(1,...Object.values(cat));
+ const mxH=Math.max(1,...Object.values(h1.porTorre));
+ let h='<div class="row sp"><div><h2>Historial e indicadores</h2><p class="sub">Cada número se puede rastrear hasta las fallas que lo originan.</p></div>'+periodoToggle()+'</div>';
+ h+='<section class="card gap8"><h3>Horas-cama perdidas</h3><div class="clock"><div><b>'+fn(h1.total)+' h</b><span>'+per.label+'</span></div><div><b>'+fn(h0.total)+' h</b><span>período anterior</span></div></div>'+[1,2,3,4].map(i=>'<div class="brow"><span>'+esc(tnom(i))+'</span><div class="bar"><i style="width:'+Math.round((h1.porTorre[i]||0)/mxH*100)+'%"></i></div><span class="n">'+fn(h1.porTorre[i]||0)+' h</span></div>').join('')+'<button class="btn" data-act="kpi" data-k="hcp">¿De dónde sale?</button></section>';
+ h+='<section class="card gap8"><div><h3>Tiempo entre etapas</h3><p class="sub">Mediana en horas, fallas de los últimos 90 días. Se mide desde «reportada»; «detectada» queda como dato informativo porque depende de lo que declare quien reporta.</p></div>'+tp.map((x,i)=>'<div class="brow"><span>'+nombres[i]+'</span><div class="bar"><i style="width:'+Math.round((x.med||0)/mxT*100)+'%"></i></div><span class="n">'+(x.med==null?'—':fn(x.med,1)+' h')+'</span></div>').join('')+'</section>';
+ h+='<section class="card gap8"><div><h3>Motivos de demora</h3><p class="sub">Horas de espera acumuladas en 90 días. Entre paréntesis, cuántas fallas esperan hoy por ese motivo.</p></div>'+MOTIVOS.map(m=>'<div class="brow"><span>'+m+' ('+ep[m].ahora+')</span><div class="bar w"><i style="width:'+Math.round(ep[m].h/mxE*100)+'%"></i></div><span class="n">'+fn(ep[m].h)+' h</span></div>').join('');
+ const fp=ab.filter(fueraDePlazo);h+=(fp.length?'<h4>Proveedores fuera de plazo</h4>'+fp.map(miniFalla).join(''):'')+'</section>';
+ h+='<section class="card gap8"><h3>Fallas abiertas por categoría</h3>'+Object.keys(CATS).map(c=>'<div class="brow"><span>'+CATS[c]+'</span><div class="bar"><i style="width:'+Math.round((cat[c]||0)/mxC*100)+'%"></i></div><span class="n">'+(cat[c]||0)+'</span></div>').join('')+'</section>';
+ h+='<section class="card gap8"><h3>Reincidencias</h3>'+(Object.keys(RM).length?Object.keys(RM).map(key=>{const [id,c]=key.split('|');return '<button class="item" data-act="esp" data-id="'+id+'"><span class="t1">↻ '+esc(obj(id).nombre)+' · '+CATS[c].toLowerCase()+'</span><span class="t2">'+RM[key].length+' fallas en 90 días: '+RM[key].join(', ')+'</span></button>'}).join(''):'<p class="sub">Ninguna.</p>')+'</section>';
+ h+='<section class="card gap8"><h3>Rondas recientes</h3>'+S.rondas.slice(0,8).map(x=>'<div class="row sp"><span>'+esc(tnom(x.torre))+' · '+(x.torre===0?'áreas':pnom(x.piso)+' piso')+'</span><span class="tag">'+fdia(x.t)+' · '+x.rev+' espacios · '+x.nuevas+' nuevas</span></div>').join('')+'</section>';
+ return h+'<p class="foot">Datos de ejemplo (sintéticos).</p>';
+}
+
+/* ---------- MÉTODO ---------- */
+function vMetodo(){
+ const li=a=>'<ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+ let h='<div><h2>Método y definiciones</h2><p class="sub">Qué demuestra esta maqueta y cómo se llevaría a cabo en un sanatorio.</p></div>';
+ h+='<section class="card gap12"><h3>Cómo se lleva a cabo</h3><div class="steps">'+[['Inventario','Lista de espacios y de equipos críticos. Se genera por regla, no uno por uno.'],['Relevamiento base','Una primera ronda por torre y piso con semáforo. Es la foto inicial: no se mide a nadie con ella.'],['Circuito de la falla','Una sola regla para todos: reportada, asignada, en reparación, verificada. Cada paso con fecha y hora, y motivo cuando se frena.'],['Rondas y preventivo','Rondas periódicas con la misma lista de control que la planilla en papel, y un calendario de controles con vencimientos.'],['Piloto de un mes','Una sola torre, primero en papel y después en celular. Sin cargar a nadie con una herramienta nueva si el papel todavía no funciona.'],['Revisión mensual','Jefatura mira esperas, reincidencias y vencimientos, y decide qué reparaciones de fondo planificar.']].map(s=>'<div class="step"><div><b>'+s[0]+'</b><div class="sub">'+s[1]+'</div></div></div>').join('')+'</div></section>';
+ h+='<section class="card gap8"><h3>Principios</h3>'+li(['<b>La falla es el objeto central.</b> Un problema concreto, un seguimiento.','<b>El espacio tiene estado propio.</b> Operativo, con límites o fuera de servicio, confirmado por Mantenimiento. No se confunde con la etapa de la reparación.','<b>La espera no borra el problema.</b> Una falla detenida conserva su etapa y su antigüedad, y se anota el motivo.','<b>Informar que se terminó no es cerrar.</b> Cierra la verificación, y Mantenimiento no se verifica a sí mismo.','<b>La historia no se borra.</b> Es lo que distingue un problema aislado de uno estructural.','<b>No se mide a las personas.</b> Hay espacios, categorías, etapas y servicios de proveedores, nunca rankings individuales.','<b>La ronda no reemplaza la reparación.</b> Inspeccionar y reparar son procesos distintos.','<b>El control vencido no es un hallazgo.</b> Vencido es falta de control; no conforme es un resultado que abre una falla.'])+'</section>';
+ h+='<section class="card gap8"><h3>Definiciones</h3>'+li(['<b>Prioridad.</b> P1 inmediata: riesgo para las personas, o falla crítica en un área crítica o que toca varios espacios. P2 alta: algo que no se puede usar o falla crítica. P3 normal: con límites o importante. P4 programable: el resto. Mantenimiento puede confirmar otra. Es una propuesta a validar en operación.','<b>Impacto operativo.</b> Sin impacto, con límites, no se puede usar. Es independiente de la criticidad técnica: una falla eléctrica puede ser crítica sin bloquear ninguna cama.','<b>Escalamiento.</b> P1 a los 30 min; cama bloqueada con pedido esperando a la hora, sin pedido a las 2 h; P2 a las 4 h; P3 a los 3 días; P4 a los 7. Estimaciones a confirmar.','<b>Dos relojes.</b> Antigüedad: desde que se detectó. Tiempo de espera: desde que quedó detenida.','<b>Reincidencia.</b> Tres fallas de la misma categoría en el mismo lugar en 90 días. Señal para evaluar una reparación de fondo, no una obra automática.','<b>Horas-cama perdidas.</b> Horas en que una cama tuvo al menos una falla abierta que impide usarla, sin contar dos veces las horas simultáneas ni atribuirle a Mantenimiento lo que causa otro motivo. Es el indicador principal.','<b>Cuatro magnitudes que no son intercambiables.</b> Fallas, espacios afectados, camas indisponibles y horas-cama perdidas.'])+'</section>';
+ h+='<section class="card gap8"><h3>Datos de la maqueta</h3><p class="sub">Las habitaciones, las fallas, las fechas y los plazos son inventados. No hay datos de pacientes ni nombres de personal: los roles son sectores que reportan.</p><button class="btn'+(UI.confirmReset?' bad':'')+'" data-act="reset">'+(UI.confirmReset?'Tocá de nuevo para borrar tus cambios':'Restablecer los datos de ejemplo')+'</button></section>';
+ return h;
+}
+
+/* ---------- PRÓXIMOS PASOS ---------- */
+function vProximos(){
+ const li=a=>'<ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px">'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+ return '<div><h2>Próximos pasos</h2><p class="sub">Lo que esta maqueta deja anotado y no construye.</p></div>'+
+ '<section class="card gap8"><h3>Posibles evoluciones</h3>'+li(['<b>QR en cada espacio</b> que abre su ficha e historial.','<b>Foto antes y después</b> de cada reparación.','<b>Ventanas de corte programado</b> de gases, electricidad o agua, con aviso a los sectores afectados.','<b>Obras en áreas con pacientes</b>, con control de polvo y ruido por el riesgo de infección.','<b>Pruebas periódicas de equipos críticos</b> con registro del resultado.','<b>Bitácora del turno noche</b>.','<b>Detección de duplicados</b> cuando dos sectores reportan lo mismo.','<b>Registro completo de acontecimientos</b> para auditoría.','<b>Informe mensual para Dirección</b> y evidencia ordenada para habilitaciones.'])+'</section>'+
+ '<section class="card gap8"><h3>Queda afuera a propósito</h3>'+li(['Órdenes de trabajo completas.','Repuestos y stock.','Presupuestos y costos.','Usuarios y permisos.','Notificaciones reales al celular.','Integración con el sistema oficial de la institución.'])+'</section>';
+}
+
+/* ---------- DEMO GUIADA ---------- */
+function vDemo(){
+ const esc3=[['Entrá como jefatura','Mirá el tablero: lo primero son las fallas de prioridad inmediata y las cuatro magnitudes. Tocá «Horas-cama perdidas» para ver de dónde sale.','demoInicio','Ir al tablero'],['Recorré un piso','Este, 2.º piso. Marcá una habitación como «Todo bien» y otra con un problema. También podés ver la misma lista como planilla en papel.','demoRonda','Ir a la ronda'],['Reportá en tres toques','Lugar, qué pasa, si se puede usar. Quien reporta no diagnostica.','demoReporte','Abrir el reporte'],['Seguí una falla hasta cerrarla','Una pérdida de agua en una habitación con pedido de cama esperando. Pasala por las etapas y verificá: Mantenimiento no se verifica a sí mismo.','demoFalla','Abrir la falla'],['Registrá un control fuera de rango','Presión de la central de gases. Un valor fuera de rango abre una falla solo, con origen «preventivo».','demoControl','Abrir el control'],['Mirá qué ve Supervisión de camas','Camas fuera de servicio, y las reparadas que esperan el traspaso a Limpieza y Calidad.','demoCamas','Ir a camas']];
+ return '<div><h2>Demo guiada</h2><p class="sub">Seis escenas para recorrer la maqueta en cinco minutos.</p></div><div class="steps">'+esc3.map(s=>'<div class="step"><div class="gap8"><b>'+s[0]+'</b><div class="sub">'+s[1]+'</div><div><button class="btn" data-act="'+s[2]+'">'+s[3]+'</button></div></div></div>').join('')+'</div>';
+}
+
+/* ================= NAVEGACIÓN Y ACCIONES ================= */
+const VIEWS={inicio:vInicio,rondas:vRondas,fallas:vFallas,preventivo:vPreventivo,espacios:vEspacios,historial:vHistorial,camas:vCamas,metodo:vMetodo,proximos:vProximos,demo:vDemo};
+const ruta=()=>{const h=(location.hash||'').replace('#','');return VIEWS[h]?h:'inicio'};
+function render(){
+ const r=ruta();$('#view').innerHTML=VIEWS[r]();
+ document.querySelectorAll('.nav button').forEach(b=>{if(b.dataset.go===r)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+ const c=S.ctx;$('#ctxBtn').textContent=c.torre===0?'Fuera de torres':tnom(c.torre)+' · '+pnom(c.piso);
+}
+function go(n){cerrarSheet();if(location.hash==='#'+n){render();window.scrollTo(0,0)}else location.hash='#'+n}
+window.addEventListener('hashchange',()=>{cerrarSheet();render();window.scrollTo(0,0)});
+const refrescar=()=>{render();refrescarSheet()};
+const falla=id=>S.fallas.find(f=>f.id===id);
+const verTxt=f=>{const v=$('#selVer').value;return v==='Quien reportó'?'Quien reportó ('+f.rol+')':v};
+function abrirReporte(o){
+ const c=S.ctx;UI.rp={paso:1,tipo:'esp',torre:c.torre,piso:c.piso,q:'',o:null,item:null,rol:'Enfermería'};
+ if(o){UI.rp.o=o;UI.rp.paso=2;UI.rp.tipo=ESP[o]?'esp':'eq'}
+ abrirSheet(shRep);
+}
+const TEMA0=document.documentElement.getAttribute('data-theme');
+function temaElegido(){try{return localStorage.getItem('mm_tema')||'auto'}catch(e){return 'auto'}}
+function aplicarTema(){const t=temaElegido(),r=document.documentElement;if(t==='claro')r.setAttribute('data-theme','light');else if(t==='oscuro')r.setAttribute('data-theme','dark');else if(TEMA0)r.setAttribute('data-theme',TEMA0);else r.removeAttribute('data-theme')}
+const ACT={
+ tema:el=>{try{localStorage.setItem('mm_tema',el.dataset.v)}catch(e){}aplicarTema();refrescarSheet()},
+ per:el=>{UI.periodo=el.dataset.v;render()},
+ kpi:el=>abrirSheet(()=>shKpi(el.dataset.k)),
+ falla:el=>{if(!el.dataset.id)return;UI.cl=null;abrirSheet(()=>shFalla(el.dataset.id))},
+ esp:el=>abrirSheet(()=>shEsp(el.dataset.id)),
+ ctrl:el=>{UI.rc={id:el.dataset.id,res:'ok'};abrirSheet(shCtrl)},
+ irPiso:el=>{const t=+el.dataset.t,p=el.dataset.p==='E'?'E':+el.dataset.p;UI.fTorre=t;UI.fPiso=p;UI.fFiltro='abiertas';if(p!=='E'){S.ctx={torre:t,piso:p};S.ronda.torre=t;S.ronda.piso=p;save()}go('fallas')},
+ verFallas:el=>{UI.fFiltro=el.dataset.v;UI.fTorre=null;UI.fPiso=null;go('fallas')},
+ /* rondas */
+ rTorre:el=>{const t=+el.dataset.v;S.ronda.torre=t;S.ronda.piso=t===0?0:TORRES.find(x=>x.id===t).pisos[0].p;S.ronda.marcas={};S.ronda.nuevas=0;save();render()},
+ rPiso:el=>{S.ronda.piso=+el.dataset.v;S.ronda.marcas={};S.ronda.nuevas=0;save();render()},
+ rVista:el=>{S.ronda.vista=el.dataset.v;save();render()},
+ rOk:el=>{S.ronda.marcas[el.dataset.id]=S.ronda.marcas[el.dataset.id]==='nuevo'?'nuevo':'ok';save();render();toast('✓ '+ESP[el.dataset.id].nombre+': sin novedades')},
+ rProb:el=>{UI.pr={id:el.dataset.id,sel:{},pc:false};abrirSheet(shProb)},
+ prSel:el=>{const k=el.dataset.k;if(UI.pr.sel[k])delete UI.pr.sel[k];else UI.pr.sel[k]=ITEMS[k][4];refrescarSheet()},
+ prImp:el=>{UI.pr.sel[el.dataset.k]=el.dataset.i;refrescarSheet()},
+ prPc:el=>{UI.pr.pc=el.checked},
+ prGuardar:()=>{const pr=UI.pr,ks=Object.keys(pr.sel);if(!ks.length)return;ks.forEach(k=>crearFalla({o:pr.id,item:k,imp:pr.sel[k],origen:'ronda',rol:'Mantenimiento',pc:pr.pc&&pr.sel[k]==='bloquea'&&ESP[pr.id].cama}));S.ronda.marcas[pr.id]='nuevo';S.ronda.nuevas+=ks.length;save();cerrarSheet();render();toast('Se cargaron '+ks.length+' falla'+(ks.length>1?'s':'')+' en '+ESP[pr.id].nombre)},
+ rCerrar:()=>{const r=S.ronda,lista=espaciosDe(r.torre,r.torre===0?0:r.piso),rev=lista.filter(id=>r.marcas[id]).length;if(!rev){toast('Todavía no revisaste ningún espacio');return}S.rondas.unshift({t:NOW(),torre:r.torre,piso:r.piso,rev,total:lista.length,nuevas:r.nuevas});r.marcas={};r.nuevas=0;save();render();toast('Ronda cerrada: '+rev+' espacios revisados')},
+ /* fallas */
+ fFiltro:el=>{UI.fFiltro=el.dataset.v;render()},
+ fTorre:el=>{UI.fTorre=el.dataset.v===''?null:+el.dataset.v;UI.fPiso=null;render()},
+ fPisoLimpiar:()=>{UI.fPiso=null;render()},
+ fAsig:el=>{asignar(falla(el.dataset.id),$('#selOf').value);refrescar();toast('Falla asignada')},
+ fIni:el=>{iniciar(falla(el.dataset.id));refrescar();toast('Reparación iniciada')},
+ fInf:el=>{informar(falla(el.dataset.id));refrescar();toast('Reparación informada: falta verificar')},
+ fEsp:el=>{const m=$('#selMot').value,pv=$('#selProv').value,sla=+$('#inSla').value||0;esperar(falla(el.dataset.id),m,m==='Proveedor externo'?(pv||'Proveedor externo'):'',m==='Proveedor externo'?sla:0);refrescar();toast('Falla en espera: '+m.toLowerCase())},
+ fRean:el=>{reanudar(falla(el.dataset.id));refrescar();toast('Se reanuda la reparación')},
+ fVerOk:el=>{const f=falla(el.dataset.id);verificar(f,true,verTxt(f));refrescar();toast('✓ Falla verificada y cerrada')},
+ fVerNo:el=>{const f=falla(el.dataset.id);verificar(f,false,verTxt(f));refrescar();toast('Vuelve a reparación; queda en el historial')},
+ fClas:el=>{const f=falla(el.dataset.id);UI.cl={crit:f.crit||ITEMS[f.item][2],imp:f.impacto,riesgo:f.riesgo,prio:f.prio};refrescarSheet()},
+ clCrit:el=>{UI.cl.crit=el.dataset.v;refrescarSheet()},
+ clImp:el=>{UI.cl.imp=el.dataset.v;refrescarSheet()},
+ clRiesgo:el=>{UI.cl.riesgo=el.checked;refrescarSheet()},
+ clPrio:el=>{UI.cl.prio=el.dataset.v===''?null:+el.dataset.v;refrescarSheet()},
+ clGuardar:el=>{const f=falla(el.dataset.id);clasificar(f,UI.cl);UI.cl=null;refrescar();toast('Clasificación guardada')},
+ clCancel:()=>{UI.cl=null;refrescarSheet()},
+ /* espacios */
+ eTab:el=>{UI.eTab=el.dataset.v;UI.eQ='';UI.eMax=50;render()},
+ eTorre:el=>{UI.eTorre=el.dataset.v===''?null:+el.dataset.v;UI.eMax=50;render()},
+ eTipo:el=>{UI.eTipo=el.dataset.v;UI.eMax=50;render()},
+ eEstado:el=>{UI.eEstado=el.dataset.v;UI.eMax=50;render()},
+ eMas:()=>{UI.eMax+=50;$('#listaEsp').innerHTML=filasEspacios()},
+ espConf:el=>{confirmarEstado(el.dataset.id);refrescar();toast('Estado confirmado')},
+ espTrasp:el=>{traspasar(el.dataset.id);refrescar();toast('Traspasada a Limpieza y Calidad')},
+ reportarEn:el=>abrirReporte(el.dataset.id),
+ /* reporte */
+ reportar:()=>abrirReporte(null),
+ rpTipo:el=>{UI.rp.tipo=el.dataset.v;refrescarSheet()},
+ rpTorre:el=>{const t=+el.dataset.v;UI.rp.torre=t;UI.rp.piso=t===0?0:TORRES.find(x=>x.id===t).pisos[0].p;UI.rp.q='';refrescarSheet()},
+ rpPiso:el=>{UI.rp.piso=+el.dataset.v;UI.rp.q='';refrescarSheet()},
+ rpEsp:el=>{UI.rp.o=el.dataset.id;UI.rp.paso=2;refrescarSheet()},
+ rpEq:el=>{UI.rp.o=el.dataset.id;UI.rp.paso=2;refrescarSheet()},
+ rpItem:el=>{UI.rp.item=el.dataset.k;UI.rp.paso=3;refrescarSheet()},
+ rpBack:()=>{UI.rp.paso=1;refrescarSheet()},
+ rpBack2:()=>{UI.rp.paso=2;refrescarSheet()},
+ rpImp:el=>{const r=UI.rp,pcEl=$('#rpPc'),rol=$('#rpRol').value,o=obj(r.o);const f=crearFalla({o:r.o,item:r.item,imp:el.dataset.i,crit:null,origen:'reporte',rol,pc:!!(pcEl&&pcEl.checked&&el.dataset.i==='bloquea'&&o.cama)});UI.rp=null;render();abrirSheet(()=>shFalla(f.id));toast('Reporte enviado: '+f.id)},
+ /* control preventivo */
+ rcRes:el=>{UI.rc.res=el.dataset.v;refrescarSheet()},
+ rcGuardar:()=>{const p=S.prev.find(x=>x.id===UI.rc.id);let val=null;if(p.rango){const v=$('#rcVal').value;if(v===''){toast('Ingresá el valor medido');return}val=parseFloat(String(v).replace(',','.'))}const eqSel=$('#rcEq');const r=registrarControl(p.id,val,UI.rc.res==='ok','Mantenimiento',eqSel?eqSel.value:null);render();if(r.nc){abrirSheet(()=>shFalla(r.f.id));toast('Resultado no conforme: se abrió '+r.f.id)}else{cerrarSheet();toast('✓ Control registrado: conforme')}},
+ /* contexto y menús */
+ ctx:()=>abrirSheet(shCtx),
+ ctxT:el=>{const t=+el.dataset.v;S.ctx={torre:t,piso:t===0?0:TORRES.find(x=>x.id===t).pisos[0].p};S.ronda.torre=S.ctx.torre;S.ronda.piso=S.ctx.piso;S.ronda.marcas={};save();render();refrescarSheet()},
+ ctxP:el=>{S.ctx.piso=+el.dataset.v;S.ronda.torre=S.ctx.torre;S.ronda.piso=S.ctx.piso;S.ronda.marcas={};save();render();refrescarSheet()},
+ mas:()=>abrirSheet(shMas),
+ cerrar:()=>cerrarSheet(),
+ reset:()=>{if(!UI.confirmReset){UI.confirmReset=true;render();setTimeout(()=>{UI.confirmReset=false;if(ruta()==='metodo')render()},4000);return}UI.confirmReset=false;try{localStorage.removeItem(KEY)}catch(e){}semilla();render();toast('Datos de ejemplo restablecidos')},
+ /* demo */
+ demoInicio:()=>go('inicio'),
+ demoRonda:()=>{S.ctx={torre:3,piso:2};S.ronda={torre:3,piso:2,marcas:{},nuevas:0,vista:'lista'};save();go('rondas')},
+ demoReporte:()=>{S.ctx={torre:3,piso:2};abrirReporte(null)},
+ demoFalla:()=>{const f=S.fallas.find(x=>x.objeto==='7203'&&x.etapa<5)||S.fallas.find(x=>x.etapa<5&&x.impacto==='bloquea');if(f)abrirSheet(()=>shFalla(f.id))},
+ demoControl:()=>{UI.rc={id:'PV04',res:'ok'};abrirSheet(shCtrl)},
+ demoCamas:()=>go('camas')
+};
+document.addEventListener('click',e=>{
+ const el=e.target.closest('[data-act],[data-go]');if(!el)return;
+ if(el.tagName==='INPUT')return;
+ if(el.dataset.go){go(el.dataset.go);return}
+ const a=ACT[el.dataset.act];if(a)a(el,e);
+});
+document.addEventListener('change',e=>{const el=e.target;if(el.tagName==='INPUT'&&el.type==='checkbox'&&el.dataset.act){const a=ACT[el.dataset.act];if(a)a(el,e)}});
+document.addEventListener('input',e=>{
+ if(e.target.id==='qEsp'){UI.eQ=e.target.value;UI.eMax=50;const l=$('#listaEsp');if(l)l.innerHTML=filasEspacios()}
+ else if(e.target.id==='rpQ'&&UI.rp){UI.rp.q=e.target.value;const l=$('#rpRes');if(l)l.innerHTML=rpResultados()}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#sheet').hidden)cerrarSheet()});
+$('#veil').addEventListener('click',cerrarSheet);
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&S)save()});
+window.addEventListener('pagehide',()=>{if(S)save()});
+aplicarTema();
+S=load()||semilla();
+if(!S.ctx)S.ctx={torre:3,piso:2};
+if(!S.ronda)S.ronda={torre:S.ctx.torre,piso:S.ctx.piso,marcas:{},nuevas:0,vista:'lista'};
+render();
+</script>
+
+<script>(()=>{const NO="[data-go=\"rondas\"],[data-go=\"preventivo\"],[data-go=\"espacios\"],[data-act=\"mas\"],[data-act=\"ctx\"]",TOPE=0;let n=0,ya=false;addEventListener('click',e=>{if(!ya||!e.isTrusted&&!window.__prueba)return;if(NO&&e.target.closest(NO)){e.preventDefault();e.stopImmediatePropagation();avisaMuestra('fin')}},true);
+addEventListener('mousedown',e=>{if(ya&&NO&&e.target.closest('select')&&e.target.closest(NO)){e.preventDefault();avisaMuestra('fin')}},true);if(TOPE)addEventListener('hashchange',()=>{if(/situaci|ficha|s\//.test(location.hash)&&++n>TOPE)avisaMuestra('fin')});
+addEventListener('load',()=>setTimeout(()=>{try{}catch{}setTimeout(()=>{ya=true;const q=s=>document.querySelector(s)?.click(),baja=(s,m=90)=>setTimeout(()=>{const e=document.querySelector(s);e&&scrollTo(0,e.getBoundingClientRect().top+scrollY-m)},60),cierra=()=>document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})),P=[()=>{const b=document.createElement('button');b.dataset.go='historial';document.body.append(b);b.click();b.remove()},()=>{const h=[...document.querySelectorAll('h3')].filter(e=>e.offsetParent)[1];h&&scrollTo(0,h.getBoundingClientRect().top+scrollY-20)},()=>{q('[data-go="inicio"]');scrollTo(0,0)},()=>q('[data-go="fallas"]'),()=>q('[data-act="fFiltro"][data-v="p1"]'),()=>q('[data-act="falla"][data-id="F-0003"]')];let k=0;if(true)P[0]();alDeslizar(()=>{if(++k>=P.length){k=P.length-1;return avisaMuestra('fin')}P[k]()},()=>{if(k)P[--k]()});avisaMuestra('lista')},600)},120))})()</script></body></html>

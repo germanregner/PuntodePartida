@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+  <head><script>/* copia de muestra: memoria propia */(()=>{const M=()=>{const m=new Map();return new Proxy({getItem:k=>m.has(String(k))?m.get(String(k)):null,setItem:(k,v)=>{m.set(String(k),String(v))},removeItem:k=>{m.delete(String(k))},clear:()=>m.clear(),key:i=>[...m.keys()][i]??null},{get:(t,k)=>k==='length'?m.size:k in t?t[k]:m.has(k)?m.get(k):undefined,set:(t,k,v)=>{m.set(String(k),String(v));return true},ownKeys:()=>[...m.keys()],getOwnPropertyDescriptor:(t,k)=>m.has(k)?{value:m.get(k),enumerable:true,configurable:true}:undefined})};
+for(const n of['localStorage','sessionStorage'])try{Object.defineProperty(window,n,{value:M(),configurable:true})}catch{}
+try{if(navigator.serviceWorker)navigator.serviceWorker.register=()=>new Promise(()=>{})}catch{}
+window.avisaMuestra=(q,x)=>parent.postMessage({muestra:q,...x},'*')})()</script><script>/* El gesto de todas las muestras: a la izquierda avanza (y si hay algo para resolver, se resuelve solo); a la derecha vuelve.
+   alDeslizar(sigue, vuelve, {dibujo:true}) — con «dibujo», el lienzo se deja para el dedo. */
+window.alDeslizar=(sigue,vuelve,o={})=>{let g=null,tira=null,tapa=0,ult=0;
+const propio=t=>{for(let e=t;e&&e.nodeType===1;e=e.parentElement){if(e.matches('input,textarea,select,[draggable="true"]')||o.dibujo&&e.matches('canvas'))return true;if(e!==document.body&&e!==document.documentElement&&e.scrollWidth>e.clientWidth+40&&/auto|scroll/.test(getComputedStyle(e).overflowX))tira=[e,e.scrollLeft]}return false};
+const ini=(x,y,t)=>{tira=null;g=propio(t)?null:[x,y]},mueve=(x,y)=>{if(!g)return;const dx=x-g[0],dy=y-g[1];if(Math.abs(dx)<44||Math.abs(dx)<Math.abs(dy)*1.5)return;g=null;if(tira){const[e,a]=tira;if(dx<0?a+e.clientWidth<e.scrollWidth-6:a>6)return}tapa=Date.now();if(tapa-ult<380)return;ult=tapa;dx<0?sigue():vuelve&&vuelve();setTimeout(()=>{const f=document.activeElement;if(f&&!f.matches('input,textarea'))f.blur()},480)};
+const c={capture:true,passive:true};addEventListener('touchstart',e=>e.touches.length===1?ini(e.touches[0].clientX,e.touches[0].clientY,e.target):g=null,c);addEventListener('touchmove',e=>mueve(e.touches[0].clientX,e.touches[0].clientY),c);
+addEventListener('mousedown',e=>ini(e.clientX,e.clientY,e.target),c);addEventListener('mousemove',e=>{if(e.buttons===1)mueve(e.clientX,e.clientY)},c);addEventListener('mouseup',()=>g=null,c);
+addEventListener('click',e=>{if(e.isTrusted&&Date.now()-tapa<380){e.preventDefault();e.stopImmediatePropagation()}},true);addEventListener('dragstart',e=>{if(!e.target.closest?.('[draggable="true"]'))e.preventDefault()});
+const s=document.createElement('style');s.textContent='html,body{touch-action:pan-y;-webkit-user-select:none;user-select:none}input,textarea{-webkit-user-select:text;user-select:text}';document.head.append(s)};
+</script><script>/* historial propio: navegar adentro no mueve la página de afuera */(()=>{let p=[{s:null,u:'https://hogar.ejemplo/'}],i=0;const x=u=>u==null?p[i].u:new URL(u,p[i].u).href;Object.defineProperty(window,'__H',{get:()=>p[i].u});const h=history;Object.defineProperty(h,'state',{get:()=>p[i].s,configurable:true});h.pushState=(s,t,u)=>{const n=x(u);p=p.slice(0,i+1);p.push({s,u:n});i++};h.replaceState=(s,t,u)=>{p[i]={s,u:x(u)}};h.go=n=>{const j=Math.max(0,Math.min(p.length-1,i+n));if(j===i)return;i=j;setTimeout(()=>dispatchEvent(new PopStateEvent('popstate',{state:p[i].s})),0)};h.back=()=>h.go(-1);h.forward=()=>h.go(1)})()</script>
+    <meta charset="utf-8" />
+    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
+    <!-- viewport-fit=cover: en iPhone la app ocupa toda la pantalla (incluida la zona de la cámara y la barra de abajo). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover" />
+    <title>HOGAR</title>
+
+    <!-- Web instalable (PWA): nombre, ícono y color cuando se agrega a la pantalla de inicio. -->
+    
+    <meta name="theme-color" content="#5F8C68" />
+    <meta name="application-name" content="HOGAR" />
+    <!-- iPhone (Safari → Compartir → Agregar a pantalla de inicio): abre como una app, con su ícono y su nombre. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="HOGAR" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    
+    <meta name="format-detection" content="telephone=no" />
+
+    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
+    <style id="expo-reset">
+      /* These styles make the body full-height */
+      html,
+      body {
+        height: 100%;
+        /* Mismo color que la app, para que no haya un destello blanco al abrir. */
+        background-color: #fbf8f1;
+      }
+      /* These styles disable body scrolling if you are using <ScrollView> */
+      body {
+        overflow: hidden;
+        /* El texto no se agranda solo al girar el iPhone. */
+        -webkit-text-size-adjust: 100%;
+      }
+      /* These styles make the root element full-height */
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  <link rel="icon" href="favicon.ico"/></head>
+
+  <body>
+    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
+    <noscript> HOGAR necesita JavaScript para funcionar. Activalo en tu navegador. </noscript>
+    <!-- The root element for your Expo app. -->
+    <div id="root"></div>
+  <script src="expo/2.js" defer></script><script src="expo/1.js" defer></script><script src="expo/14.js" defer></script>
+<script>(()=>{let ya=false;addEventListener('click',e=>{if(!ya)return;const t=e.target.closest('[role="tab"],a,[role="button"],button');if(t&&/^(Agenda|Más)$/.test((t.getAttribute('aria-label')||t.textContent).trim().replace(/^[^A-Za-zÁ-ú]+/,''))){e.preventDefault();e.stopImmediatePropagation();avisaMuestra('fin')}},true);
+const t=setInterval(()=>{const s=[...document.querySelectorAll('[role="button"],button')].find(b=>/^Saltar/.test(b.textContent.trim()));if(s){s.click();return}if(/Inventario/.test(document.body.innerText)&&!s){clearInterval(t);setTimeout(()=>{ya=true;const V=['Inicio','Tareas','Inventario'];let k=0;const va=()=>[...document.querySelectorAll('[role="tab"],a')].filter(e=>e.offsetParent).find(e=>(e.getAttribute('aria-label')||e.textContent).trim().replace(/^[^A-Za-zÁ-ú]+/,'').startsWith(V[k]))?.click();alDeslizar(()=>{if(++k>=V.length){k=V.length-1;return avisaMuestra('fin')}va()},()=>{if(k){k--;va()}});avisaMuestra('lista')},300)}},250)})()</script></body>
+</html>
