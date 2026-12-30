@@ -9857,6 +9857,12 @@ html[data-skin="examen"][data-piel] .q-p.mq-reini .q-fila2{ display:flex; } html
 /* teléfonos muy angostos: «Hacerlo de nuevo» entra en dos renglones */
 @media (max-width:350px){ html[data-skin="examen"][data-piel] .q-p.q-p.mq-pie.mq-corto .q-pie .q-acc [data-ac=rehace]{ font-size:12.5px; line-height:1.1; padding:2px 3px; } }
 
+/* La calculadora, cuando el ejercicio espera un número (30/12): «A la hoja» y «Usar …», los dos en el renglón de las flechas. */
+html[data-skin="examen"][data-piel] .q-p .q-lib .q-fila2.q-kpie .q-bt{ flex:1.25 1 0; width:auto; min-width:0; height:auto!important; min-height:0; align-self:stretch; padding:0 8px; white-space:nowrap; } html[data-skin="examen"][data-piel] .q-p .q-kpie .q-bt:disabled{ opacity:.5; }
+
+/* El dibujo de «Mi hoja», calculadora y lápiz (30/12): más grande que los demás para que se lean las teclas. */
+html[data-skin="examen"][data-piel] .q-p .q-ht .q-hj{ width:27px; height:27px; stroke-width:2; flex:none; margin:-2px 0; }
+
 /* ══ Cambridge (html[data-skin="examen"][data-piel="cambridge"]): la piel «examen» del Motor más las piezas de Matemática de la maqueta. Portada, temas, Mis Unidades, perfil y cierre son los que esa piel ya tiene; acá va lo que pasa adentro de un ejercicio ══ */
 html[data-skin="examen"][data-piel="cambridge"],html[data-skin="examen"][data-piel="cambridge"] .pzm{ --fc:'Inter',system-ui,sans-serif; --ft:'Instrument Serif',Georgia,serif; --fn:'STIX Two Text',Georgia,serif; --bg:#FFFFFF; --ink:#111827; --mut:#566070; --sup:#F0F4FB; --lin:#C9D0DB; --mesa:#FFFFFF; --c1:#2F5FC4; --c2:#8A5A00; --c3:#566070; --bot:#18B3A0; --botT:#04201C; --ok:#0A6B63; --okT:#0A6B63; --okB:#E3F4F1; --am:#F59E0B; --amB:#FDF0D9; --amT:#9A4507; --foco:#2F5FC4; --rad:6px; --ro:#2F5FC4; --rob:#FFFFFF; --gr:#DDE3EC; --re:14%; }
 html[data-skin="examen"][data-piel="cambridge"][data-theme="dark"],html[data-skin="examen"][data-piel="cambridge"][data-theme="dark"] .pzm{ --bg:#101C31; --ink:#E8EDF7; --mut:#A3B1CC; --sup:#182741; --lin:#33466E; --mesa:#101C31; --c1:#7FA6F0; --c2:#E7BC5A; --c3:#A3B1CC; --bot:#2CC4AE; --botT:#03201B; --ok:#3FD0BA; --okT:#3FD0BA; --okB:#143640; --am:#F5B83D; --amB:#3A2F18; --amT:#F5B83D; --foco:#9FBEFF; --ro:#7FA6F0; --rob:#101C31; --gr:#24365A; --re:24%; }
@@ -11623,6 +11629,6 @@ body:not(:has(#screen-exercise.active)) .sy-pill-uno{display:none}
   </div>
 </div>
 
-<script src="../pdp-assets/679477c6cad2fc210da67c3457460c15.js"></script><script src="../pdp-assets/2fde7b5f5696f7e0f8fce86f9efaf77c.js"></script>
+<script src="../pdp-assets/33a7e29bd6eb66a79adca34ecd583061.js"></script><script src="../pdp-assets/c5cebe991e70043e1c7b402b09071959.js"></script>
 </body>
 </html>
